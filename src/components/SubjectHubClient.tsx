@@ -19,6 +19,10 @@ import SyllabusChecklist from "@/components/SyllabusChecklist";
 import ResourceCard from "@/components/ResourceCard";
 import VideoCard from "@/components/VideoCard";
 import PdfViewerModal from "@/components/PdfViewerModal";
+import NotesDisclaimerModal, {
+  hasAcceptedNotesDisclaimer,
+  markNotesDisclaimerAccepted,
+} from "@/components/NotesDisclaimerModal";
 import GeminiChatPanel from "@/components/ai/GeminiChatPanel";
 import { useAi } from "@/components/ai/AiContext";
 import {
@@ -66,8 +70,29 @@ export default function SubjectHubClient({
   const [search, setSearch] = useState("");
   const [survivalMode, setSurvivalMode] = useState(false);
   const [previewResource, setPreviewResource] = useState<StudyResource | null>(null);
+  const [pendingExternal, setPendingExternal] = useState<StudyResource | null>(null);
 
   const { openDrawer } = useAi();
+
+  function handleOpenExternal(res: StudyResource) {
+    if (!res.fileUrl) return;
+    if (hasAcceptedNotesDisclaimer()) {
+      window.open(res.fileUrl, "_blank", "noopener,noreferrer");
+      return;
+    }
+    setPendingExternal(res);
+  }
+
+  function handleAcceptDisclaimer() {
+    if (!pendingExternal?.fileUrl) {
+      setPendingExternal(null);
+      return;
+    }
+    markNotesDisclaimerAccepted();
+    const targetUrl = pendingExternal.fileUrl;
+    setPendingExternal(null);
+    window.open(targetUrl, "_blank", "noopener,noreferrer");
+  }
 
   const filteredResources = useMemo(() => {
     const query = search.trim().toLowerCase();
@@ -284,6 +309,7 @@ export default function SubjectHubClient({
                     key={res.id}
                     resource={res}
                     onPreview={setPreviewResource}
+                    onOpenExternal={handleOpenExternal}
                     onAskAi={(r) =>
                       openDrawer({
                         subjectContext: `${syllabus.courseCode} ${syllabus.subjectName}`,
@@ -314,6 +340,13 @@ export default function SubjectHubClient({
       <PdfViewerModal
         resource={previewResource}
         onClose={() => setPreviewResource(null)}
+        onOpenExternal={handleOpenExternal}
+      />
+
+      <NotesDisclaimerModal
+        resourceTitle={pendingExternal?.title ?? null}
+        onCancel={() => setPendingExternal(null)}
+        onContinue={handleAcceptDisclaimer}
       />
     </div>
   );

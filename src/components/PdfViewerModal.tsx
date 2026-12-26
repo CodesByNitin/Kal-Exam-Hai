@@ -9,9 +9,11 @@ import type { StudyResource } from "@/types/study";
 export default function PdfViewerModal({
   resource,
   onClose,
+  onOpenExternal,
 }: {
   resource: StudyResource | null;
   onClose: () => void;
+  onOpenExternal?: (resource: StudyResource) => void;
 }) {
   const [invertNight, setInvertNight] = useState(false);
   const { openDrawer } = useAi();
@@ -19,6 +21,7 @@ export default function PdfViewerModal({
   if (!resource) return null;
 
   const hasFile = Boolean(resource.fileUrl);
+  const isExternal = resource.fileType === "external" && hasFile;
 
   return (
     <div
@@ -74,7 +77,16 @@ export default function PdfViewerModal({
               Summarize with AI
             </button>
 
-            {hasFile && (
+            {hasFile && isExternal && onOpenExternal ? (
+              <button
+                type="button"
+                onClick={() => onOpenExternal(resource)}
+                className="ink-btn-primary px-2.5 py-1.5 text-xs font-semibold"
+              >
+                <ExternalLink className="h-3.5 w-3.5" />
+                Open Google Doc
+              </button>
+            ) : hasFile ? (
               <>
                 <a
                   href={resource.fileUrl}
@@ -94,7 +106,7 @@ export default function PdfViewerModal({
                   PDF
                 </a>
               </>
-            )}
+            ) : null}
 
             <button
               onClick={onClose}

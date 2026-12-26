@@ -1,12 +1,23 @@
 import React from "react";
 import type { Metadata } from "next";
-import { FileUp, HeartHandshake, ShieldAlert } from "lucide-react";
+import { FileUp, HeartHandshake, Mail, ShieldAlert } from "lucide-react";
+import { SITE_CONTACT } from "@/data/site";
 
 export const metadata: Metadata = {
   title: "Contribute & Takedown — Kal Exam Hai",
   description:
     "Share handwritten notes, PYQs, or teacher PPTs for MDU B.Tech CSE 5th Sem — or request removal of any file.",
 };
+
+const gmailContributeUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(
+  SITE_CONTACT.email
+)}&su=${encodeURIComponent("Notes Submission - Kal Exam Hai")}&body=${encodeURIComponent(
+  "Hi Nitin,\n\nSubject:\nUnit(s):\nResource Type (PYQ / Handwritten / Digital / Teacher PPT / YouTube):\nLink or Attachment:\n\nName / College (optional for credit):"
+)}`;
+
+const gmailTakedownUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(
+  SITE_CONTACT.email
+)}&su=${encodeURIComponent("Takedown / Credit Request - Kal Exam Hai")}`;
 
 export default function ContributePage() {
   return (
@@ -37,10 +48,23 @@ export default function ContributePage() {
             <li>• Self-written solved answers &amp; numericals</li>
             <li>• Verified YouTube one-shot links with timestamps</li>
           </ul>
-          <div className="mt-4 rounded border-2 border-dashed border-subtle-border bg-light-surface-container-low p-4 text-xs text-light-on-surface-variant dark:border-dark-outline-variant dark:bg-dark-surface-container-low dark:text-dark-on-surface-variant">
-            <strong>Owner setup note:</strong> Replace this box with your Google Form /
-            Tally link in <code>src/app/contribute/page.tsx</code> before sharing in
-            WhatsApp groups.
+
+          <div className="mt-5 flex flex-wrap items-center justify-between gap-3 rounded border-2 border-ink-border bg-light-surface-container-low p-4 dark:border-dark-outline dark:bg-dark-surface-container-low">
+            <div className="text-xs text-light-on-surface-variant dark:text-dark-on-surface-variant">
+              <div className="font-semibold text-light-on-surface dark:text-dark-on-surface">
+                Send resources via Gmail
+              </div>
+              <div className="mt-0.5 font-mono text-[11px]">{SITE_CONTACT.email}</div>
+            </div>
+            <a
+              href={gmailContributeUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="ink-btn-primary px-4 py-2 text-xs font-semibold"
+            >
+              <Mail className="h-3.5 w-3.5" />
+              Open in Gmail
+            </a>
           </div>
         </div>
 
@@ -51,8 +75,17 @@ export default function ContributePage() {
           </div>
           <p className="mt-2 text-xs leading-relaxed text-light-on-surface-variant sm:text-sm dark:text-dark-on-surface-variant">
             Please do <strong>not</strong> upload copyrighted commercial textbooks or
-            full scanned RG Publications books. Add your contact email here so any
-            credit or removal request is processed quickly.
+            full scanned RG Publications books. If you are a rightful owner and want
+            credit updated or any resource removed immediately,{" "}
+            <a
+              href={gmailTakedownUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-semibold text-light-primary underline underline-offset-2 dark:text-dark-primary"
+            >
+              email {SITE_CONTACT.email}
+            </a>
+            .
           </p>
         </div>
       </div>

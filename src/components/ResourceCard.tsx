@@ -4,6 +4,7 @@ import React from "react";
 import {
   BookOpen,
   Download,
+  ExternalLink,
   Eye,
   FileCode2,
   FileText,
@@ -34,13 +35,16 @@ function getCategoryIcon(category: StudyResource["category"]) {
 export default function ResourceCard({
   resource,
   onPreview,
+  onOpenExternal,
   onAskAi,
 }: {
   resource: StudyResource;
   onPreview: (resource: StudyResource) => void;
+  onOpenExternal?: (resource: StudyResource) => void;
   onAskAi: (resource: StudyResource) => void;
 }) {
   const Icon = getCategoryIcon(resource.category);
+  const isExternal = resource.fileType === "external" && Boolean(resource.fileUrl);
   const unitLabel = resource.units.includes("all")
     ? "All Units"
     : resource.units.map((u) => `Unit ${u}`).join(", ");
@@ -93,20 +97,43 @@ export default function ResourceCard({
       </div>
 
       <div className="mt-4 flex flex-wrap items-center gap-2 border-t border-subtle-border pt-3 dark:border-dark-outline-variant">
-        <button
-          type="button"
-          onClick={() => onPreview(resource)}
-          className="ink-btn-primary flex-1 px-3 py-1.5 text-xs font-semibold"
-        >
-          <Eye className="h-3.5 w-3.5" />
-          {resource.fileUrl
-            ? "Preview"
-            : resource.previewMarkdown
-            ? "Read Notes"
-            : "Setup Slot"}
-        </button>
+        {isExternal && onOpenExternal ? (
+          <>
+            <button
+              type="button"
+              onClick={() => onOpenExternal(resource)}
+              className="ink-btn-primary flex-1 px-3 py-1.5 text-xs font-semibold"
+            >
+              <ExternalLink className="h-3.5 w-3.5" />
+              Open Notes
+            </button>
+            {resource.previewMarkdown && (
+              <button
+                type="button"
+                onClick={() => onPreview(resource)}
+                className="ink-btn-secondary px-2.5 py-1.5 text-xs font-semibold"
+                title="Quick summary sheet"
+              >
+                <Eye className="h-3.5 w-3.5" />
+              </button>
+            )}
+          </>
+        ) : (
+          <button
+            type="button"
+            onClick={() => onPreview(resource)}
+            className="ink-btn-primary flex-1 px-3 py-1.5 text-xs font-semibold"
+          >
+            <Eye className="h-3.5 w-3.5" />
+            {resource.fileUrl
+              ? "Preview"
+              : resource.previewMarkdown
+              ? "Read Notes"
+              : "Setup Slot"}
+          </button>
+        )}
 
-        {resource.fileUrl && (
+        {resource.fileUrl && !isExternal && (
           <a
             href={resource.fileUrl}
             download

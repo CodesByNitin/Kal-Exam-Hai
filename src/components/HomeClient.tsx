@@ -222,6 +222,20 @@ export default function HomeClient() {
             </span>
           </div>
 
+          {filteredSubjects.length === 0 ? (
+            <div className="flex min-h-[180px] flex-col items-center justify-center gap-3 rounded-md border-2 border-dashed border-ink-border/40 bg-light-surface-container-lowest px-6 py-12 text-center dark:border-dark-outline-variant dark:bg-dark-surface-container-lowest">
+              <p className="font-headline text-lg font-semibold text-light-on-surface dark:text-dark-on-surface">
+                Nothing here — stop larping with that typo.
+              </p>
+              <button
+                type="button"
+                onClick={handleReset}
+                className="ink-btn-secondary px-4 py-1.5 text-xs font-semibold"
+              >
+                Reset Filters
+              </button>
+            </div>
+          ) : (
           <div className="grid grid-cols-1 items-stretch gap-4 md:grid-cols-2">
             {filteredSubjects.map((subject) => {
               const isLive = subject.status === "live";
@@ -301,6 +315,7 @@ export default function HomeClient() {
               );
             })}
           </div>
+          )}
         </section>
 
         {/* Every Material Type in One Vault */}
