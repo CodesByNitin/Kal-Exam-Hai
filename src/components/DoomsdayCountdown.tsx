@@ -104,7 +104,7 @@ export default function DoomsdayCountdown() {
                 {nextExam?.name ?? "Software Engineering"}
               </h2>
               <p className="font-mono text-xs text-[#9AA5AE]">
-                {nextExam?.courseCode} • P. Code {nextExam?.paperCode} •{" "}
+                {nextExam?.courseCode} •{" "}
                 {nextExam?.examDate} • 09:30 AM IST
               </p>
             </>
