@@ -4,6 +4,7 @@ import React, { useEffect, useState } from "react";
 import Link from "next/link";
 import { ArrowRight, CalendarDays } from "lucide-react";
 import { SUBJECTS } from "@/data/subjects";
+import { playLockInAudioOnce } from "@/lib/lockInAudio";
 import type { SubjectMeta } from "@/types/study";
 
 interface TimeParts {
@@ -145,6 +146,7 @@ export default function DoomsdayCountdown() {
               {nextExam?.status === "live" && (
                 <Link
                   href={`/subjects/${nextExam.slug}`}
+                  onClick={playLockInAudioOnce}
                   className="inline-flex items-center gap-1.5 rounded border border-[#68DBA9]/60 bg-[#006344] px-3 py-2 font-mono text-[11px] font-semibold uppercase tracking-wide text-[#6EE1AE] transition-colors hover:bg-[#007A54]"
                 >
                   Lock In <ArrowRight className="h-3.5 w-3.5" />

@@ -14,6 +14,8 @@ export interface StudyResource {
   category: ResourceCategory;
   units: (1 | 2 | 3 | 4 | "all")[];
   fileUrl: string;
+  /** Optional internal viewer route (opens dedicated built-in PDF viewer page in a new tab). */
+  viewerPath?: string;
   fileType: FileType;
   sizeLabel?: string;
   year?: number;
@@ -30,6 +32,8 @@ export interface VideoResource {
   title: string;
   channel: string;
   youtubeId: string;
+  /** Optional YouTube playlist ID for full-course videoseries embeds. */
+  playlistId?: string;
   searchUrl?: string;
   units: (1 | 2 | 3 | 4 | "all")[];
   duration: string;

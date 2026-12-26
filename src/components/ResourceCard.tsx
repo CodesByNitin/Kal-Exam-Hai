@@ -45,6 +45,7 @@ export default function ResourceCard({
 }) {
   const Icon = getCategoryIcon(resource.category);
   const isExternal = resource.fileType === "external" && Boolean(resource.fileUrl);
+  const hasViewerPage = Boolean(resource.viewerPath);
   const unitLabel = resource.units.includes("all")
     ? "All Units"
     : resource.units.map((u) => `Unit ${u}`).join(", ");
@@ -97,7 +98,17 @@ export default function ResourceCard({
       </div>
 
       <div className="mt-4 flex flex-wrap items-center gap-2 border-t border-subtle-border pt-3 dark:border-dark-outline-variant">
-        {isExternal && onOpenExternal ? (
+        {hasViewerPage ? (
+          <a
+            href={resource.viewerPath}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="ink-btn-primary flex-1 px-3 py-1.5 text-xs font-semibold"
+          >
+            <Eye className="h-3.5 w-3.5" />
+            Open Paper
+          </a>
+        ) : isExternal && onOpenExternal ? (
           <>
             <button
               type="button"

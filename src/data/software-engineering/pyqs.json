@@ -1,0 +1,245 @@
+[
+  {
+    "slug": "se-2025",
+    "year": 2025,
+    "examSession": "December 2025",
+    "subjectSlug": "software-engineering",
+    "subjectName": "Software Engineering",
+    "courseCode": "PEC-CSE-311-G",
+    "paperCode": "3232",
+    "duration": "3 Hours",
+    "maxMarks": 75,
+    "pages": 2,
+    "sizeLabel": "1.0 MB",
+    "pdfUrl": "/files/se/pyq-2025.pdf",
+    "rotatedScan": false,
+    "note": "Question No. 1 is compulsory. Attempt five questions in total selecting one question from each unit.",
+    "sections": [
+      {
+        "title": "Compulsory Short Notes",
+        "questions": [
+          { "number": "1(a)", "text": "Write short note on: Staffing", "marks": "2.5" },
+          { "number": "1(b)", "text": "Write short note on: Transform Mapping", "marks": "2.5" },
+          { "number": "1(c)", "text": "Write short note on: Software reliability", "marks": "2.5" },
+          { "number": "1(d)", "text": "Write short note on: Data Dictionary", "marks": "2.5" },
+          { "number": "1(e)", "text": "Write short note on: DFD", "marks": "2.5" },
+          { "number": "1(f)", "text": "Write short note on: Transform Flow", "marks": "2.5" }
+        ]
+      },
+      {
+        "title": "Unit I",
+        "questions": [
+          { "number": "2(a)", "text": "Explain Spiral model of Software life cycle model in detail.", "marks": "7.5" },
+          { "number": "2(b)", "text": "What is Software Crisis? Explain.", "marks": "7.5" },
+          { "number": "3(c)", "text": "Explain: Empirical Estimation Techniques.", "marks": "7.5" },
+          { "number": "3(d)", "text": "Explain: RAD model.", "marks": "7.5" }
+        ]
+      },
+      {
+        "title": "Unit II",
+        "questions": [
+          { "number": "4(a)", "text": "What do you mean by SRS? Explain in detail.", "marks": "7.5" },
+          { "number": "4(b)", "text": "Explain in detail about Classical Analysis Methods.", "marks": "7.5" },
+          { "number": "5(a)", "text": "Define different effective modular design techniques in detail.", "marks": "7.5" },
+          { "number": "5(b)", "text": "Explain design concepts of System Design in detail.", "marks": "7.5" }
+        ]
+      },
+      {
+        "title": "Unit III",
+        "questions": [
+          { "number": "6(a)", "text": "Explain: Architectural Complexity.", "marks": "7.5" },
+          { "number": "6(b)", "text": "Explain: Verifications and Validation.", "marks": "7.5" },
+          { "number": "7", "text": "Explain Recovery testing, stress testing, security testing and Performance Testing in detail.", "marks": "15" }
+        ]
+      },
+      {
+        "title": "Unit IV",
+        "questions": [
+          { "number": "8", "text": "Give a complete description about Computer Aided Software Engineering.", "marks": "15" },
+          { "number": "9", "text": "Explain the ISO 9001 Standard. Also explain Software configuration management.", "marks": "15" }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "se-2024",
+    "year": 2024,
+    "examSession": "December 2024",
+    "subjectSlug": "software-engineering",
+    "subjectName": "Software Engineering",
+    "courseCode": "PEC-CSE-311-G",
+    "paperCode": "3232",
+    "duration": "3 Hours",
+    "maxMarks": 75,
+    "pages": 3,
+    "sizeLabel": "0.7 MB",
+    "pdfUrl": "/files/se/pyq-2024.pdf",
+    "rotatedScan": false,
+    "note": "Question No. 1 is compulsory. Attempt five questions in total, first being compulsory and selecting one from each unit.",
+    "sections": [
+      {
+        "title": "Compulsory Short Questions",
+        "questions": [
+          { "number": "1(a)", "text": "Explain: Software Process and Software Product", "marks": "2.5" },
+          { "number": "1(b)", "text": "Explain: Risk Analysis and management", "marks": "2.5" },
+          { "number": "1(c)", "text": "Explain: Abstraction and Refinement", "marks": "2.5" },
+          { "number": "1(d)", "text": "Explain: Role of Functional Independence in System Design", "marks": "2.5" },
+          { "number": "1(e)", "text": "Explain: Software Debugging", "marks": "2.5" },
+          { "number": "1(f)", "text": "Explain: Cost impact of software defects", "marks": "2.5" }
+        ]
+      },
+      {
+        "title": "Unit I",
+        "questions": [
+          { "number": "2", "text": "What is Software Life Cycle? Describe any two software life cycle models in detail.", "marks": "15" },
+          { "number": "3(a)", "text": "What is Software project management? Also explain project size estimation metrics.", "marks": "7.5" },
+          { "number": "3(b)", "text": "Describe COCOMO model in brief.", "marks": "7.5" }
+        ]
+      },
+      {
+        "title": "Unit II",
+        "questions": [
+          { "number": "4", "text": "Requirement's analysis is unquestionably the most communication intensive step in the software engineering process. Why does the communication path frequently break down? Explain.", "marks": "15" },
+          { "number": "5(a)", "text": "Differentiate between Cohesion and Coupling.", "marks": "7.5" },
+          { "number": "5(b)", "text": "Explain the software requirements specifications in detail by taking a relative case study.", "marks": "7.5" }
+        ]
+      },
+      {
+        "title": "Unit III",
+        "questions": [
+          { "number": "6(a)", "text": "Describe Software Debugging Process. What is the difference between Software re-engineering and reverse engineering?", "marks": "7.5" },
+          { "number": "6(b)", "text": "What is Software Architectural Designs? Explain architectural complexity for a software design.", "marks": "7.5" },
+          { "number": "7", "text": "What is Testing? Explain various Software Testing Techniques in detail.", "marks": "15" }
+        ]
+      },
+      {
+        "title": "Unit IV",
+        "questions": [
+          { "number": "8", "text": "Describe the Software Quality concepts and various Software Quality Assurance activities in detail.", "marks": "15" },
+          { "number": "9(a)", "text": "Explain in detail: The ISO 9000 Quality Standards.", "marks": "7.5" },
+          { "number": "9(b)", "text": "Explain in detail: Software Configuration Management.", "marks": "7.5" }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "se-2023",
+    "year": 2023,
+    "examSession": "November 2023",
+    "subjectSlug": "software-engineering",
+    "subjectName": "Software Engineering",
+    "courseCode": "CSE-311-G",
+    "paperCode": "3232",
+    "duration": "3 Hours",
+    "maxMarks": 75,
+    "pages": 3,
+    "sizeLabel": "0.9 MB",
+    "pdfUrl": "/files/se/pyq-2023.pdf",
+    "rotatedScan": false,
+    "note": "Attempt five questions in all, selecting at least one question from each unit. Question no. 1 is compulsory.",
+    "sections": [
+      {
+        "title": "Compulsory Short Questions",
+        "questions": [
+          { "number": "1(a)", "text": "Define Software Engineering.", "marks": "2.5" },
+          { "number": "1(b)", "text": "Discuss function point metric of size estimation.", "marks": "2.5" },
+          { "number": "1(c)", "text": "Write short note on Data Dictionary.", "marks": "2.5" },
+          { "number": "1(d)", "text": "Explain software Re-engineering.", "marks": "2.5" },
+          { "number": "1(e)", "text": "Differentiate between Alpha and Beta testing.", "marks": "2.5" },
+          { "number": "1(f)", "text": "Write short note on Reliability.", "marks": "2.5" }
+        ]
+      },
+      {
+        "title": "Unit I",
+        "questions": [
+          { "number": "2(a)", "text": "State and explain the Prototyping method of software development along with its advantages and disadvantages.", "marks": "10" },
+          { "number": "2(b)", "text": "Discuss the emergence of software engineering.", "marks": "5" },
+          { "number": "3(a)", "text": "Explain the different team structures used for software teams.", "marks": "5" },
+          { "number": "3(b)", "text": "Explain the COCOMO estimation model in detail.", "marks": "10" }
+        ]
+      },
+      {
+        "title": "Unit II",
+        "questions": [
+          { "number": "4(a)", "text": "What do you understand by partitioning? How is it useful in software development?", "marks": "8" },
+          { "number": "4(b)", "text": "Define functional modeling. Draw a DFD for Library Management.", "marks": "7" },
+          { "number": "5", "text": "Write short note on: (a) Abstraction, (b) Cohesion, (c) Information hiding.", "marks": "15" }
+        ]
+      },
+      {
+        "title": "Unit III",
+        "questions": [
+          { "number": "6(a)", "text": "Differentiate between White-Box and Black-Box testing techniques of s/w testing.", "marks": "7.5" },
+          { "number": "6(b)", "text": "What do you understand by equivalence class partitioning, software testing technique? Explain with example.", "marks": "7.5" },
+          { "number": "7(a)", "text": "What do you understand by Architectural Design? How is it done?", "marks": "7.5" },
+          { "number": "7(b)", "text": "Discuss transform flow and transaction flow used for mapping requirements in software architecture.", "marks": "7.5" }
+        ]
+      },
+      {
+        "title": "Unit IV",
+        "questions": [
+          { "number": "8", "text": "What do you understand by Formal Technical Review? Explain in detail how review meeting, record keeping and review reporting is done?", "marks": "15" },
+          { "number": "9(a)", "text": "Write short note on: CASE and its building blocks.", "marks": "8" },
+          { "number": "9(b)", "text": "Write short note on: ISO 9000 quality standard.", "marks": "7" }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "se-2022",
+    "year": 2022,
+    "examSession": "December 2022",
+    "subjectSlug": "software-engineering",
+    "subjectName": "Software Engineering",
+    "courseCode": "PEC-CSE-311-G",
+    "paperCode": "3232",
+    "duration": "3 Hours",
+    "maxMarks": 75,
+    "pages": 2,
+    "sizeLabel": "0.5 MB",
+    "pdfUrl": "/files/se/pyq-2022.pdf",
+    "rotatedScan": true,
+    "note": "Attempt five questions in all, selecting one question from each Unit. Question No. 1 is compulsory. All questions carry equal marks.",
+    "sections": [
+      {
+        "title": "Compulsory Short Questions",
+        "questions": [
+          { "number": "1(a)", "text": "What is software project management?", "marks": "2.5" },
+          { "number": "1(b)", "text": "Write short note on staffing.", "marks": "2.5" },
+          { "number": "1(c)", "text": "Discuss the term modularity.", "marks": "2.5" },
+          { "number": "1(d)", "text": "Explain data modeling.", "marks": "2.5" },
+          { "number": "1(e)", "text": "Discuss unit testing.", "marks": "2.5" },
+          { "number": "1(f)", "text": "Define the term reverse engineering.", "marks": "2.5" }
+        ]
+      },
+      {
+        "title": "Unit I",
+        "questions": [
+          { "number": "2", "text": "What is risk management and why is it important in software engineering?", "marks": "15" },
+          { "number": "3", "text": "Discuss software life cycle models in detail.", "marks": "15" }
+        ]
+      },
+      {
+        "title": "Unit II",
+        "questions": [
+          { "number": "4", "text": "Explain system design concepts and principles.", "marks": "15" },
+          { "number": "5", "text": "Explain the concept of data flow diagrams.", "marks": "15" }
+        ]
+      },
+      {
+        "title": "Unit III",
+        "questions": [
+          { "number": "6", "text": "What are the differences between alpha testing and beta testing?", "marks": "15" },
+          { "number": "7", "text": "Explain software architecture design.", "marks": "15" }
+        ]
+      },
+      {
+        "title": "Unit IV",
+        "questions": [
+          { "number": "8", "text": "Explain software reliability and define how software and hardware reliability relate to each other.", "marks": "15" },
+          { "number": "9", "text": "Explain computer aided software engineering.", "marks": "15" }
+        ]
+      }
+    ]
+  }
+]

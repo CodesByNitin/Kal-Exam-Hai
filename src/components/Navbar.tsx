@@ -15,6 +15,7 @@ import {
 import { useAi } from "@/components/ai/AiContext";
 import { useTheme } from "@/components/ThemeProvider";
 import LogoWithSound from "@/components/LogoWithSound";
+import { playLockInAudioOnce } from "@/lib/lockInAudio";
 
 const NAV_LINKS = [
   { href: "/#subjects", label: "Subjects", match: "/" },
@@ -51,6 +52,7 @@ export default function Navbar() {
               <Link
                 key={link.href}
                 href={link.href}
+                onClick={link.href === "/subjects/software-engineering" ? playLockInAudioOnce : undefined}
                 className={`whitespace-nowrap text-sm font-semibold transition-colors ${
                   active
                     ? "text-light-primary dark:text-dark-primary"
@@ -111,7 +113,12 @@ export default function Navbar() {
             <Link
               key={link.href}
               href={link.href}
-              onClick={() => setMobileOpen(false)}
+              onClick={() => {
+                setMobileOpen(false);
+                if (link.href === "/subjects/software-engineering") {
+                  playLockInAudioOnce();
+                }
+              }}
               className="rounded px-3 py-2 text-sm font-semibold text-light-on-surface hover:bg-light-surface-container-low dark:text-dark-on-surface dark:hover:bg-dark-surface-container-low"
             >
               {link.label}

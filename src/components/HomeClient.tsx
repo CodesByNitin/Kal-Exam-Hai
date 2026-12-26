@@ -21,6 +21,7 @@ import {
 } from "lucide-react";
 import { SUBJECTS } from "@/data/subjects";
 import { SITE_CONTACT } from "@/data/site";
+import { playLockInAudioOnce } from "@/lib/lockInAudio";
 import { useAi } from "@/components/ai/AiContext";
 import GeminiChatPanel from "@/components/ai/GeminiChatPanel";
 import DoomsdayCountdown from "@/components/DoomsdayCountdown";
@@ -288,6 +289,7 @@ export default function HomeClient() {
                     {isLive ? (
                       <Link
                         href={`/subjects/${subject.slug}`}
+                        onClick={playLockInAudioOnce}
                         className="ink-btn-primary px-4 py-1.5 text-sm font-semibold"
                       >
                         Open Subject Vault

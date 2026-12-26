@@ -1,16 +1,28 @@
 [
   {
     "id": "se-vid-full",
-    "title": "Software Engineering Full Subject One-Shot (MDU Exam Prep)",
-    "channel": "Paste verified channel name",
-    "youtubeId": "",
-    "searchUrl": "https://www.youtube.com/results?search_query=software+engineering+one+shot+btech+semester+exam",
+    "title": "Complete Software Engineering in one shot | Semester Exam | Hindi",
+    "channel": "KnowledgeGate",
+    "youtubeId": "NlLM3sVF8wY",
     "units": ["all"],
-    "duration": "3–5 hrs",
-    "language": "Hinglish",
+    "duration": "~6 hrs",
+    "language": "Hindi",
     "highYield": true,
-    "isPlaceholder": true,
-    "description": "Paste a verified 11-character YouTube video ID into youtubeId in videos.json to enable the in-page embed."
+    "isPlaceholder": false,
+    "description": "Full semester-exam crash course covering SDLC models, SRS & requirements, design & metrics (Cyclomatic Complexity, Function Points, Halstead), testing strategies, maintenance, and COCOMO."
+  },
+  {
+    "id": "se-vid-playlist",
+    "title": "Software Engineering (Complete Playlist)",
+    "channel": "Gate Smashers",
+    "youtubeId": "",
+    "playlistId": "PLxCzCOWd7aiEed7SKZBnC6ypFDWYLRvB2",
+    "units": ["all"],
+    "duration": "62 lectures • ~7h 45m",
+    "language": "Hindi",
+    "highYield": true,
+    "isPlaceholder": false,
+    "description": "Topic-by-topic playlist covering SDLC, Waterfall/V-Model/Spiral/Agile, SRS, DFDs, Cyclomatic Complexity, and testing — great if you only want to revise specific weak topics."
   },
   {
     "id": "se-vid-u1",
@@ -21,9 +33,9 @@
     "units": [1],
     "duration": "~1 hr",
     "language": "Hinglish",
-    "highYield": true,
+    "highYield": false,
     "isPlaceholder": true,
-    "description": "Best watched at 1.5x before practicing 2 COCOMO & Function Point numericals."
+    "description": "Optional unit-specific slot. Best watched at 1.5x before practicing 2 COCOMO & Function Point numericals."
   },
   {
     "id": "se-vid-u2",
@@ -34,9 +46,9 @@
     "units": [2],
     "duration": "~1 hr",
     "language": "Hinglish",
-    "highYield": true,
+    "highYield": false,
     "isPlaceholder": true,
-    "description": "Pause and draw at least one Level-1 DFD yourself — practically guaranteed exam points."
+    "description": "Optional unit-specific slot. Pause and draw at least one Level-1 DFD yourself — practically guaranteed exam points."
   },
   {
     "id": "se-vid-u3",
@@ -47,9 +59,9 @@
     "units": [3],
     "duration": "~1.5 hrs",
     "language": "Hinglish",
-    "highYield": true,
+    "highYield": false,
     "isPlaceholder": true,
-    "description": "Focus heavily on Cyclomatic Complexity and testing strategies."
+    "description": "Optional unit-specific slot. Focus heavily on Cyclomatic Complexity and testing strategies."
   },
   {
     "id": "se-vid-u4",
@@ -60,8 +72,8 @@
     "units": [4],
     "duration": "~45 min",
     "language": "Hinglish",
-    "highYield": true,
+    "highYield": false,
     "isPlaceholder": true,
-    "description": "Fastest unit to revise right before going to sleep (or on the bus to the exam center)."
+    "description": "Optional unit-specific slot. Fastest unit to revise right before the exam."
   }
 ]
