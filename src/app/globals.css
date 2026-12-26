@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-fraunces: "Fraunces", Georgia, Cambria, "Times New Roman", serif;
+    --font-inter: "Inter", system-ui, -apple-system, sans-serif;
+    --font-ibm-plex-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+    color-scheme: light;
+  }
+
+  html.dark {
+    color-scheme: dark;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-light-background text-light-on-background antialiased selection:bg-light-surface-variant selection:text-light-primary dark:bg-dark-background dark:text-dark-on-background dark:selection:bg-dark-primary-container dark:selection:text-dark-on-primary-container;
+  }
+}
+
+.ink-card {
+  @apply rounded-md border-2 border-ink-border bg-light-surface-container-lowest shadow-ink-sm dark:border-dark-outline dark:bg-dark-surface-container-lowest dark:shadow-ink-dark-sm;
+}
+
+.ink-card-md {
+  @apply rounded-md border-2 border-ink-border bg-light-surface-container-lowest shadow-ink-md dark:border-dark-outline dark:bg-dark-surface-container-lowest dark:shadow-ink-dark-md;
+}
+
+.ink-btn-primary {
+  @apply inline-flex items-center justify-center gap-1.5 rounded border-2 border-ink-border bg-light-primary text-light-on-primary shadow-ink-sm transition-colors hover:bg-light-primary-container disabled:cursor-not-allowed disabled:opacity-50 dark:border-dark-outline dark:bg-dark-primary dark:text-dark-on-primary dark:shadow-ink-dark-sm dark:hover:bg-dark-secondary-container dark:hover:text-dark-on-secondary-container;
+}
+
+.ink-btn-tertiary {
+  @apply inline-flex items-center justify-center gap-1.5 rounded border-2 border-ink-border bg-light-tertiary text-light-on-tertiary shadow-ink-sm transition-colors hover:bg-light-tertiary-container disabled:cursor-not-allowed disabled:opacity-50 dark:border-dark-outline dark:bg-dark-tertiary dark:text-dark-on-tertiary dark:shadow-ink-dark-sm dark:hover:opacity-90;
+}
+
+.ink-btn-secondary {
+  @apply inline-flex items-center justify-center gap-1.5 rounded border-2 border-ink-border bg-light-surface-container-lowest text-light-on-surface transition-colors hover:bg-light-surface-container-low dark:border-dark-outline dark:bg-dark-surface-container-low dark:text-dark-on-surface dark:hover:bg-dark-surface-container-high;
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #c5c8cc;
+  border-radius: 999px;
+}
+html.dark ::-webkit-scrollbar-thumb {
+  background: #3a3f42;
+}
+
+@media print {
+  header,
+  footer,
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+  .print-reset {
+    border: 1px solid #333 !important;
+    box-shadow: none !important;
+  }
+}

@@ -1,0 +1,320 @@
+"use client";
+
+import React, { useMemo, useState } from "react";
+import Link from "next/link";
+import {
+  BookOpen,
+  CalendarDays,
+  FileCode2,
+  FileText,
+  Flame,
+  ListChecks,
+  PenTool,
+  Presentation,
+  Search,
+  Sparkles,
+  Youtube,
+} from "lucide-react";
+import SyllabusChecklist from "@/components/SyllabusChecklist";
+import ResourceCard from "@/components/ResourceCard";
+import VideoCard from "@/components/VideoCard";
+import PdfViewerModal from "@/components/PdfViewerModal";
+import GeminiChatPanel from "@/components/ai/GeminiChatPanel";
+import { useAi } from "@/components/ai/AiContext";
+import {
+  RESOURCE_CATEGORIES,
+  type ResourceCategory,
+  type StudyResource,
+  type SubjectSyllabus,
+  type VideoResource,
+} from "@/types/study";
+
+type TabId = ResourceCategory | "videos" | "syllabus-tracker";
+
+function getTabIcon(id: TabId) {
+  switch (id) {
+    case "syllabus-tracker":
+      return ListChecks;
+    case "pyq":
+      return FileText;
+    case "rg-solved":
+      return BookOpen;
+    case "digital-notes":
+      return FileCode2;
+    case "handwritten-notes":
+      return PenTool;
+    case "teacher-resource":
+      return Presentation;
+    case "videos":
+      return Youtube;
+    default:
+      return FileText;
+  }
+}
+
+export default function SubjectHubClient({
+  syllabus,
+  resources,
+  videos,
+}: {
+  syllabus: SubjectSyllabus;
+  resources: StudyResource[];
+  videos: VideoResource[];
+}) {
+  const [activeTab, setActiveTab] = useState<TabId>("syllabus-tracker");
+  const [selectedUnit, setSelectedUnit] = useState<1 | 2 | 3 | 4 | "all">("all");
+  const [search, setSearch] = useState("");
+  const [survivalMode, setSurvivalMode] = useState(false);
+  const [previewResource, setPreviewResource] = useState<StudyResource | null>(null);
+
+  const { openDrawer } = useAi();
+
+  const filteredResources = useMemo(() => {
+    const query = search.trim().toLowerCase();
+    return resources.filter((res) => {
+      if (activeTab !== "syllabus-tracker" && activeTab !== "videos") {
+        if (res.category !== activeTab) return false;
+      }
+      if (
+        selectedUnit !== "all" &&
+        !res.units.includes("all") &&
+        !res.units.includes(selectedUnit)
+      ) {
+        return false;
+      }
+      if (survivalMode && !res.highYield) return false;
+      if (query) {
+        const hay = `${res.title} ${res.description ?? ""} ${res.sourceTag ?? ""}`.toLowerCase();
+        if (!hay.includes(query)) return false;
+      }
+      return true;
+    });
+  }, [resources, activeTab, selectedUnit, survivalMode, search]);
+
+  const filteredVideos = useMemo(() => {
+    const query = search.trim().toLowerCase();
+    return videos.filter((vid) => {
+      if (
+        selectedUnit !== "all" &&
+        !vid.units.includes("all") &&
+        !vid.units.includes(selectedUnit)
+      ) {
+        return false;
+      }
+      if (survivalMode && !vid.highYield) return false;
+      if (query) {
+        const hay = `${vid.title} ${vid.channel} ${vid.description ?? ""}`.toLowerCase();
+        if (!hay.includes(query)) return false;
+      }
+      return true;
+    });
+  }, [videos, selectedUnit, survivalMode, search]);
+
+  const activeCategoryMeta = RESOURCE_CATEGORIES.find((c) => c.id === activeTab);
+
+  return (
+    <div className="mx-auto grid w-full max-w-[1440px] flex-1 grid-cols-1 lg:grid-cols-[1fr_380px]">
+      {/* Main Subject Vault Column */}
+      <div className="flex flex-col gap-5 px-4 py-6 sm:px-6 lg:px-8 lg:py-8">
+        {/* Subject Header Card */}
+        <section className="ink-card-md flex flex-col justify-between gap-4 p-5 lg:flex-row lg:items-center">
+          <div>
+            <div className="flex flex-wrap items-center gap-2 font-mono text-xs">
+              <span className="rounded-sm bg-light-surface-variant px-2 py-0.5 font-semibold text-light-primary dark:bg-dark-surface-variant dark:text-dark-primary">
+                {syllabus.courseCode} • P. Code 3232
+              </span>
+              <Link
+                href="/datesheet"
+                className="inline-flex items-center gap-1 rounded-sm bg-light-tertiary-container px-2 py-0.5 font-medium text-light-on-tertiary-container"
+              >
+                <CalendarDays className="h-3 w-3" />
+                Exam: 01 Jan 2027
+              </Link>
+            </div>
+            <h1 className="mt-2 font-headline text-2xl font-bold text-light-on-surface sm:text-3xl dark:text-dark-on-surface">
+              {syllabus.subjectName} Vault
+            </h1>
+            <p className="mt-1 max-w-2xl text-xs text-light-on-surface-variant sm:text-sm dark:text-dark-on-surface-variant">
+              7-in-1 MDU exam desk: official syllabus checklist, PYQs, RG-style solved
+              guides, digital &amp; handwritten notes, teacher docs, and one-shot videos.
+            </p>
+          </div>
+
+          <div className="flex flex-wrap items-center gap-2">
+            <button
+              type="button"
+              onClick={() => setSurvivalMode((v) => !v)}
+              className={
+                survivalMode
+                  ? "ink-btn-primary px-3.5 py-2 text-xs font-semibold"
+                  : "ink-btn-secondary px-3.5 py-2 text-xs font-semibold"
+              }
+            >
+              <Flame className="h-3.5 w-3.5" />
+              Pass-or-Cry Mode: {survivalMode ? "ON" : "OFF"}
+            </button>
+            <button
+              type="button"
+              onClick={() =>
+                openDrawer({
+                  subjectContext: `${syllabus.courseCode} ${syllabus.subjectName}`,
+                  unitContext:
+                    selectedUnit === "all" ? "Full Syllabus" : `Unit ${selectedUnit}`,
+                  prompt:
+                    selectedUnit === "all"
+                      ? "Give me a 3-hour emergency revision plan for MDU Software Engineering Units I–IV."
+                      : `Give me the most important MDU questions and answers from Unit ${selectedUnit} of Software Engineering.`,
+                  openSidebar: typeof window !== "undefined" && window.innerWidth < 1024,
+                })
+              }
+              className="ink-btn-tertiary px-3.5 py-2 text-xs font-semibold lg:hidden"
+            >
+              <Sparkles className="h-3.5 w-3.5" />
+              Ask AI
+            </button>
+          </div>
+        </section>
+
+        {/* Category Tabs */}
+        <div className="flex gap-2 overflow-x-auto pb-1">
+          {RESOURCE_CATEGORIES.map((cat) => {
+            const Icon = getTabIcon(cat.id);
+            const active = activeTab === cat.id;
+            return (
+              <button
+                key={cat.id}
+                type="button"
+                onClick={() => setActiveTab(cat.id)}
+                className={`inline-flex shrink-0 items-center gap-1.5 rounded px-3 py-1.5 text-xs font-semibold transition-colors ${
+                  active
+                    ? "border border-ink-border bg-light-primary text-light-on-primary shadow-ink-sm dark:border-dark-outline dark:bg-dark-primary dark:text-dark-on-primary"
+                    : "border border-subtle-border bg-light-surface-container-lowest text-light-on-surface hover:border-ink-border dark:border-dark-outline-variant dark:bg-dark-surface-container-lowest dark:text-dark-on-surface"
+                }`}
+              >
+                <Icon className="h-3.5 w-3.5" />
+                {cat.shortLabel}
+              </button>
+            );
+          })}
+        </div>
+
+        {/* Unit Filter + Search Bar */}
+        <div className="ink-card flex flex-col justify-between gap-2.5 p-3 sm:flex-row sm:items-center">
+          <div className="flex flex-wrap items-center gap-1.5">
+            {(["all", 1, 2, 3, 4] as const).map((unit) => {
+              const active = selectedUnit === unit;
+              return (
+                <button
+                  key={String(unit)}
+                  type="button"
+                  onClick={() => setSelectedUnit(unit)}
+                  className={`rounded-sm px-2.5 py-1 font-mono text-xs font-semibold transition-colors ${
+                    active
+                      ? "bg-light-tertiary text-light-on-tertiary dark:bg-dark-tertiary dark:text-dark-on-tertiary"
+                      : "bg-light-surface-container text-light-on-surface hover:bg-light-surface-container-high dark:bg-dark-surface-container dark:text-dark-on-surface"
+                  }`}
+                >
+                  {unit === "all" ? "All Units" : `Unit ${unit}`}
+                </button>
+              );
+            })}
+          </div>
+
+          {activeTab !== "syllabus-tracker" && (
+            <div className="relative w-full sm:max-w-xs">
+              <Search className="pointer-events-none absolute left-2.5 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-light-on-surface-variant dark:text-dark-on-surface-variant" />
+              <input
+                type="search"
+                value={search}
+                onChange={(e) => setSearch(e.target.value)}
+                placeholder={`Search ${activeCategoryMeta?.shortLabel.toLowerCase() ?? "resources"}...`}
+                className="w-full rounded border-2 border-ink-border bg-light-surface-container-lowest py-1.5 pl-8 pr-2.5 text-xs text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:outline-none dark:border-dark-outline dark:bg-dark-surface-container-lowest dark:text-dark-on-surface"
+              />
+            </div>
+          )}
+        </div>
+
+        {/* Active Tab Content */}
+        {activeTab === "syllabus-tracker" ? (
+          <SyllabusChecklist
+            syllabus={syllabus}
+            selectedUnit={selectedUnit}
+            survivalMode={survivalMode}
+          />
+        ) : activeTab === "videos" ? (
+          <div className="space-y-3">
+            <p className="text-xs text-light-on-surface-variant dark:text-dark-on-surface-variant">
+              {activeCategoryMeta?.description}
+            </p>
+            {filteredVideos.length === 0 ? (
+              <div className="rounded-md border-2 border-dashed border-subtle-border p-10 text-center text-xs text-light-on-surface-variant dark:border-dark-outline-variant dark:text-dark-on-surface-variant">
+                Nothing here bro — you&apos;re larping with that filter. Try turning off
+                Pass-or-Cry Mode or selecting &ldquo;All Units&rdquo;.
+              </div>
+            ) : (
+              <div className="grid gap-4 md:grid-cols-2">
+                {filteredVideos.map((vid) => (
+                  <VideoCard key={vid.id} video={vid} />
+                ))}
+              </div>
+            )}
+          </div>
+        ) : (
+          <div className="space-y-3">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <p className="text-xs text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                {activeCategoryMeta?.description}
+              </p>
+              {activeTab === "rg-solved" && (
+                <span className="rounded-sm bg-light-surface-variant px-2 py-0.5 font-mono text-[10px] font-semibold text-light-primary dark:bg-dark-surface-variant dark:text-dark-primary">
+                  Prefer original/authorized answers over copyrighted RG scans
+                </span>
+              )}
+            </div>
+
+            {filteredResources.length === 0 ? (
+              <div className="rounded-md border-2 border-dashed border-subtle-border p-10 text-center text-xs text-light-on-surface-variant dark:border-dark-outline-variant dark:text-dark-on-surface-variant">
+                Nothing here bro — you&apos;re larping with that filter. Try clearing the
+                search or choosing &ldquo;All Units&rdquo;.
+              </div>
+            ) : (
+              <div className="grid gap-4 md:grid-cols-2">
+                {filteredResources.map((res) => (
+                  <ResourceCard
+                    key={res.id}
+                    resource={res}
+                    onPreview={setPreviewResource}
+                    onAskAi={(r) =>
+                      openDrawer({
+                        subjectContext: `${syllabus.courseCode} ${syllabus.subjectName}`,
+                        unitContext: r.units.includes("all")
+                          ? "Full Syllabus"
+                          : `Unit ${r.units.join(", ")}`,
+                        prompt: `Help me revise "${r.title}" for MDU B.Tech CSE 5th Sem Software Engineering. Give the most probable exam questions and crisp points.`,
+                        openSidebar:
+                          typeof window !== "undefined" && window.innerWidth < 1024,
+                      })
+                    }
+                  />
+                ))}
+              </div>
+            )}
+          </div>
+        )}
+      </div>
+
+      {/* Right: Docked Gemini Study Tutor Sidebar */}
+      <aside
+        aria-label="Gemini Study Tutor"
+        className="hidden border-l-2 border-ink-border lg:sticky lg:top-[58px] lg:flex lg:h-[calc(100vh-58px)] lg:flex-col dark:border-dark-outline"
+      >
+        <GeminiChatPanel />
+      </aside>
+
+      <PdfViewerModal
+        resource={previewResource}
+        onClose={() => setPreviewResource(null)}
+      />
+    </div>
+  );
+}

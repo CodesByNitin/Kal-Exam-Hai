@@ -1,0 +1,67 @@
+[
+  {
+    "id": "se-vid-full",
+    "title": "Software Engineering Full Subject One-Shot (MDU Exam Prep)",
+    "channel": "Paste verified channel name",
+    "youtubeId": "",
+    "searchUrl": "https://www.youtube.com/results?search_query=software+engineering+one+shot+btech+semester+exam",
+    "units": ["all"],
+    "duration": "3–5 hrs",
+    "language": "Hinglish",
+    "highYield": true,
+    "isPlaceholder": true,
+    "description": "Paste a verified 11-character YouTube video ID into youtubeId in videos.json to enable the in-page embed."
+  },
+  {
+    "id": "se-vid-u1",
+    "title": "Unit I One-Shot: SDLC Models, Waterfall, Spiral & COCOMO Numericals",
+    "channel": "Paste verified channel name",
+    "youtubeId": "",
+    "searchUrl": "https://www.youtube.com/results?search_query=SDLC+models+and+COCOMO+model+numerical+software+engineering",
+    "units": [1],
+    "duration": "~1 hr",
+    "language": "Hinglish",
+    "highYield": true,
+    "isPlaceholder": true,
+    "description": "Best watched at 1.5x before practicing 2 COCOMO & Function Point numericals."
+  },
+  {
+    "id": "se-vid-u2",
+    "title": "Unit II One-Shot: Requirements, DFD Levels, ER Diagram & SRS",
+    "channel": "Paste verified channel name",
+    "youtubeId": "",
+    "searchUrl": "https://www.youtube.com/results?search_query=software+engineering+DFD+ER+diagram+SRS+one+shot",
+    "units": [2],
+    "duration": "~1 hr",
+    "language": "Hinglish",
+    "highYield": true,
+    "isPlaceholder": true,
+    "description": "Pause and draw at least one Level-1 DFD yourself — practically guaranteed exam points."
+  },
+  {
+    "id": "se-vid-u3",
+    "title": "Unit III One-Shot: Cohesion/Coupling, White-Box vs Black-Box Testing & Re-engineering",
+    "channel": "Paste verified channel name",
+    "youtubeId": "",
+    "searchUrl": "https://www.youtube.com/results?search_query=software+testing+white+box+black+box+cohesion+coupling+one+shot",
+    "units": [3],
+    "duration": "~1.5 hrs",
+    "language": "Hinglish",
+    "highYield": true,
+    "isPlaceholder": true,
+    "description": "Focus heavily on Cyclomatic Complexity and testing strategies."
+  },
+  {
+    "id": "se-vid-u4",
+    "title": "Unit IV One-Shot: SQA, FTR, Reliability, ISO 9000, SCM & CASE Tools",
+    "channel": "Paste verified channel name",
+    "youtubeId": "",
+    "searchUrl": "https://www.youtube.com/results?search_query=SQA+ISO+9000+SCM+CASE+tools+software+engineering+one+shot",
+    "units": [4],
+    "duration": "~45 min",
+    "language": "Hinglish",
+    "highYield": true,
+    "isPlaceholder": true,
+    "description": "Fastest unit to revise right before going to sleep (or on the bus to the exam center)."
+  }
+]

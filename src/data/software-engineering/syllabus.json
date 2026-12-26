@@ -1,0 +1,102 @@
+{
+  "subjectSlug": "software-engineering",
+  "subjectName": "Software Engineering",
+  "courseCode": "PEC-CSE-311-G",
+  "university": "MDU Rohtak & Affiliated Colleges",
+  "semester": "B.Tech CSE — 5th Semester",
+  "schemeNote": "Based on MDU G-scheme syllabus structure. Cross-check your college's active scheme PDF for any code or minor topic updates.",
+  "examPattern": {
+    "duration": "3 Hours",
+    "totalMarks": 100,
+    "theoryMarks": 75,
+    "internalMarks": 25,
+    "totalQuestions": 9,
+    "attemptQuestions": 5,
+    "patternNotes": [
+      "Question 1 is compulsory and contains short-answer questions spanning all four units.",
+      "Two long-answer questions are set from each of Units I, II, III, and IV.",
+      "Attempt 5 questions in total: Q1 (compulsory) + at least 1 question from each unit.",
+      "Night-before hack: master 1 strong diagram + comparison table per unit for guaranteed partial & structure marks."
+    ]
+  },
+  "units": [
+    {
+      "unit": 1,
+      "title": "Unit I: Introduction, SDLC Models & Project Estimation",
+      "shortTitle": "SDLC & COCOMO",
+      "focusSummary": "Frequently produces 1 guaranteed theory question on SDLC models and 1 numerical/concept question on COCOMO or Function Point metrics.",
+      "keyDiagrams": ["Waterfall Model", "Spiral Model (4 quadrants)", "Prototype Model Loop", "COCOMO Mode Comparison Table"],
+      "topics": [
+        { "id": "u1-crisis", "title": "Evolution of Software Engineering & Software Crisis", "highYield": false, "examTip": "Common Q1 short-answer definition." },
+        { "id": "u1-char", "title": "Software Products, Characteristics & Evolving Role of Software", "highYield": false },
+        { "id": "u1-principles", "title": "Principles of Software Engineering & Programming-in-the-small vs Programming-in-the-large", "highYield": false },
+        { "id": "u1-waterfall", "title": "Waterfall Model (phases, pros, cons, when to use)", "highYield": true, "examTip": "Almost always paired with Spiral or Prototype comparison." },
+        { "id": "u1-prototype", "title": "Prototype Model", "highYield": true },
+        { "id": "u1-spiral", "title": "Spiral Model (risk analysis & 4 quadrants)", "highYield": true, "examTip": "Draw the spiral diagram cleanly for easy marks." },
+        { "id": "u1-evolutionary", "title": "Evolutionary Development & Iterative Enhancement Models", "highYield": false },
+        { "id": "u1-pm", "title": "Software Project Management Concepts & Project Planning", "highYield": false },
+        { "id": "u1-metrics", "title": "Process & Project Metrics — Size Estimation (LOC, Function Point)", "highYield": true, "examTip": "Practice 1 Function Point numerical (UFP × CAF)." },
+        { "id": "u1-cocomo", "title": "COCOMO Model (Basic, Intermediate, Organic/Semi-detached/Embedded)", "highYield": true, "examTip": "Memorize a, b, c, d coefficients and solve 2 numericals." }
+      ]
+    },
+    {
+      "unit": 2,
+      "title": "Unit II: Requirement Analysis, DFD, ER & SRS",
+      "shortTitle": "SRS, DFD & ER",
+      "focusSummary": "High-scoring drawing unit. Examiners regularly ask you to draw a Level-0/Level-1 DFD or ER diagram for a real-world system plus SRS characteristics.",
+      "keyDiagrams": ["Level-0 Context DFD", "Level-1 DFD", "ER Diagram Notation", "IEEE SRS Outline"],
+      "topics": [
+        { "id": "u2-re-process", "title": "Requirements Engineering Process (Groundwork & Elicitation)", "highYield": true },
+        { "id": "u2-usecases", "title": "Developing Use Cases & Building the Requirements Model", "highYield": false },
+        { "id": "u2-validate", "title": "Negotiating & Validating Requirements", "highYield": false },
+        { "id": "u2-dfd", "title": "Data Flow Diagrams (DFD — Level 0, 1, 2 & rules)", "highYield": true, "examTip": "Practice Library Management / Hospital / Railway Booking DFD." },
+        { "id": "u2-dd", "title": "Data Dictionaries (notation & purpose)", "highYield": false, "examTip": "Frequent Q1 short note." },
+        { "id": "u2-er", "title": "Entity-Relationship (ER) Diagrams", "highYield": true },
+        { "id": "u2-srs-nature", "title": "Nature & Organization of a Software Requirements Specification (SRS)", "highYield": true },
+        { "id": "u2-srs-char", "title": "Characteristics of a Good SRS (Complete, Consistent, Verifiable, etc.)", "highYield": true, "examTip": "Top-repeated 15-mark theory question." }
+      ]
+    },
+    {
+      "unit": 3,
+      "title": "Unit III: Design Process, Testing, Debugging & Re-engineering",
+      "shortTitle": "Design & Testing",
+      "focusSummary": "Largest unit with two reliable exam angles: Modularity/Cohesion/Coupling & Architecture OR White-box vs Black-box Testing strategies.",
+      "keyDiagrams": ["Cohesion vs Coupling Scale", "Transform vs Transaction Flow", "Testing Hierarchy (Unit → System)", "Re-engineering vs Reverse Engineering"],
+      "topics": [
+        { "id": "u3-design-concepts", "title": "Design Concepts: Abstraction, Architecture, Patterns, Separation of Concerns", "highYield": true },
+        { "id": "u3-modularity", "title": "Modularity, Information Hiding, Functional Independence (Cohesion & Coupling), Refinement", "highYield": true, "examTip": "Memorize types of Cohesion (high is good) & Coupling (low is good)." },
+        { "id": "u3-arch", "title": "Architectural Design, Data Design & Alternative Architectures", "highYield": false },
+        { "id": "u3-mapping", "title": "Transform Flow, Transaction Flow & Transform Mapping", "highYield": true },
+        { "id": "u3-testing-fund", "title": "Software Testing Fundamentals (Objectives, Principles, Testability)", "highYield": false },
+        { "id": "u3-wb-bb", "title": "Test Case Design: White-box Testing & Black-box Testing", "highYield": true, "examTip": "Include Cyclomatic Complexity V(G) formula and Equivalence Partitioning." },
+        { "id": "u3-strategies", "title": "Verification vs Validation; Unit, Integration, Validation, Alpha/Beta & System Testing", "highYield": true, "examTip": "Very common comparison + diagram question." },
+        { "id": "u3-system-types", "title": "System Testing Types (Recovery, Security, Stress, Performance)", "highYield": false },
+        { "id": "u3-debugging", "title": "Debugging Process & Approaches", "highYield": false },
+        { "id": "u3-reeng", "title": "Software Re-engineering, Reverse Engineering, Restructuring & Forward Engineering", "highYield": true, "examTip": "Classic Q1 + long-note combo." }
+      ]
+    },
+    {
+      "unit": 4,
+      "title": "Unit IV: Quality Assurance, Reliability, ISO 9000, SCM & CASE",
+      "shortTitle": "SQA, ISO & CASE",
+      "focusSummary": "Easiest unit to memorize in 60 minutes! Short, structured bullet-point answers score very well here.",
+      "keyDiagrams": ["Defect Cost Amplification Curve", "FTR Review Flow", "SCM Process Cycle", "CASE Architecture / Repository"],
+      "topics": [
+        { "id": "u4-sqa", "title": "Quality Concepts & Software Quality Assurance (SQA) Activities", "highYield": true },
+        { "id": "u4-defects", "title": "Cost Impact of Software Defects & Defect Amplification/Removal", "highYield": false },
+        { "id": "u4-ftr", "title": "Formal Technical Reviews (Review meeting, reporting, record keeping, guidelines)", "highYield": true },
+        { "id": "u4-stat-sqa", "title": "Formal Approaches to SQA & Statistical SQA", "highYield": false },
+        { "id": "u4-reliability", "title": "Software Reliability & Measures of Reliability / Availability (MTTF, MTTR, MTBF)", "highYield": true, "examTip": "Memorize Availability = MTBF / (MTBF + MTTR) × 100." },
+        { "id": "u4-iso", "title": "ISO 9000 Quality Standards & ISO 9001 Approach", "highYield": true, "examTip": "Top-repeated Unit IV theory question." },
+        { "id": "u4-scm", "title": "Software Configuration Management (SCM)", "highYield": true },
+        { "id": "u4-case", "title": "CASE Tools, Building Blocks, Integrated CASE Environments & Repository", "highYield": true, "examTip": "Easy diagram + bullet points." }
+      ]
+    }
+  ],
+  "referenceBooks": [
+    { "title": "Software Engineering: A Practitioner's Approach", "author": "Roger S. Pressman", "publisher": "McGraw-Hill" },
+    { "title": "Software Engineering", "author": "Ian Sommerville", "publisher": "Pearson Education" },
+    { "title": "Fundamentals of Software Engineering", "author": "Rajib Mall", "publisher": "PHI Learning" },
+    { "title": "Software Engineering", "author": "Nasib Singh Gill", "publisher": "Khanna Book Publishing" }
+  ]
+}
