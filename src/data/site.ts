@@ -1,7 +1,7 @@
 export const SITE_CONTACT = {
-  githubUrl: "https://github.com/your-username",
-  githubLabel: "@your-username",
-  instagramUrl: "https://instagram.com/your-handle",
-  instagramLabel: "@your-handle",
-  email: "your-email@example.com",
+  githubUrl: "https://github.com/CodesByNitin",
+  githubLabel: "@CodesByNitin",
+  instagramUrl: "https://instagram.com/nitin_xd",
+  instagramLabel: "@nitin_xd",
+  email: "nitinpatel.codes@gmail.com",
 } as const;
