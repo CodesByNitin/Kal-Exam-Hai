@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 import { AiProvider } from "@/components/ai/AiContext";
 import { ThemeProvider } from "@/components/ThemeProvider";
@@ -66,6 +67,7 @@ export default function RootLayout({
             <GeminiDrawer />
           </AiProvider>
         </ThemeProvider>
+        <Analytics />
       </body>
     </html>
   );
