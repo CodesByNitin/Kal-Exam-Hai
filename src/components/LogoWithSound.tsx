@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import Link from "next/link";
 
 let sharedAudio: HTMLAudioElement | null = null;
@@ -19,6 +19,75 @@ function playLogoAudio() {
   } catch {
     // Ignore audio API errors on unsupported devices.
   }
+}
+
+const PHRASES: { text: string; holdMs: number }[] = [
+  { text: "Kal Exam Hai", holdMs: 3500 },
+  { text: "Click Here", holdMs: 2000 },
+];
+
+type Phase = "holding" | "deleting" | "pausing" | "typing";
+
+function TypewriterBrand() {
+  const [phraseIndex, setPhraseIndex] = useState(0);
+  const [displayText, setDisplayText] = useState(PHRASES[0].text);
+  const [phase, setPhase] = useState<Phase>("holding");
+
+  useEffect(() => {
+    const current = PHRASES[phraseIndex];
+    let delay = 75;
+    let timer: number;
+
+    if (phase === "holding") {
+      delay = current.holdMs;
+      timer = window.setTimeout(() => setPhase("deleting"), delay);
+    } else if (phase === "deleting") {
+      if (displayText.length > 0) {
+        delay = 50;
+        timer = window.setTimeout(
+          () => setDisplayText((prev) => prev.slice(0, -1)),
+          delay
+        );
+      } else {
+        setPhase("pausing");
+        return;
+      }
+    } else if (phase === "pausing") {
+      delay = 220;
+      timer = window.setTimeout(() => {
+        setPhraseIndex((prev) => (prev + 1) % PHRASES.length);
+        setPhase("typing");
+      }, delay);
+    } else {
+      // typing
+      if (displayText.length < current.text.length) {
+        delay = 70;
+        timer = window.setTimeout(
+          () => setDisplayText(current.text.slice(0, displayText.length + 1)),
+          delay
+        );
+      } else {
+        setPhase("holding");
+        return;
+      }
+    }
+
+    return () => window.clearTimeout(timer);
+  }, [phraseIndex, displayText, phase]);
+
+  const isBlinking = phase === "holding" || phase === "pausing";
+
+  return (
+    <span className="inline-flex min-w-[116px] items-center whitespace-nowrap font-headline text-base font-bold text-light-on-surface dark:text-dark-on-surface">
+      <span>{displayText}</span>
+      <span
+        aria-hidden="true"
+        className={`ml-0.5 inline-block h-[1.05em] w-[2px] rounded-full bg-light-primary dark:bg-dark-primary ${
+          isBlinking ? "animate-caret-blink" : "opacity-100"
+        }`}
+      />
+    </span>
+  );
 }
 
 export default function LogoWithSound({
@@ -63,6 +132,7 @@ export default function LogoWithSound({
     <Link
       href="/"
       onClick={handleClick}
+      aria-label="Kal Exam Hai"
       title="Click for motivation"
       className="flex items-center gap-2.5 transition-transform active:scale-95"
     >
@@ -74,9 +144,7 @@ export default function LogoWithSound({
         }`}
       />
       <div className="flex flex-col leading-none">
-        <span className="font-headline text-base font-bold text-light-on-surface dark:text-dark-on-surface">
-          Kal Exam Hai
-        </span>
+        <TypewriterBrand />
         <span className="mt-0.5 font-mono text-[11px] font-medium text-light-on-surface-variant dark:text-dark-on-surface-variant">
           MDU Rohtak • CSE 5th Sem
         </span>

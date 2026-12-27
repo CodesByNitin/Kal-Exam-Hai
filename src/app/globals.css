@@ -59,6 +59,21 @@ html.dark ::-webkit-scrollbar-thumb {
   background: #3a3f42;
 }
 
+@keyframes caret-blink {
+  0%,
+  45% {
+    opacity: 1;
+  }
+  55%,
+  100% {
+    opacity: 0;
+  }
+}
+
+.animate-caret-blink {
+  animation: caret-blink 0.9s ease-in-out infinite;
+}
+
 @media print {
   header,
   footer,
