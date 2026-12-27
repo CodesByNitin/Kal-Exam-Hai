@@ -115,40 +115,42 @@ export default function HomeClient() {
       {/* Editorial Study Desk */}
       <div className="flex flex-col gap-10 px-4 py-6 sm:px-6 lg:px-8 lg:py-8">
         {/* Hero Section */}
-        <section aria-labelledby="hero-heading" className="flex flex-col gap-6">
-          <div className="flex max-w-3xl flex-col gap-4">
-            <div className="flex flex-wrap items-center gap-2">
-              <span className="inline-flex items-center gap-1.5 rounded-sm border border-ink-border bg-light-surface-variant px-2.5 py-1 font-mono text-xs font-medium text-light-on-surface-variant dark:border-dark-outline dark:bg-dark-surface-variant dark:text-dark-on-surface-variant">
-                <GraduationCap className="h-3.5 w-3.5 text-light-primary dark:text-dark-primary" />
-                MDU &amp; Affiliated Colleges • G-Scheme
-              </span>
-              <Link
-                href="/datesheet"
-                className="inline-flex items-center gap-1.5 rounded-sm border border-light-tertiary bg-light-tertiary-container px-2.5 py-1 font-mono text-xs font-medium text-light-on-tertiary-container transition-opacity hover:opacity-90"
+        <section aria-labelledby="hero-heading" className="flex flex-col gap-6 lg:gap-8">
+          <div className="flex flex-col gap-6 lg:grid lg:grid-cols-[1.15fr_0.85fr] lg:items-center lg:gap-10">
+            <div className="flex max-w-3xl flex-col gap-4 lg:gap-5">
+              <div className="flex flex-wrap items-center gap-2">
+                <span className="inline-flex items-center gap-1.5 rounded-sm border border-ink-border bg-light-surface-variant px-2.5 py-1 font-mono text-xs font-medium text-light-on-surface-variant lg:px-3 lg:py-1.5 dark:border-dark-outline dark:bg-dark-surface-variant dark:text-dark-on-surface-variant">
+                  <GraduationCap className="h-3.5 w-3.5 text-light-primary dark:text-dark-primary" />
+                  MDU &amp; Affiliated Colleges • G-Scheme
+                </span>
+                <Link
+                  href="/datesheet"
+                  className="inline-flex items-center gap-1.5 rounded-sm border border-light-tertiary bg-light-tertiary-container px-2.5 py-1 font-mono text-xs font-medium text-light-on-tertiary-container transition-opacity hover:opacity-90 lg:px-3 lg:py-1.5"
+                >
+                  <CalendarDays className="h-3.5 w-3.5" />
+                  Dec-2026 Datesheet Live →
+                </Link>
+              </div>
+
+              <h1
+                id="hero-heading"
+                className="font-headline text-4xl font-bold leading-[1.1] tracking-tight text-light-on-surface sm:text-[54px] sm:leading-[60px] lg:text-[64px] lg:leading-[68px] dark:text-dark-on-surface"
               >
-                <CalendarDays className="h-3.5 w-3.5" />
-                Dec-2026 Datesheet Live →
-              </Link>
+                Kal exam hai?
+                <br />
+                Let&apos;s lock in.
+              </h1>
+
+              <p className="max-w-2xl text-base leading-relaxed text-light-on-surface-variant lg:text-[17px] lg:leading-7 dark:text-dark-on-surface-variant">
+                Syllabus, previous year papers, RG solved guides, handwritten and digital
+                notes, teacher slides, official Dec-2026 datesheet, and YouTube
+                one-shots — paired with a Gemini tutor when you need a 15-mark answer fast.
+              </p>
             </div>
 
-            <h1
-              id="hero-heading"
-              className="font-headline text-4xl font-bold leading-[1.1] tracking-tight text-light-on-surface sm:text-[54px] sm:leading-[60px] dark:text-dark-on-surface"
-            >
-              Kal exam hai?
-              <br />
-              Let&apos;s lock in.
-            </h1>
-
-            <p className="max-w-2xl text-base leading-relaxed text-light-on-surface-variant dark:text-dark-on-surface-variant">
-              Syllabus, previous year papers, RG solved guides, handwritten and digital
-              notes, teacher slides, official Dec-2026 datesheet, and YouTube
-              one-shots — paired with a Gemini tutor when you need a 15-mark answer fast.
-            </p>
+            {/* Avengers: Doomsday-style Upcoming Exam Countdown */}
+            <DoomsdayCountdown />
           </div>
-
-          {/* Avengers: Doomsday-style Upcoming Exam Countdown */}
-          <DoomsdayCountdown />
 
           {/* Search + Filter Card */}
           <div className="ink-card-md flex flex-col gap-4 p-4">

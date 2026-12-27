@@ -30,7 +30,7 @@ export default function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-30 border-b-2 border-ink-border bg-light-surface-container-lowest px-4 py-2 dark:border-dark-outline dark:bg-dark-surface-container-lowest lg:px-6">
+    <header className="sticky top-0 z-30 border-b-2 border-dashed border-ink-border/60 bg-light-surface-container-lowest px-4 py-2.5 dark:border-dark-outline/70 dark:bg-dark-surface-container-lowest lg:px-6">
       <div className="mx-auto flex max-w-[1440px] items-center justify-between gap-4 md:grid md:grid-cols-[1fr_auto_1fr]">
         <div className="flex items-center md:justify-self-start">
           <LogoWithSound variant="navbar" />
@@ -38,7 +38,7 @@ export default function Navbar() {
 
         <nav
           aria-label="Primary sections"
-          className="hidden items-center justify-center gap-6 md:flex md:justify-self-center"
+          className="hidden items-center justify-center gap-2 md:flex md:justify-self-center"
         >
           {NAV_LINKS.map((link) => {
             const active =
@@ -52,10 +52,10 @@ export default function Navbar() {
                 key={link.href}
                 href={link.href}
                 onClick={link.href === "/subjects/software-engineering" ? playLockInAudioOnce : undefined}
-                className={`whitespace-nowrap text-sm font-semibold transition-colors ${
+                className={`whitespace-nowrap rounded-lg px-3.5 py-1.5 font-mono text-xs font-semibold uppercase tracking-wider transition-all ${
                   active
-                    ? "text-light-primary dark:text-dark-primary"
-                    : "text-light-on-surface-variant hover:text-light-primary dark:text-dark-on-surface-variant dark:hover:text-dark-primary"
+                    ? "border border-ink-border bg-light-primary text-light-on-primary shadow-ink-sm dark:border-dark-outline dark:bg-dark-primary dark:text-dark-on-primary dark:shadow-ink-dark-sm"
+                    : "border border-transparent text-light-on-surface-variant hover:border-subtle-border hover:bg-light-surface-container-low hover:text-light-primary dark:text-dark-on-surface-variant dark:hover:border-dark-outline-variant dark:hover:bg-dark-surface-container-low dark:hover:text-dark-primary"
                 }`}
               >
                 {link.label}
