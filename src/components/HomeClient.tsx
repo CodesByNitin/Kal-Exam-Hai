@@ -134,7 +134,7 @@ export default function HomeClient() {
 
               <h1
                 id="hero-heading"
-                className="font-headline text-6xl font-bold leading-[1.1] tracking-tight text-light-on-surface sm:text-[54px] sm:leading-[60px] lg:text-[64px] lg:leading-[68px] dark:text-dark-on-surface"
+                className="font-headline text-[53px] font-bold leading-[1.1] tracking-tight text-light-on-surface sm:text-[54px] sm:leading-[60px] lg:text-[64px] lg:leading-[68px] dark:text-dark-on-surface"
               >
                 Kal exam hai?
                 <br />
