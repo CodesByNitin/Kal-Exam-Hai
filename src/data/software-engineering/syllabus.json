@@ -2,9 +2,23 @@
   "subjectSlug": "software-engineering",
   "subjectName": "Software Engineering",
   "courseCode": "PEC-CSE-311-G",
+  "category": "Professional Elective Course",
+  "credits": "L:3  T:0  P:0  •  3 Credits",
   "university": "MDU Rohtak & Affiliated Colleges",
   "semester": "B.Tech CSE — 5th Semester",
-  "schemeNote": "Based on MDU G-scheme syllabus structure. Cross-check your college's active scheme PDF for any code or minor topic updates.",
+  "schemeNote": "Aligned directly to the official MDU PEC CSE-311G syllabus PDF. Repeat counts & Lowkey Guaranteed badges are analyzed across all 4 uploaded PYQs (Dec 2022, Nov 2023, Dec 2024, Dec 2025).",
+  "objectives": [
+    "Be successful professionals in the field with solid fundamental knowledge of software engineering.",
+    "Utilize and exhibit strong communication and interpersonal skills, as well as professional and ethical principles when functioning as members and leaders of multi-disciplinary teams.",
+    "Apply foundations in software engineering to adapt to readily changing environments using the appropriate theory, principles and processes."
+  ],
+  "courseOutcomes": [
+    "Apply the software engineering lifecycle by demonstrating competence in communication, planning, analysis, design, construction, and deployment.",
+    "Work in one or more significant application domains.",
+    "Work as an individual and as part of a multidisciplinary team to develop and deliver quality software.",
+    "Demonstrate understanding of and apply current theories, models, and techniques that provide a basis for the software lifecycle.",
+    "Demonstrate ability to use the techniques and tools necessary for engineering practice."
+  ],
   "examPattern": {
     "duration": "3 Hours",
     "totalMarks": 100,
@@ -13,90 +27,238 @@
     "totalQuestions": 9,
     "attemptQuestions": 5,
     "patternNotes": [
-      "Question 1 is compulsory and contains short-answer questions spanning all four units.",
-      "Two long-answer questions are set from each of Units I, II, III, and IV.",
-      "Attempt 5 questions in total: Q1 (compulsory) + at least 1 question from each unit.",
-      "Night-before hack: master 1 strong diagram + comparison table per unit for guaranteed partial & structure marks."
+      "Examiner sets 9 questions total. Q1 is compulsory: 6 short parts × 2.5 marks = 15 marks across all 4 units.",
+      "Remaining 8 questions carry 15 marks each — 2 questions from each of Units 1, 2, 3, and 4.",
+      "Attempt 5 questions in total: Q1 (compulsory) + selecting 1 question from each unit.",
+      "PYQ Hack (2022–2025): Every single paper repeated SDLC models, COCOMO/Estimation, Design Concepts/Cohesion-Coupling, Testing, Arch Design, and CASE/ISO."
     ]
   },
   "units": [
     {
       "unit": 1,
-      "title": "Unit I: Introduction, SDLC Models & Project Estimation",
-      "shortTitle": "SDLC & COCOMO",
-      "focusSummary": "Frequently produces 1 guaranteed theory question on SDLC models and 1 numerical/concept question on COCOMO or Function Point metrics.",
-      "keyDiagrams": ["Waterfall Model", "Spiral Model (4 quadrants)", "Prototype Model Loop", "COCOMO Mode Comparison Table"],
+      "title": "Unit 1: Introduction & Software Project Management",
+      "shortTitle": "SDLC & Project Mgmt",
+      "focusSummary": "Guarantees 1 question on SDLC models (asked 4/4 papers!) + 1 question on Estimation/COCOMO, Staffing, or Risk Management.",
+      "keyDiagrams": ["Waterfall vs Spiral (4 Quadrants)", "Prototyping / RAD Loop", "COCOMO Mode Coefficients Table", "Risk Management Process"],
       "topics": [
-        { "id": "u1-crisis", "title": "Evolution of Software Engineering & Software Crisis", "highYield": false, "examTip": "Common Q1 short-answer definition." },
-        { "id": "u1-char", "title": "Software Products, Characteristics & Evolving Role of Software", "highYield": false },
-        { "id": "u1-principles", "title": "Principles of Software Engineering & Programming-in-the-small vs Programming-in-the-large", "highYield": false },
-        { "id": "u1-waterfall", "title": "Waterfall Model (phases, pros, cons, when to use)", "highYield": true, "examTip": "Almost always paired with Spiral or Prototype comparison." },
-        { "id": "u1-prototype", "title": "Prototype Model", "highYield": true },
-        { "id": "u1-spiral", "title": "Spiral Model (risk analysis & 4 quadrants)", "highYield": true, "examTip": "Draw the spiral diagram cleanly for easy marks." },
-        { "id": "u1-evolutionary", "title": "Evolutionary Development & Iterative Enhancement Models", "highYield": false },
-        { "id": "u1-pm", "title": "Software Project Management Concepts & Project Planning", "highYield": false },
-        { "id": "u1-metrics", "title": "Process & Project Metrics — Size Estimation (LOC, Function Point)", "highYield": true, "examTip": "Practice 1 Function Point numerical (UFP × CAF)." },
-        { "id": "u1-cocomo", "title": "COCOMO Model (Basic, Intermediate, Organic/Semi-detached/Embedded)", "highYield": true, "examTip": "Memorize a, b, c, d coefficients and solve 2 numericals." }
+        {
+          "id": "u1-sdlc",
+          "title": "Software Life Cycle Models (Waterfall, Spiral, Prototyping, RAD, Iterative)",
+          "highYield": true,
+          "askCount": 4,
+          "askedIn": ["2025 Q2(a) Spiral, Q3(d) RAD", "2024 Q2 (2 models)", "2023 Q2(a) Prototyping", "2022 Q3 (SDLC)"],
+          "examTip": "Asked EVERY single year (4/4 papers). Master Spiral, Prototyping & RAD diagrams cold."
+        },
+        {
+          "id": "u1-estimation",
+          "title": "Project Metrics, Size Estimation (LOC, Function Point), Empirical & COCOMO (Heuristic) Estimation",
+          "highYield": true,
+          "askCount": 4,
+          "askedIn": ["2025 Q3(c) Empirical", "2024 Q3(a,b) Size metrics & COCOMO", "2023 Q1(b) FP, Q3(b) COCOMO", "2022 Q1(a) SPM"],
+          "examTip": "Asked 4/4 years! Memorize COCOMO Basic table (a, b, c, d) + Function Point formula (UFP × CAF)."
+        },
+        {
+          "id": "u1-staffing-risk",
+          "title": "Staffing, Staffing Level Estimation, Team Structures & Risk Analysis / Management",
+          "highYield": true,
+          "askCount": 4,
+          "askedIn": ["2025 Q1(a) Staffing", "2024 Q1(b) Risk", "2023 Q3(a) Team structures", "2022 Q1(b) Staffing, Q2 Risk (15M)"],
+          "examTip": "Appeared in every paper (4/4) — easy Q1 marks and a full 15-mark Risk question in 2022."
+        },
+        {
+          "id": "u1-intro-crisis",
+          "title": "The Process, Software Products, Emergence, Evolving Role, Characteristics, Applications & Software Crisis",
+          "highYield": true,
+          "askCount": 3,
+          "askedIn": ["2025 Q2(b) Software Crisis", "2024 Q1(a) Process vs Product", "2023 Q1(a) Def, Q2(b) Emergence"],
+          "examTip": "Favorite 2.5M / 5M / 7.5M theory opener — prepare crisp bullets for Crisis & Process vs Product."
+        },
+        {
+          "id": "u1-pm-planning",
+          "title": "Project Management Concepts, Project Planning, Project Scheduling & Tracking",
+          "highYield": false,
+          "askCount": 1,
+          "askedIn": ["2024 Q3(a) SPM"],
+          "examTip": "Often paired with size estimation metrics."
+        }
       ]
     },
     {
       "unit": 2,
-      "title": "Unit II: Requirement Analysis, DFD, ER & SRS",
-      "shortTitle": "SRS, DFD & ER",
-      "focusSummary": "High-scoring drawing unit. Examiners regularly ask you to draw a Level-0/Level-1 DFD or ER diagram for a real-world system plus SRS characteristics.",
-      "keyDiagrams": ["Level-0 Context DFD", "Level-1 DFD", "ER Diagram Notation", "IEEE SRS Outline"],
+      "title": "Unit 2: Requirements Analysis, Specification & System Design",
+      "shortTitle": "SRS, DFD & System Design",
+      "focusSummary": "System Design officially sits in Unit 2! Expect 1 question on Design Concepts / Cohesion & Coupling and 1 question on SRS / DFD / Analysis.",
+      "keyDiagrams": ["Level-0 & Level-1 DFD (Library Mgmt)", "ER Diagram & Control Flow", "Cohesion vs Coupling Scale", "IEEE SRS Outline"],
       "topics": [
-        { "id": "u2-re-process", "title": "Requirements Engineering Process (Groundwork & Elicitation)", "highYield": true },
-        { "id": "u2-usecases", "title": "Developing Use Cases & Building the Requirements Model", "highYield": false },
-        { "id": "u2-validate", "title": "Negotiating & Validating Requirements", "highYield": false },
-        { "id": "u2-dfd", "title": "Data Flow Diagrams (DFD — Level 0, 1, 2 & rules)", "highYield": true, "examTip": "Practice Library Management / Hospital / Railway Booking DFD." },
-        { "id": "u2-dd", "title": "Data Dictionaries (notation & purpose)", "highYield": false, "examTip": "Frequent Q1 short note." },
-        { "id": "u2-er", "title": "Entity-Relationship (ER) Diagrams", "highYield": true },
-        { "id": "u2-srs-nature", "title": "Nature & Organization of a Software Requirements Specification (SRS)", "highYield": true },
-        { "id": "u2-srs-char", "title": "Characteristics of a Good SRS (Complete, Consistent, Verifiable, etc.)", "highYield": true, "examTip": "Top-repeated 15-mark theory question." }
+        {
+          "id": "u2-design-concepts",
+          "title": "System Design Concepts & Principles (Abstraction, Refinement, Modularity, Control Hierarchy, Structural Partitioning, Data Structure, Procedure, Information Hiding)",
+          "highYield": true,
+          "askCount": 4,
+          "askedIn": ["2025 Q5(a,b) Modular & Design concepts", "2024 Q1(c) Abstraction/Refinement", "2023 Q5(a,c) Abstraction & Info hiding", "2022 Q1(c) Modularity, Q4 Design concepts (15M)"],
+          "examTip": "Top-repeated Unit 2 topic (4/4 papers!). Write crisp definitions + small block diagram for each."
+        },
+        {
+          "id": "u2-cohesion-coupling",
+          "title": "Effective Modular Design: Functional Independence, Cohesion & Coupling",
+          "highYield": true,
+          "askCount": 3,
+          "askedIn": ["2025 Q5(a) Modular design", "2024 Q1(d) Func Indep, Q5(a) Cohesion vs Coupling", "2023 Q5(b) Cohesion"],
+          "examTip": "Golden rule: High Cohesion + Low Coupling. Memorize types of both for 7.5M–15M."
+        },
+        {
+          "id": "u2-dfd-dd",
+          "title": "Analysis Modeling: Data Modeling, Functional Modeling, Data Flow Diagrams (DFD) & Data Dictionary",
+          "highYield": true,
+          "askCount": 3,
+          "askedIn": ["2025 Q1(d) DD, Q1(e) DFD", "2023 Q1(c) DD, Q4(b) Library DFD", "2022 Q1(d) Data modeling, Q5 DFD (15M)"],
+          "examTip": "Draw a neat Level-0 & Level-1 DFD for Library Management — free marks when asked."
+        },
+        {
+          "id": "u2-req-analysis",
+          "title": "Requirements Engineering, Analysis Principles, Partitioning & Other Classical Analysis Methods",
+          "highYield": true,
+          "askCount": 3,
+          "askedIn": ["2025 Q4(b) Classical Analysis", "2024 Q4 Communication breakdown (15M)", "2023 Q4(a) Partitioning"],
+          "examTip": "Understand why requirements communication breaks down + Classical Analysis steps."
+        },
+        {
+          "id": "u2-srs",
+          "title": "Specification Principles, Representation, Software Requirements Specification (SRS) & Reviews",
+          "highYield": true,
+          "askCount": 2,
+          "askedIn": ["2025 Q4(a) SRS", "2024 Q5(b) SRS w/ case study"],
+          "examTip": "Asked back-to-back in 2024 & 2025! Memorize CCVMURT characteristics + IEEE outline."
+        },
+        {
+          "id": "u2-proto-er-behav",
+          "title": "System Modeling & Simulation, Prototyping Methods/Tools, Behavioral Modeling, ER Diagram, Control Flow Model & Process Specification",
+          "highYield": false,
+          "askCount": 0,
+          "examTip": "Good backup prep for Q1 short notes."
+        }
       ]
     },
     {
       "unit": 3,
-      "title": "Unit III: Design Process, Testing, Debugging & Re-engineering",
-      "shortTitle": "Design & Testing",
-      "focusSummary": "Largest unit with two reliable exam angles: Modularity/Cohesion/Coupling & Architecture OR White-box vs Black-box Testing strategies.",
-      "keyDiagrams": ["Cohesion vs Coupling Scale", "Transform vs Transaction Flow", "Testing Hierarchy (Unit → System)", "Re-engineering vs Reverse Engineering"],
+      "title": "Unit 3: Architectural Design, Testing & Maintenance",
+      "shortTitle": "Arch Design & Testing",
+      "focusSummary": "Official MDU Unit 3 pairs Architectural Design with Testing & Maintenance. Testing + Arch Design appeared in ALL 4 papers (2022–2025)!",
+      "keyDiagrams": ["Transform vs Transaction Flow", "Testing Hierarchy (Unit → System)", "Alpha vs Beta Table", "Re-engineering vs Reverse Engineering"],
       "topics": [
-        { "id": "u3-design-concepts", "title": "Design Concepts: Abstraction, Architecture, Patterns, Separation of Concerns", "highYield": true },
-        { "id": "u3-modularity", "title": "Modularity, Information Hiding, Functional Independence (Cohesion & Coupling), Refinement", "highYield": true, "examTip": "Memorize types of Cohesion (high is good) & Coupling (low is good)." },
-        { "id": "u3-arch", "title": "Architectural Design, Data Design & Alternative Architectures", "highYield": false },
-        { "id": "u3-mapping", "title": "Transform Flow, Transaction Flow & Transform Mapping", "highYield": true },
-        { "id": "u3-testing-fund", "title": "Software Testing Fundamentals (Objectives, Principles, Testability)", "highYield": false },
-        { "id": "u3-wb-bb", "title": "Test Case Design: White-box Testing & Black-box Testing", "highYield": true, "examTip": "Include Cyclomatic Complexity V(G) formula and Equivalence Partitioning." },
-        { "id": "u3-strategies", "title": "Verification vs Validation; Unit, Integration, Validation, Alpha/Beta & System Testing", "highYield": true, "examTip": "Very common comparison + diagram question." },
-        { "id": "u3-system-types", "title": "System Testing Types (Recovery, Security, Stress, Performance)", "highYield": false },
-        { "id": "u3-debugging", "title": "Debugging Process & Approaches", "highYield": false },
-        { "id": "u3-reeng", "title": "Software Re-engineering, Reverse Engineering, Restructuring & Forward Engineering", "highYield": true, "examTip": "Classic Q1 + long-note combo." }
+        {
+          "id": "u3-testing-strat",
+          "title": "Software Testing Strategies: V&V, Unit, Integration, Validation, Alpha & Beta Testing, System Testing (Recovery, Security, Stress, Performance)",
+          "highYield": true,
+          "askCount": 4,
+          "askedIn": ["2025 Q6(b) V&V, Q7 System testing (15M)", "2024 Q7 Testing techniques (15M)", "2023 Q1(e) Alpha/Beta", "2022 Q1(e) Unit, Q6 Alpha/Beta (15M)"],
+          "examTip": "Asked EVERY paper (4/4)! Recovery, Stress, Security & Performance took a full 15M slot in Dec 2025."
+        },
+        {
+          "id": "u3-arch-design",
+          "title": "Architectural Design: Software Architecture, Analyzing Alternative Designs & Architectural Complexity",
+          "highYield": true,
+          "askCount": 4,
+          "askedIn": ["2025 Q6(a) Arch complexity", "2024 Q6(b) Arch design & complexity", "2023 Q7(a) Arch design", "2022 Q7 Arch design (15M)"],
+          "examTip": "Asked EVERY paper (4/4)! Fan-in, fan-out & structural complexity are high-yield."
+        },
+        {
+          "id": "u3-debugging-reeng",
+          "title": "Art of Debugging (Process & Approaches), Software Re-engineering, Reverse Engineering, Restructuring & Forward Engineering",
+          "highYield": true,
+          "askCount": 3,
+          "askedIn": ["2024 Q1(e) Debugging, Q6(a) Debugging + Re-eng vs Reverse", "2023 Q1(d) Re-engineering", "2022 Q1(f) Reverse engineering"],
+          "examTip": "Very common Q1 + 7.5M combo — draw the forward/reverse/restructuring cycle diagram."
+        },
+        {
+          "id": "u3-wb-bb",
+          "title": "Testing Fundamentals, Test Case Design, White-Box (Basis Path / Control Structure), Black-Box & Equivalence Class Partitioning",
+          "highYield": true,
+          "askCount": 2,
+          "askedIn": ["2024 Q7 Testing techniques", "2023 Q6(a) WB vs BB, Q6(b) Equivalence class"],
+          "examTip": "Memorize Cyclomatic Complexity V(G) = E − N + 2 = P + 1 + one equivalence partitioning example."
+        },
+        {
+          "id": "u3-transform-flow",
+          "title": "Mapping Requirements into Software Architecture: Transform Flow, Transaction Flow & Transform Mapping",
+          "highYield": true,
+          "askCount": 2,
+          "askedIn": ["2025 Q1(b) Transform Mapping, Q1(f) Transform Flow", "2023 Q7(b) Transform & Transaction flow"],
+          "examTip": "Hit TWO Q1 slots in Dec 2025! Draw the flow-shape diagrams cleanly."
+        },
+        {
+          "id": "u3-data-design",
+          "title": "Data Design (Data Modeling, Data Structures, Databases & Data Warehouse) and Testing for Specialized Environments",
+          "highYield": false,
+          "askCount": 0,
+          "examTip": "Low frequency across 2022–2025 — skim only after finishing top topics."
+        }
       ]
     },
     {
       "unit": 4,
-      "title": "Unit IV: Quality Assurance, Reliability, ISO 9000, SCM & CASE",
-      "shortTitle": "SQA, ISO & CASE",
-      "focusSummary": "Easiest unit to memorize in 60 minutes! Short, structured bullet-point answers score very well here.",
-      "keyDiagrams": ["Defect Cost Amplification Curve", "FTR Review Flow", "SCM Process Cycle", "CASE Architecture / Repository"],
+      "title": "Unit 4: Software Reliability & Quality Assurance",
+      "shortTitle": "SQA, ISO, SCM & CASE",
+      "focusSummary": "Shortest & easiest unit to clutch in 60 minutes! CASE, ISO 9000/9001, and Reliability each appeared in 3 out of 4 papers.",
+      "keyDiagrams": ["CASE Building Blocks & Repository", "ISO 9001 Process Cycle", "FTR Review Flow", "Defect Cost Amplification Curve"],
       "topics": [
-        { "id": "u4-sqa", "title": "Quality Concepts & Software Quality Assurance (SQA) Activities", "highYield": true },
-        { "id": "u4-defects", "title": "Cost Impact of Software Defects & Defect Amplification/Removal", "highYield": false },
-        { "id": "u4-ftr", "title": "Formal Technical Reviews (Review meeting, reporting, record keeping, guidelines)", "highYield": true },
-        { "id": "u4-stat-sqa", "title": "Formal Approaches to SQA & Statistical SQA", "highYield": false },
-        { "id": "u4-reliability", "title": "Software Reliability & Measures of Reliability / Availability (MTTF, MTTR, MTBF)", "highYield": true, "examTip": "Memorize Availability = MTBF / (MTBF + MTTR) × 100." },
-        { "id": "u4-iso", "title": "ISO 9000 Quality Standards & ISO 9001 Approach", "highYield": true, "examTip": "Top-repeated Unit IV theory question." },
-        { "id": "u4-scm", "title": "Software Configuration Management (SCM)", "highYield": true },
-        { "id": "u4-case", "title": "CASE Tools, Building Blocks, Integrated CASE Environments & Repository", "highYield": true, "examTip": "Easy diagram + bullet points." }
+        {
+          "id": "u4-case",
+          "title": "CASE Tools, Building Blocks, Integrated CASE Environments, Architecture & Repository",
+          "highYield": true,
+          "askCount": 3,
+          "askedIn": ["2025 Q8 CASE (15M)", "2023 Q9(a) CASE building blocks (8M)", "2022 Q9 CASE (15M)"],
+          "examTip": "Asked 3/4 papers (two full 15M questions!). Super easy diagram + bullet points."
+        },
+        {
+          "id": "u4-iso",
+          "title": "ISO 9000 Quality Standards, ISO Approach to Quality Assurance & ISO 9001 Standard",
+          "highYield": true,
+          "askCount": 3,
+          "askedIn": ["2025 Q9 ISO 9001", "2024 Q9(a) ISO 9000 (7.5M)", "2023 Q9(b) ISO 9000 (7M)"],
+          "examTip": "Asked 3 YEARS IN A ROW (2023, 2024, 2025)! Must prepare."
+        },
+        {
+          "id": "u4-reliability",
+          "title": "Software Reliability: Measures of Reliability & Availability (MTTF, MTTR, MTBF, HW vs SW)",
+          "highYield": true,
+          "askCount": 3,
+          "askedIn": ["2025 Q1(c) Reliability", "2023 Q1(f) Reliability", "2022 Q8 Reliability & HW vs SW (15M)"],
+          "examTip": "Memorize Availability formula + bathtub curve difference (HW vs SW)."
+        },
+        {
+          "id": "u4-sqa-ftr",
+          "title": "Quality Concepts, SQA Activities, Cost Impact of Defects, Defect Amplification/Removal & Formal Technical Reviews (FTR)",
+          "highYield": true,
+          "askCount": 2,
+          "askedIn": ["2024 Q1(f) Defect cost, Q8 Quality & SQA (15M)", "2023 Q8 FTR (15M)"],
+          "examTip": "Prepare FTR meeting/reporting/record-keeping steps + SQA activities list."
+        },
+        {
+          "id": "u4-scm",
+          "title": "Software Configuration Management (SCM)",
+          "highYield": true,
+          "askCount": 2,
+          "askedIn": ["2025 Q9 SCM", "2024 Q9(b) SCM (7.5M)"],
+          "examTip": "Asked back-to-back in 2024 & 2025! Cover baseline, version control, change control & audits."
+        },
+        {
+          "id": "u4-stat-sqa",
+          "title": "Formal Approaches to SQA & Statistical Software Quality Assurance",
+          "highYield": false,
+          "askCount": 0,
+          "examTip": "Not asked standalone in 2022–2025 — skim briefly for Q1 safety."
+        }
       ]
     }
   ],
   "referenceBooks": [
-    { "title": "Software Engineering: A Practitioner's Approach", "author": "Roger S. Pressman", "publisher": "McGraw-Hill" },
-    { "title": "Software Engineering", "author": "Ian Sommerville", "publisher": "Pearson Education" },
-    { "title": "Fundamentals of Software Engineering", "author": "Rajib Mall", "publisher": "PHI Learning" },
-    { "title": "Software Engineering", "author": "Nasib Singh Gill", "publisher": "Khanna Book Publishing" }
+    { "title": "Software Engineering – A Practitioner's Approach (Suggested Textbook)", "author": "Roger S. Pressman, 1996", "publisher": "MGH" },
+    { "title": "Fundamentals of Software Engineering", "author": "Rajib Mall", "publisher": "PHI" },
+    { "title": "Software Engineering", "author": "Nasib Singh Gill", "publisher": "Khanna Book Publishing Co (P) Ltd" },
+    { "title": "Software Engineering (5th Edition)", "author": "Ian Sommerville, 1999", "publisher": "Pearson Edu / AW" },
+    { "title": "Software Engineering", "author": "David Gustafson, 2002", "publisher": "T.M.H" },
+    { "title": "Software Engineering Fundamentals", "author": "Ali Behforooz & Frederick J. Hudson, 1995", "publisher": "JW&S / Oxford University" },
+    { "title": "An Integrated Approach to Software Engineering", "author": "Pankaj Jalote, 1991", "publisher": "Narosa" }
   ]
 }

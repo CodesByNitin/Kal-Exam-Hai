@@ -4,13 +4,13 @@
     "title": "Official MDU Software Engineering Syllabus PDF",
     "category": "syllabus",
     "units": ["all"],
-    "fileUrl": "",
+    "fileUrl": "/files/se/syllabus.pdf",
     "fileType": "pdf",
-    "sourceTag": "MDU Official",
+    "sizeLabel": "0.4 MB",
+    "sourceTag": "MDU Official • PEC CSE-311G",
     "highYield": true,
-    "isPlaceholder": true,
-    "description": "Drop your batch's official MDU scheme PDF into public/files/se/syllabus.pdf and update fileUrl in resources.json.",
-    "previewMarkdown": "### Ready-to-Fill Slot: Official Syllabus PDF\n\nSave the official PDF at `public/files/se/syllabus.pdf` and set:\n\n```json\n\"fileUrl\": \"/files/se/syllabus.pdf\",\n\"isPlaceholder\": false,\n\"sizeLabel\": \"0.8 MB\"\n```\n\nIn the meantime, use the interactive **Unit I–IV Checklist** in the Syllabus tab to track your exam progress."
+    "isPlaceholder": false,
+    "description": "Official MDU PEC CSE-311G 5th Semester syllabus (Units 1–4, exam scheme, objectives, books & course outcomes)."
   },
   {
     "id": "se-pyq-2025",

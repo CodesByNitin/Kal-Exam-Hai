@@ -47,6 +47,10 @@ export interface SyllabusTopic {
   id: string;
   title: string;
   highYield?: boolean;
+  /** Number of papers (out of 4 analyzed: 2022–2025) where this topic appeared. */
+  askCount?: number;
+  /** Exact exam years/questions where this topic appeared (e.g., ["2025", "2024", "2023"]). */
+  askedIn?: string[];
   examTip?: string;
 }
 
@@ -63,9 +67,13 @@ export interface SubjectSyllabus {
   subjectSlug: string;
   subjectName: string;
   courseCode: string;
+  category?: string;
+  credits?: string;
   university: string;
   semester: string;
   schemeNote: string;
+  objectives?: string[];
+  courseOutcomes?: string[];
   examPattern: {
     duration: string;
     totalMarks: number;

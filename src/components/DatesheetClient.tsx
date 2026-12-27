@@ -7,7 +7,6 @@ import {
   ArrowRight,
   CalendarDays,
   Clock,
-  Download,
   ExternalLink,
   MapPin,
   Printer,
@@ -17,7 +16,7 @@ import {
 } from "lucide-react";
 import { useAi } from "@/components/ai/AiContext";
 import { SUBJECTS } from "@/data/subjects";
-import type { DatesheetData, DatesheetEntry } from "@/types/study";
+import type { DatesheetData } from "@/types/study";
 
 type ScopeFilter = "all" | "mine" | "cse";
 
@@ -31,10 +30,6 @@ function getDaysUntil(isoDate: string, todayMs: number | null): number | null {
   if (todayMs === null) return null;
   const exam = new Date(`${isoDate}T00:00:00`).getTime();
   return Math.round((exam - todayMs) / (1000 * 60 * 60 * 24));
-}
-
-function csvEscape(value: string): string {
-  return `"${value.replace(/"/g, '""')}"`;
 }
 
 export default function DatesheetClient({ data }: { data: DatesheetData }) {
@@ -80,33 +75,6 @@ export default function DatesheetClient({ data }: { data: DatesheetData }) {
     });
   }, [data.entries, scope, selectedDate, search]);
 
-  function exportCsv(rows: DatesheetEntry[], filename: string) {
-    const header = ["Date", "Time", "Syll. Code", "Subject", "P. Code", "Branches", "My Subject"];
-    const lines = [
-      header.map(csvEscape).join(","),
-      ...rows.map((r) =>
-        [
-          r.date,
-          r.time,
-          r.syllCode,
-          r.subject,
-          r.pCode,
-          r.branches,
-          r.isMySubject ? "Yes" : "No",
-        ]
-          .map(csvEscape)
-          .join(",")
-      ),
-    ];
-    const blob = new Blob([lines.join("\n")], { type: "text/csv;charset=utf-8;" });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement("a");
-    a.href = url;
-    a.download = filename;
-    a.click();
-    URL.revokeObjectURL(url);
-  }
-
   return (
     <div className="mx-auto flex w-full max-w-[1440px] flex-col gap-8 px-4 py-8 sm:px-6 lg:px-8">
       {/* Official Header Card */}
@@ -143,22 +111,15 @@ export default function DatesheetClient({ data }: { data: DatesheetData }) {
           </div>
 
           <div className="no-print flex flex-wrap gap-2">
-            <button
-              type="button"
-              onClick={() => exportCsv(myExams, "mdu-my-6-subjects-datesheet.csv")}
+            <a
+              href="https://erp.jbcollege.in/login/?next=/"
+              target="_blank"
+              rel="noopener noreferrer"
               className="ink-btn-primary px-3.5 py-2 text-xs font-semibold"
             >
-              <Download className="h-3.5 w-3.5" />
-              Export My 6 CSV
-            </button>
-            <button
-              type="button"
-              onClick={() => exportCsv(filteredEntries, "mdu-5th-sem-datesheet.csv")}
-              className="ink-btn-secondary px-3.5 py-2 text-xs font-semibold"
-            >
-              <Download className="h-3.5 w-3.5" />
-              Export Table
-            </button>
+              <ExternalLink className="h-3.5 w-3.5" />
+              My Admit Card
+            </a>
             <button
               type="button"
               onClick={() => window.print()}

@@ -93,9 +93,18 @@ export default function SubjectHubClient({
     window.open(targetUrl, "_blank", "noopener,noreferrer");
   }
 
+  const hasAnyRealInTab = useMemo(() => {
+    if (activeTab === "videos") {
+      return videos.some((vid) => !vid.isPlaceholder);
+    }
+    if (activeTab === "syllabus-tracker") return true;
+    return resources.some((res) => res.category === activeTab && !res.isPlaceholder);
+  }, [resources, videos, activeTab]);
+
   const filteredResources = useMemo(() => {
     const query = search.trim().toLowerCase();
     return resources.filter((res) => {
+      if (res.isPlaceholder) return false;
       if (activeTab !== "syllabus-tracker" && activeTab !== "videos") {
         if (res.category !== activeTab) return false;
       }
@@ -118,6 +127,7 @@ export default function SubjectHubClient({
   const filteredVideos = useMemo(() => {
     const query = search.trim().toLowerCase();
     return videos.filter((vid) => {
+      if (vid.isPlaceholder) return false;
       if (
         selectedUnit !== "all" &&
         !vid.units.includes("all") &&
@@ -271,9 +281,28 @@ export default function SubjectHubClient({
               {activeCategoryMeta?.description}
             </p>
             {filteredVideos.length === 0 ? (
-              <div className="rounded-md border-2 border-dashed border-subtle-border p-10 text-center text-xs text-light-on-surface-variant dark:border-dark-outline-variant dark:text-dark-on-surface-variant">
-                Nothing here bro — you&apos;re larping with that filter. Try turning off
-                Pass-or-Cry Mode or selecting &ldquo;All Units&rdquo;.
+              <div className="flex min-h-[180px] flex-col items-center justify-center gap-2 rounded-md border-2 border-dashed border-ink-border/40 bg-light-surface-container-lowest p-10 text-center dark:border-dark-outline-variant dark:bg-dark-surface-container-lowest">
+                {!hasAnyRealInTab ? (
+                  <>
+                    <p className="font-headline text-lg font-semibold text-light-on-surface dark:text-dark-on-surface">
+                      Coming Soon — Still Cooking
+                    </p>
+                    <p className="text-xs text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                      No videos uploaded here yet.
+                    </p>
+                    <Link
+                      href="/contribute"
+                      className="ink-btn-secondary mt-1 px-3.5 py-1.5 text-xs font-semibold"
+                    >
+                      Share a link →
+                    </Link>
+                  </>
+                ) : (
+                  <p className="text-xs text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                    Nothing here bro — you&apos;re larping with that filter. Try turning
+                    off Pass-or-Cry Mode or selecting &ldquo;All Units&rdquo;.
+                  </p>
+                )}
               </div>
             ) : (
               <div className="grid gap-4 md:grid-cols-2">
@@ -297,9 +326,29 @@ export default function SubjectHubClient({
             </div>
 
             {filteredResources.length === 0 ? (
-              <div className="rounded-md border-2 border-dashed border-subtle-border p-10 text-center text-xs text-light-on-surface-variant dark:border-dark-outline-variant dark:text-dark-on-surface-variant">
-                Nothing here bro — you&apos;re larping with that filter. Try clearing the
-                search or choosing &ldquo;All Units&rdquo;.
+              <div className="flex min-h-[180px] flex-col items-center justify-center gap-2 rounded-md border-2 border-dashed border-ink-border/40 bg-light-surface-container-lowest p-10 text-center dark:border-dark-outline-variant dark:bg-dark-surface-container-lowest">
+                {!hasAnyRealInTab ? (
+                  <>
+                    <p className="font-headline text-lg font-semibold text-light-on-surface dark:text-dark-on-surface">
+                      Coming Soon — Still Cooking
+                    </p>
+                    <p className="text-xs text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                      No {activeCategoryMeta?.shortLabel.toLowerCase() ?? "resources"}{" "}
+                      uploaded yet.
+                    </p>
+                    <Link
+                      href="/contribute"
+                      className="ink-btn-secondary mt-1 px-3.5 py-1.5 text-xs font-semibold"
+                    >
+                      Got files? Contribute →
+                    </Link>
+                  </>
+                ) : (
+                  <p className="text-xs text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                    Nothing here bro — you&apos;re larping with that filter. Try clearing
+                    the search or choosing &ldquo;All Units&rdquo;.
+                  </p>
+                )}
               </div>
             ) : (
               <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
