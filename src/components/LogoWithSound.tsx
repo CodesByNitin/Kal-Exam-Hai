@@ -23,7 +23,7 @@ function playLogoAudio() {
 
 const PHRASES: { text: string; holdMs: number }[] = [
   { text: "Kal Exam Hai", holdMs: 3500 },
-  { text: "Click Here", holdMs: 2000 },
+  { text: "Click here!", holdMs: 2000 },
 ];
 
 type Phase = "holding" | "deleting" | "pausing" | "typing";
@@ -78,11 +78,11 @@ function TypewriterBrand() {
   const isBlinking = phase === "holding" || phase === "pausing";
 
   return (
-    <span className="inline-flex min-w-[116px] items-center whitespace-nowrap font-headline text-base font-bold text-light-on-surface dark:text-dark-on-surface">
-      <span>{displayText}</span>
+    <span className="inline-flex h-6 min-w-[116px] items-center whitespace-nowrap font-headline text-base font-bold leading-6 text-light-on-surface dark:text-dark-on-surface">
+      <span>{displayText || "\u200b"}</span>
       <span
         aria-hidden="true"
-        className={`ml-0.5 inline-block h-[1.05em] w-[2px] rounded-full bg-light-primary dark:bg-dark-primary ${
+        className={`ml-0.5 inline-block h-[1.05em] w-[2px] shrink-0 rounded-full bg-light-primary dark:bg-dark-primary ${
           isBlinking ? "animate-caret-blink" : "opacity-100"
         }`}
       />
