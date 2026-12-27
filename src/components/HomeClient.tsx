@@ -14,7 +14,6 @@ import {
   Mail,
   PenTool,
   PlayCircle,
-  Search,
   ShieldAlert,
   Sparkles,
   X,
@@ -24,18 +23,8 @@ import { SITE_CONTACT } from "@/data/site";
 import { playLockInAudioOnce } from "@/lib/lockInAudio";
 import { useAi } from "@/components/ai/AiContext";
 import DoomsdayCountdown from "@/components/DoomsdayCountdown";
+import HomeSearchDesk from "@/components/HomeSearchDesk";
 import type { SubjectMeta } from "@/types/study";
-
-const RESOURCE_FILTERS = [
-  { id: "all", label: "All Materials" },
-  { id: "syllabus", label: "Syllabus" },
-  { id: "pyq", label: "PYQ Papers" },
-  { id: "rg", label: "RG Solved Books" },
-  { id: "digital", label: "Digital Notes" },
-  { id: "handwritten", label: "Handwritten Notes" },
-  { id: "teacher", label: "Teacher Resources" },
-  { id: "oneshot", label: "YouTube One-Shots" },
-] as const;
 
 const VAULT_PILLARS = [
   {
@@ -78,25 +67,20 @@ const VAULT_PILLARS = [
 
 export default function HomeClient() {
   const [search, setSearch] = useState("");
-  const [activeFilter, setActiveFilter] = useState<string>("all");
   const [soonSubject, setSoonSubject] = useState<SubjectMeta | null>(null);
   const { openDrawer, setSubjectContext } = useAi();
 
   const filteredSubjects = useMemo(() => {
     const query = search.trim().toLowerCase();
     return SUBJECTS.filter((s) => {
-      if (activeFilter !== "all" && !s.resourceTypes.includes(activeFilter)) {
-        return false;
-      }
       if (!query) return true;
       const hay = `${s.name} ${s.shortName} ${s.courseCode} ${s.paperCode} ${s.description} ${s.keywords}`.toLowerCase();
       return hay.includes(query);
     });
-  }, [search, activeFilter]);
+  }, [search]);
 
   function handleReset() {
     setSearch("");
-    setActiveFilter("all");
   }
 
   function handleAskSubject(subject: SubjectMeta) {
@@ -152,58 +136,12 @@ export default function HomeClient() {
             <DoomsdayCountdown />
           </div>
 
-          {/* Search + Filter Card */}
-          <div className="ink-card-md flex flex-col gap-4 p-4">
-            <div className="flex flex-col items-stretch gap-2.5 sm:flex-row sm:items-end">
-              <label className="flex flex-1 flex-col gap-1">
-                <span className="text-xs font-semibold text-light-on-surface dark:text-dark-on-surface">
-                  Search 5th Sem subjects or topics
-                </span>
-                <div className="relative flex items-center">
-                  <Search className="pointer-events-none absolute left-3 h-4 w-4 text-light-on-surface-variant dark:text-dark-on-surface-variant" />
-                  <input
-                    type="search"
-                    value={search}
-                    onChange={(e) => setSearch(e.target.value)}
-                    placeholder="Search COCOMO, 8086, Dijkstra, Pumping Lemma, or PEC-CSE-311-G..."
-                    className="w-full rounded border-2 border-ink-border bg-light-surface-container-lowest py-2 pl-9 pr-3 text-sm text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:outline-none dark:border-dark-outline dark:bg-dark-surface-container-lowest dark:text-dark-on-surface"
-                  />
-                </div>
-              </label>
-              <button
-                type="button"
-                onClick={handleReset}
-                className="ink-btn-secondary px-4 py-2 text-sm font-semibold"
-              >
-                Reset Filters
-              </button>
-            </div>
-
-            <div
-              role="group"
-              aria-label="Filter by study material type"
-              className="flex flex-wrap items-center gap-2"
-            >
-              {RESOURCE_FILTERS.map((chip) => {
-                const selected = activeFilter === chip.id;
-                return (
-                  <button
-                    key={chip.id}
-                    type="button"
-                    onClick={() => setActiveFilter(chip.id)}
-                    aria-pressed={selected}
-                    className={`rounded px-3 py-1 text-xs font-semibold transition-colors ${
-                      selected
-                        ? "border border-ink-border bg-light-primary text-light-on-primary dark:border-dark-outline dark:bg-dark-primary dark:text-dark-on-primary"
-                        : "border border-subtle-border bg-light-surface-container-lowest text-light-on-surface hover:border-ink-border dark:border-dark-outline-variant dark:bg-dark-surface-container-lowest dark:text-dark-on-surface dark:hover:border-dark-outline"
-                    }`}
-                  >
-                    {chip.label}
-                  </button>
-                );
-              })}
-            </div>
-          </div>
+          {/* Real Global Search + Working Resource Chips */}
+          <HomeSearchDesk
+            query={search}
+            onQueryChange={setSearch}
+            hasMatchingSubjects={filteredSubjects.length > 0}
+          />
         </section>
 
         {/* 6-Subject Bento Grid */}

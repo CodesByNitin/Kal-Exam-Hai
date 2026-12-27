@@ -15,6 +15,23 @@ const ThemeContext = createContext<ThemeContextValue>({
 });
 
 const THEME_KEY = "keh_theme";
+let sharedThemeAudio: HTMLAudioElement | null = null;
+
+function playThemeToggleSound() {
+  if (typeof window === "undefined") return;
+  try {
+    if (!sharedThemeAudio) {
+      sharedThemeAudio = new Audio("/theme-toggle.mp3");
+      sharedThemeAudio.preload = "auto";
+    }
+    sharedThemeAudio.currentTime = 0;
+    void sharedThemeAudio.play().catch(() => {
+      // Ignore browser autoplay rejection if audio cannot start.
+    });
+  } catch {
+    // Ignore audio API errors on unsupported devices.
+  }
+}
 
 export function ThemeProvider({ children }: { children: React.ReactNode }) {
   const [theme, setTheme] = useState<ThemeMode>("light");
@@ -25,6 +42,7 @@ export function ThemeProvider({ children }: { children: React.ReactNode }) {
   }, []);
 
   const toggleTheme = useCallback(() => {
+    playThemeToggleSound();
     setTheme((prev) => {
       const next: ThemeMode = prev === "dark" ? "light" : "dark";
       document.documentElement.classList.toggle("dark", next === "dark");
