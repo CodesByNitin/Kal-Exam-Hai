@@ -8,7 +8,6 @@ import {
   Clock,
   Menu,
   Moon,
-  Sparkles,
   Sun,
   X,
 } from "lucide-react";
@@ -68,7 +67,7 @@ export default function Navbar() {
         <div className="flex items-center gap-2 md:justify-self-end">
           <Link
             href="/datesheet"
-            className="hidden items-center gap-1.5 rounded-sm border border-subtle-border bg-light-surface-container-low px-2.5 py-1 font-mono text-xs font-medium text-light-on-surface transition-colors hover:border-ink-border sm:inline-flex dark:border-dark-outline-variant dark:bg-dark-surface-container-low dark:text-dark-on-surface dark:hover:border-dark-outline"
+            className="hidden items-center gap-1.5 rounded-sm border border-subtle-border bg-light-surface-container-low px-2.5 py-1 font-mono text-xs font-medium text-light-on-surface transition-colors hover:border-ink-border xl:inline-flex dark:border-dark-outline-variant dark:bg-dark-surface-container-low dark:text-dark-on-surface dark:hover:border-dark-outline"
           >
             <Clock className="h-3.5 w-3.5 text-light-primary dark:text-dark-primary" />
             <span>6 Exams • We Are So Cooked</span>
@@ -90,10 +89,15 @@ export default function Navbar() {
           <button
             type="button"
             onClick={() => openDrawer()}
-            className="ink-btn-tertiary h-9 px-3 text-xs font-semibold lg:hidden"
+            aria-label="Open Gemini Study Tutor"
+            title="Open Gemini Study Tutor"
+            className="inline-flex h-9 shrink-0 items-center justify-center rounded border-2 border-ink-border bg-white px-2.5 shadow-ink-sm transition-transform hover:-translate-y-0.5 active:translate-y-0 dark:border-dark-outline dark:bg-white dark:shadow-ink-dark-sm"
           >
-            <Sparkles className="h-4 w-4" />
-            <span>Gemini AI</span>
+            <img
+              src="/gemini-logo.png"
+              alt="Gemini"
+              className="h-4 w-auto object-contain sm:h-[18px]"
+            />
           </button>
 
           <button

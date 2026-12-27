@@ -23,7 +23,6 @@ import NotesDisclaimerModal, {
   hasAcceptedNotesDisclaimer,
   markNotesDisclaimerAccepted,
 } from "@/components/NotesDisclaimerModal";
-import GeminiChatPanel from "@/components/ai/GeminiChatPanel";
 import { useAi } from "@/components/ai/AiContext";
 import {
   RESOURCE_CATEGORIES,
@@ -138,7 +137,7 @@ export default function SubjectHubClient({
   const activeCategoryMeta = RESOURCE_CATEGORIES.find((c) => c.id === activeTab);
 
   return (
-    <div className="mx-auto grid w-full max-w-[1440px] flex-1 grid-cols-1 lg:grid-cols-[1fr_380px]">
+    <div className="mx-auto flex w-full max-w-[1280px] flex-1 flex-col">
       {/* Main Subject Vault Column */}
       <div className="flex flex-col gap-5 px-4 py-6 sm:px-6 lg:px-8 lg:py-8">
         {/* Subject Header Card */}
@@ -189,10 +188,10 @@ export default function SubjectHubClient({
                     selectedUnit === "all"
                       ? "Give me a 3-hour emergency revision plan for MDU Software Engineering Units I–IV."
                       : `Give me the most important MDU questions and answers from Unit ${selectedUnit} of Software Engineering.`,
-                  openSidebar: typeof window !== "undefined" && window.innerWidth < 1024,
+                  openSidebar: true,
                 })
               }
-              className="ink-btn-tertiary px-3.5 py-2 text-xs font-semibold lg:hidden"
+              className="ink-btn-tertiary px-3.5 py-2 text-xs font-semibold"
             >
               <Sparkles className="h-3.5 w-3.5" />
               Ask AI
@@ -303,7 +302,7 @@ export default function SubjectHubClient({
                 search or choosing &ldquo;All Units&rdquo;.
               </div>
             ) : (
-              <div className="grid gap-4 md:grid-cols-2">
+              <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
                 {filteredResources.map((res) => (
                   <ResourceCard
                     key={res.id}
@@ -317,8 +316,7 @@ export default function SubjectHubClient({
                           ? "Full Syllabus"
                           : `Unit ${r.units.join(", ")}`,
                         prompt: `Help me revise "${r.title}" for MDU B.Tech CSE 5th Sem Software Engineering. Give the most probable exam questions and crisp points.`,
-                        openSidebar:
-                          typeof window !== "undefined" && window.innerWidth < 1024,
+                        openSidebar: true,
                       })
                     }
                   />
@@ -328,14 +326,6 @@ export default function SubjectHubClient({
           </div>
         )}
       </div>
-
-      {/* Right: Docked Gemini Study Tutor Sidebar */}
-      <aside
-        aria-label="Gemini Study Tutor"
-        className="hidden border-l-2 border-ink-border lg:sticky lg:top-[58px] lg:flex lg:h-[calc(100vh-58px)] lg:flex-col dark:border-dark-outline"
-      >
-        <GeminiChatPanel />
-      </aside>
 
       <PdfViewerModal
         resource={previewResource}

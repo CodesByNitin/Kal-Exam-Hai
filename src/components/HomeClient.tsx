@@ -23,7 +23,6 @@ import { SUBJECTS } from "@/data/subjects";
 import { SITE_CONTACT } from "@/data/site";
 import { playLockInAudioOnce } from "@/lib/lockInAudio";
 import { useAi } from "@/components/ai/AiContext";
-import GeminiChatPanel from "@/components/ai/GeminiChatPanel";
 import DoomsdayCountdown from "@/components/DoomsdayCountdown";
 import type { SubjectMeta } from "@/types/study";
 
@@ -107,13 +106,13 @@ export default function HomeClient() {
       subjectContext: ctx,
       unitContext: "",
       prompt: `Give me the most important exam-night topics and expected 15-mark MDU questions for ${subject.name} (${subject.courseCode}).`,
-      openSidebar: typeof window !== "undefined" && window.innerWidth < 1024,
+      openSidebar: true,
     });
   }
 
   return (
-    <div className="mx-auto grid w-full max-w-[1440px] flex-1 grid-cols-1 lg:grid-cols-[1fr_380px]">
-      {/* Left: Scrollable Editorial Study Desk */}
+    <div className="mx-auto flex w-full max-w-[1280px] flex-1 flex-col">
+      {/* Editorial Study Desk */}
       <div className="flex flex-col gap-10 px-4 py-6 sm:px-6 lg:px-8 lg:py-8">
         {/* Hero Section */}
         <section aria-labelledby="hero-heading" className="flex flex-col gap-6">
@@ -134,9 +133,11 @@ export default function HomeClient() {
 
             <h1
               id="hero-heading"
-              className="font-headline text-3xl font-bold leading-tight tracking-tight text-light-on-surface sm:text-[44px] sm:leading-[50px] dark:text-dark-on-surface"
+              className="font-headline text-4xl font-bold leading-[1.1] tracking-tight text-light-on-surface sm:text-[54px] sm:leading-[60px] dark:text-dark-on-surface"
             >
-              Kal exam hai. Let&apos;s lock in.
+              Kal exam hai?
+              <br />
+              Let&apos;s lock in.
             </h1>
 
             <p className="max-w-2xl text-base leading-relaxed text-light-on-surface-variant dark:text-dark-on-surface-variant">
@@ -237,7 +238,7 @@ export default function HomeClient() {
               </button>
             </div>
           ) : (
-          <div className="grid grid-cols-1 items-stretch gap-4 md:grid-cols-2">
+          <div className="grid grid-cols-1 items-stretch gap-4 md:grid-cols-2 lg:grid-cols-3">
             {filteredSubjects.map((subject) => {
               const isLive = subject.status === "live";
               return (
@@ -440,14 +441,6 @@ export default function HomeClient() {
           </div>
         </section>
       </div>
-
-      {/* Right: Docked Sticky Gemini AI Sidebar (Desktop) */}
-      <aside
-        aria-label="Gemini Study Tutor"
-        className="hidden border-l-2 border-ink-border lg:sticky lg:top-[58px] lg:flex lg:h-[calc(100vh-58px)] lg:flex-col dark:border-dark-outline"
-      >
-        <GeminiChatPanel />
-      </aside>
 
       {/* Modal for Coming-Soon Subjects */}
       {soonSubject && (
