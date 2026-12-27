@@ -133,16 +133,31 @@ export default function LogoWithSound({
       href="/"
       onClick={handleClick}
       aria-label="Kal Exam Hai"
-      title="Click for motivation"
       className="flex items-center gap-2.5 transition-transform active:scale-95"
     >
-      <img
-        src="/logo.jpg"
-        alt="Kal Exam Hai logo"
-        className={`h-9 w-9 shrink-0 rounded border-2 border-ink-border bg-light-surface-container-lowest object-cover object-top shadow-ink-sm transition-transform dark:border-dark-outline dark:shadow-ink-dark-sm ${
-          pulse ? "scale-110 -rotate-3" : ""
-        }`}
-      />
+      <div className="group relative shrink-0">
+        <img
+          src="/logo.jpg"
+          alt="Kal Exam Hai logo"
+          className={`h-9 w-9 rounded border-2 border-ink-border bg-light-surface-container-lowest object-cover object-top shadow-ink-sm transition-transform dark:border-dark-outline dark:shadow-ink-dark-sm ${
+            pulse ? "scale-110 -rotate-3" : ""
+          }`}
+        />
+        {/* Floating meme preview tab on logo hover */}
+        <div
+          aria-hidden="true"
+          className="pointer-events-none invisible absolute left-0 top-full z-50 mt-2.5 w-44 origin-top-left scale-95 rounded-md border-2 border-ink-border bg-light-surface-container-lowest p-1.5 opacity-0 shadow-ink-md transition-all duration-150 ease-out group-hover:visible group-hover:scale-100 group-hover:opacity-100 dark:border-dark-outline dark:bg-dark-surface-container-lowest dark:shadow-ink-dark-md"
+        >
+          <img
+            src="/logo.jpg"
+            alt=""
+            className="h-auto w-full rounded-sm border border-subtle-border object-contain dark:border-dark-outline-variant"
+          />
+          <p className="mt-1.5 text-center font-mono text-[10px] font-semibold uppercase tracking-wide text-light-primary dark:text-dark-primary">
+            Click for motivation
+          </p>
+        </div>
+      </div>
       <div className="flex flex-col leading-none">
         <TypewriterBrand />
         <span className="mt-0.5 font-mono text-[11px] font-medium text-light-on-surface-variant dark:text-dark-on-surface-variant">
