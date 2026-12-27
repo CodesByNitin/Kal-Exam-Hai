@@ -93,6 +93,9 @@ export default function SubjectHubClient({
     window.open(targetUrl, "_blank", "noopener,noreferrer");
   }
 
+  const showUnitFilter =
+    activeTab === "syllabus-tracker" || activeTab === "digital-notes";
+
   const hasAnyRealInTab = useMemo(() => {
     if (activeTab === "videos") {
       return videos.some((vid) => !vid.isPlaceholder);
@@ -109,6 +112,7 @@ export default function SubjectHubClient({
         if (res.category !== activeTab) return false;
       }
       if (
+        showUnitFilter &&
         selectedUnit !== "all" &&
         !res.units.includes("all") &&
         !res.units.includes(selectedUnit)
@@ -122,19 +126,12 @@ export default function SubjectHubClient({
       }
       return true;
     });
-  }, [resources, activeTab, selectedUnit, survivalMode, search]);
+  }, [resources, activeTab, selectedUnit, survivalMode, search, showUnitFilter]);
 
   const filteredVideos = useMemo(() => {
     const query = search.trim().toLowerCase();
     return videos.filter((vid) => {
       if (vid.isPlaceholder) return false;
-      if (
-        selectedUnit !== "all" &&
-        !vid.units.includes("all") &&
-        !vid.units.includes(selectedUnit)
-      ) {
-        return false;
-      }
       if (survivalMode && !vid.highYield) return false;
       if (query) {
         const hay = `${vid.title} ${vid.channel} ${vid.description ?? ""}`.toLowerCase();
@@ -142,7 +139,7 @@ export default function SubjectHubClient({
       }
       return true;
     });
-  }, [videos, selectedUnit, survivalMode, search]);
+  }, [videos, survivalMode, search]);
 
   const activeCategoryMeta = RESOURCE_CATEGORIES.find((c) => c.id === activeTab);
 
@@ -233,29 +230,39 @@ export default function SubjectHubClient({
         </div>
 
         {/* Unit Filter + Search Bar */}
-        <div className="ink-card flex flex-col justify-between gap-2.5 p-3 sm:flex-row sm:items-center">
-          <div className="flex flex-wrap items-center gap-1.5">
-            {(["all", 1, 2, 3, 4] as const).map((unit) => {
-              const active = selectedUnit === unit;
-              return (
-                <button
-                  key={String(unit)}
-                  type="button"
-                  onClick={() => setSelectedUnit(unit)}
-                  className={`rounded-sm px-2.5 py-1 font-mono text-xs font-semibold transition-colors ${
-                    active
-                      ? "bg-light-tertiary text-light-on-tertiary dark:bg-dark-tertiary dark:text-dark-on-tertiary"
-                      : "bg-light-surface-container text-light-on-surface hover:bg-light-surface-container-high dark:bg-dark-surface-container dark:text-dark-on-surface"
-                  }`}
-                >
-                  {unit === "all" ? "All Units" : `Unit ${unit}`}
-                </button>
-              );
-            })}
-          </div>
+        <div
+          className={`ink-card flex flex-col gap-2.5 p-3 sm:flex-row sm:items-center ${
+            showUnitFilter ? "justify-between" : "justify-end"
+          }`}
+        >
+          {showUnitFilter && (
+            <div className="flex flex-wrap items-center gap-1.5">
+              {(["all", 1, 2, 3, 4] as const).map((unit) => {
+                const active = selectedUnit === unit;
+                return (
+                  <button
+                    key={String(unit)}
+                    type="button"
+                    onClick={() => setSelectedUnit(unit)}
+                    className={`rounded-sm px-2.5 py-1 font-mono text-xs font-semibold transition-colors ${
+                      active
+                        ? "bg-light-tertiary text-light-on-tertiary dark:bg-dark-tertiary dark:text-dark-on-tertiary"
+                        : "bg-light-surface-container text-light-on-surface hover:bg-light-surface-container-high dark:bg-dark-surface-container dark:text-dark-on-surface"
+                    }`}
+                  >
+                    {unit === "all" ? "All Units" : `Unit ${unit}`}
+                  </button>
+                );
+              })}
+            </div>
+          )}
 
           {activeTab !== "syllabus-tracker" && (
-            <div className="relative w-full sm:max-w-xs">
+            <div
+              className={`relative w-full ${
+                showUnitFilter ? "sm:max-w-xs" : "sm:max-w-md"
+              }`}
+            >
               <Search className="pointer-events-none absolute left-2.5 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-light-on-surface-variant dark:text-dark-on-surface-variant" />
               <input
                 type="search"

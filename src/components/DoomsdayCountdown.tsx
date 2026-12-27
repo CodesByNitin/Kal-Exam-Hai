@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useEffect, useState } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { ArrowRight, CalendarDays } from "lucide-react";
 import { SUBJECTS } from "@/data/subjects";
@@ -50,6 +50,36 @@ export default function DoomsdayCountdown() {
   const [nextExam, setNextExam] = useState<SubjectMeta | null>(SUBJECTS[0]);
   const [parts, setParts] = useState<TimeParts | null>(null);
   const [allDone, setAllDone] = useState(false);
+  const hoverAudioRef = useRef<HTMLAudioElement | null>(null);
+
+  useEffect(() => {
+    const audio = new Audio("/doomsday-hover.mp3");
+    audio.preload = "auto";
+    audio.loop = true;
+    hoverAudioRef.current = audio;
+
+    return () => {
+      audio.pause();
+      audio.currentTime = 0;
+      hoverAudioRef.current = null;
+    };
+  }, []);
+
+  function handleMouseEnter() {
+    const audio = hoverAudioRef.current;
+    if (!audio) return;
+    audio.currentTime = 0;
+    void audio.play().catch(() => {
+      // Browsers may block hover audio before first user interaction on the page.
+    });
+  }
+
+  function handleMouseLeave() {
+    const audio = hoverAudioRef.current;
+    if (!audio) return;
+    audio.pause();
+    audio.currentTime = 0;
+  }
 
   useEffect(() => {
     function tick() {
@@ -74,6 +104,8 @@ export default function DoomsdayCountdown() {
   return (
     <section
       aria-label="Upcoming exam doomsday countdown"
+      onMouseEnter={handleMouseEnter}
+      onMouseLeave={handleMouseLeave}
       className="relative overflow-hidden rounded-md border-2 border-ink-border bg-[#0B0F11] p-5 text-[#E0E3E6] shadow-ink-md dark:border-dark-outline dark:shadow-ink-dark-md sm:p-6 lg:p-7"
     >
       {/* Subtle Doomsday green atmospheric glow */}

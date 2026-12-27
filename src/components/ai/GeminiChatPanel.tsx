@@ -11,7 +11,6 @@ import {
   RotateCcw,
   Send,
   Settings2,
-  Sparkles,
   X,
 } from "lucide-react";
 import MarkdownRenderer from "@/components/MarkdownRenderer";
@@ -184,9 +183,11 @@ export default function GeminiChatPanel({
       {/* Header matching Stitch sidebar */}
       <div className="flex items-center justify-between gap-2 border-b border-subtle-border bg-light-surface-container-lowest p-4 dark:border-dark-outline-variant dark:bg-dark-surface-container-lowest">
         <div className="flex items-center gap-2.5">
-          <span className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded border border-ink-border bg-light-tertiary text-light-on-tertiary dark:border-dark-outline dark:bg-dark-tertiary dark:text-dark-on-tertiary">
-            <Sparkles className="h-4 w-4" />
-          </span>
+          <img
+            src="/gemini-icon.jpg"
+            alt="Gemini logo"
+            className="h-9 w-9 shrink-0 rounded-lg border-2 border-ink-border bg-white object-cover shadow-ink-sm dark:border-dark-outline dark:bg-white"
+          />
           <div>
             <h2 className="text-sm font-semibold leading-tight text-light-on-surface dark:text-dark-on-surface">
               Gemini Study Tutor
