@@ -77,28 +77,16 @@
   },
   {
     "id": "se-rg-unit-bank",
-    "title": "RG-Style Solved Question Bank (Units I–IV)",
+    "title": "Software Engineering RG Solved Book (Units 1–4)",
     "category": "rg-solved",
     "units": ["all"],
-    "fileUrl": "",
+    "fileUrl": "/files/se/rg-solved.pdf",
     "fileType": "pdf",
-    "sourceTag": "Solved Guide Slot",
+    "sizeLabel": "21.1 MB",
+    "sourceTag": "Units 1–4 Complete",
     "highYield": true,
-    "isPlaceholder": true,
-    "description": "Prefer original/self-authored or authorized solved answers instead of copyrighted commercial RG scans.",
-    "previewMarkdown": "### Copyright-Safe Tip for RG / Solved PYQs\n\nRG Publications books are copyrighted commercial material. Instead of uploading scanned copies publicly:\n\n- Put **self-written or AI-drafted & verified** MDU unit-wise solved answers here, **or**\n- Let students open the **Kal Exam Hai AI Tutor** and upload their own notes/paper PDF privately in-browser.\n\nOnce your authorized solved PDF is ready, save it to `public/files/se/solved-bank.pdf` and update `fileUrl`."
-  },
-  {
-    "id": "se-rg-cocomo-fp",
-    "title": "Solved Numericals Pack — COCOMO & Function Points",
-    "category": "rg-solved",
-    "units": [1],
-    "fileUrl": "",
-    "fileType": "markdown",
-    "sourceTag": "Built-in Cheat Sheet",
-    "highYield": true,
-    "repeatCount": 5,
-    "previewMarkdown": "### Quick Exam Reference: COCOMO & Function Points (Unit I)\n\n#### 1. Basic COCOMO Formulas\nEffort in Person-Months (`PM`) and Development Time (`T_dev`) in Months:\n\n- `Effort = a × (KLOC)^b`\n- `T_dev = c × (Effort)^d`\n- `Average Staff Size = Effort / T_dev`\n\n| Mode | a | b | c | d | Typical Project |\n| :--- | :---: | :---: | :---: | :---: | :--- |\n| **Organic** | 2.4 | 1.05 | 2.5 | 0.38 | Small team, familiar environment |\n| **Semi-detached** | 3.0 | 1.12 | 2.5 | 0.35 | Medium size, mixed experience |\n| **Embedded** | 3.6 | 1.20 | 2.5 | 0.32 | Tight hardware/software constraints |\n\n#### 2. Function Point (FP) Formula\n- Compute **UFP** (Unadjusted Function Point) from EI, EO, EQ, ILF, EIF weighted by Simple / Average / Complex.\n- Sum the 14 General System Characteristics (`Σ Fᵢ`, each 0–5).\n- **`CAF = 0.65 + (0.01 × Σ Fᵢ)`**\n- **`FP = UFP × CAF`**\n\n> Want a fully worked numerical? Click **Ask AI Tutor** and pick *COCOMO Numerical*."
+    "isPlaceholder": false,
+    "description": "Complete solved question bank covering Units 1–4 of MDU PEC CSE-311G. Toggle 2 AM Eye-Saver inside the viewer for dark-mode reading."
   },
   {
     "id": "se-digital-u1",
@@ -154,15 +142,16 @@
   },
   {
     "id": "se-hw-full",
-    "title": "Handwritten Class Notes (Complete Units I–IV)",
+    "title": "Handwritten Notes — Complete Software Engineering (Units 1–4)",
     "category": "handwritten-notes",
     "units": ["all"],
-    "fileUrl": "",
+    "fileUrl": "/files/se/handwritten-full.pdf",
     "fileType": "pdf",
-    "sourceTag": "Handwritten Scan Slot",
+    "sizeLabel": "18.5 MB",
+    "sourceTag": "Units 1–4 Complete",
     "highYield": true,
-    "isPlaceholder": true,
-    "description": "Drop scanned topper/class handwritten PDF here. Our viewer includes a dark-invert toggle for white pages at night."
+    "isPlaceholder": false,
+    "description": "Complete handwritten class notes covering all 4 units of MDU PEC CSE-311G. Toggle 2 AM Eye-Saver inside the viewer for dark-mode reading."
   },
   {
     "id": "se-hw-u3",
