@@ -1,0 +1,189 @@
+[
+  {
+    "slug": "cn-2025",
+    "year": 2025,
+    "examSession": "December 2025",
+    "subjectSlug": "computer-networks",
+    "subjectName": "Computer Networks",
+    "courseCode": "PCC-CSE-303-G",
+    "paperCode": "3228",
+    "duration": "3 Hours",
+    "maxMarks": 75,
+    "pages": 3,
+    "sizeLabel": "76 KB",
+    "pdfUrl": "/files/cn/pyq-2025.pdf",
+    "rotatedScan": false,
+    "note": "Attempt five questions in total. Question No. 1 is compulsory and one question from each unit. All questions carry equal marks.",
+    "sections": [
+      {
+        "title": "Compulsory Short Notes",
+        "questions": [
+          { "number": "1(a)", "text": "Write short note on: Connectionless and Connection-Oriented Services", "marks": "2.5" },
+          { "number": "1(b)", "text": "Write short note on: UDP", "marks": "2.5" },
+          { "number": "1(c)", "text": "Write short note on: Transmission Modes", "marks": "2.5" },
+          { "number": "1(d)", "text": "Write short note on: ARP", "marks": "2.5" },
+          { "number": "1(e)", "text": "Write short note on: Types of Attacks", "marks": "2.5" },
+          { "number": "1(f)", "text": "Write short note on: VLANs", "marks": "2.5" }
+        ]
+      },
+      {
+        "title": "Unit I",
+        "questions": [
+          { "number": "2(a)", "text": "What is computer Network? Explain Goals and Usages of Computer Networks.", "marks": "7" },
+          { "number": "2(b)", "text": "Explain OSI Model in detail.", "marks": "8" },
+          { "number": "3(a)", "text": "What is Topology? Explain different types of topologies with example.", "marks": "7" },
+          { "number": "3(b)", "text": "Explain function and services of Data link Layer in detail.", "marks": "8" }
+        ]
+      },
+      {
+        "title": "Unit II",
+        "questions": [
+          { "number": "4", "text": "What is Medium Access Control? Explain Random Access Protocols with the help of suitable example.", "marks": "15" },
+          { "number": "5(a)", "text": "Define IP Addressing. Explain IPv4 addressing with Subnetting and Supernetting with example.", "marks": "8" },
+          { "number": "5(b)", "text": "Given the IP address 23.58.16.45 with subnet mask 255.0.0.0, determine: (i) IP class, (ii) network bits, (iii) host bits, (iv) total host addresses, (v) Network ID, (vi) broadcast address, (vii) first and last usable host addresses.", "marks": "7" }
+        ]
+      },
+      {
+        "title": "Unit III",
+        "questions": [
+          { "number": "6", "text": "Explain different types of Unicast Routing Algorithms with example.", "marks": "15" },
+          { "number": "7(a)", "text": "Write short note on: TCP.", "marks": "8" },
+          { "number": "7(b)", "text": "Write short note on: FTP.", "marks": "7" }
+        ]
+      },
+      {
+        "title": "Unit IV",
+        "questions": [
+          { "number": "8(a)", "text": "Explain standard and fast ethernet in detail.", "marks": "8" },
+          { "number": "8(b)", "text": "What is congestion? Explain various types of congestion control techniques. Also explain quality of service.", "marks": "7" },
+          { "number": "9(a)", "text": "Explain SONET/SDH in detail.", "marks": "7" },
+          { "number": "9(b)", "text": "What is Cryptography? Explain different types of techniques used for Cryptography.", "marks": "8" }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "cn-2024",
+    "year": 2024,
+    "examSession": "December 2024",
+    "subjectSlug": "computer-networks",
+    "subjectName": "Computer Networks",
+    "courseCode": "PCC-CSE-303-G",
+    "paperCode": "3228",
+    "duration": "3 Hours",
+    "maxMarks": 75,
+    "pages": 3,
+    "sizeLabel": "55 KB",
+    "pdfUrl": "/files/cn/pyq-2024.pdf",
+    "rotatedScan": false,
+    "note": "Question No. 1 is compulsory. Attempt five questions in total, the first being compulsory and select one from each unit.",
+    "sections": [
+      {
+        "title": "Compulsory Short Notes",
+        "questions": [
+          { "number": "1(i)", "text": "What is distributed Processing? How does it relate to Computer Networks?", "marks": "2.5" },
+          { "number": "1(ii)", "text": "What is Multiplexing?", "marks": "2.5" },
+          { "number": "1(iii)", "text": "Difference between Physical Addressing and Logical Addressing.", "marks": "2.5" },
+          { "number": "1(iv)", "text": "What is a repeater?", "marks": "2.5" },
+          { "number": "1(v)", "text": "What is Domain Name space?", "marks": "2.5" },
+          { "number": "1(vi)", "text": "Describe Ciphers.", "marks": "2.5" }
+        ]
+      },
+      {
+        "title": "Unit I",
+        "questions": [
+          { "number": "2", "text": "What is the OSI Reference Model? Differentiate between OSI and TCP/IP Reference Model.", "marks": "15" },
+          { "number": "3(a)", "text": "Differentiate between: Half-duplex and full-duplex Transmission.", "marks": "5" },
+          { "number": "3(b)", "text": "Differentiate between: Modulation and Multiplexing.", "marks": "5" },
+          { "number": "3(c)", "text": "Differentiate between: Connectionless and Connection-Oriented Services.", "marks": "5" }
+        ]
+      },
+      {
+        "title": "Unit II",
+        "questions": [
+          { "number": "4", "text": "Explain Network layer functions and services in detail.", "marks": "15" },
+          { "number": "5(a)", "text": "Explain: IPv4 classful and classless addressing.", "marks": "5" },
+          { "number": "5(b)", "text": "Explain: Routers and Gateways.", "marks": "5" },
+          { "number": "5(c)", "text": "Explain: ARP and RARP.", "marks": "5" }
+        ]
+      },
+      {
+        "title": "Unit III",
+        "questions": [
+          { "number": "6", "text": "What is Routing? Explain various routing algorithms in detail.", "marks": "15" },
+          { "number": "7(a)", "text": "Write short note on: Transport Layer Functions and Services.", "marks": "7.5" },
+          { "number": "7(b)", "text": "Write short note on: Application Layer Functions and Services.", "marks": "7.5" }
+        ]
+      },
+      {
+        "title": "Unit IV",
+        "questions": [
+          { "number": "8(a)", "text": "Write short note on: ATM.", "marks": "5" },
+          { "number": "8(b)", "text": "Write short note on: MAN Architecture.", "marks": "5" },
+          { "number": "8(c)", "text": "Write short note on: QoS Improving Techniques.", "marks": "5" },
+          { "number": "9(a)", "text": "Differentiate between Symmetric key ciphers and Asymmetric key ciphers.", "marks": "7.5" },
+          { "number": "9(b)", "text": "What is Firewall? Explain the various types of attacks in detail.", "marks": "7.5" }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "cn-2022",
+    "year": 2022,
+    "examSession": "December 2022",
+    "subjectSlug": "computer-networks",
+    "subjectName": "Computer Networks",
+    "courseCode": "PCC-CSE-303-G",
+    "paperCode": "3228",
+    "duration": "3 Hours",
+    "maxMarks": 75,
+    "pages": 3,
+    "sizeLabel": "34 KB",
+    "pdfUrl": "/files/cn/pyq-2022.pdf",
+    "rotatedScan": false,
+    "note": "Attempt any five questions. Question No. 1 is compulsory. Selecting one question from each Section.",
+    "sections": [
+      {
+        "title": "Compulsory Short Notes",
+        "questions": [
+          { "number": "1(a)", "text": "Define: Token Ring", "marks": "2.5" },
+          { "number": "1(b)", "text": "Define: ARP", "marks": "2.5" },
+          { "number": "1(c)", "text": "Define: Types of topologies", "marks": "2.5" },
+          { "number": "1(d)", "text": "Define: Firewall", "marks": "2.5" },
+          { "number": "1(e)", "text": "Define: ATM", "marks": "2.5" },
+          { "number": "1(f)", "text": "Define: Router", "marks": "2.5" }
+        ]
+      },
+      {
+        "title": "Section-A (Unit I)",
+        "questions": [
+          { "number": "2(a)", "text": "Explain different types of topologies with their advantages and disadvantages.", "marks": "8" },
+          { "number": "2(b)", "text": "Differentiate between connectionless and connection-oriented services.", "marks": "7" },
+          { "number": "3", "text": "Discuss the OSI model with suitable diagram.", "marks": "15" }
+        ]
+      },
+      {
+        "title": "Section-B (Unit II)",
+        "questions": [
+          { "number": "4", "text": "Explain IPv6 with diagram and discuss the role of routers and hub in a network.", "marks": "15" },
+          { "number": "5", "text": "Discuss the Medium Access control layer functions in detail.", "marks": "15" }
+        ]
+      },
+      {
+        "title": "Section-C (Unit III)",
+        "questions": [
+          { "number": "6", "text": "Explain routing and congestion control in detail.", "marks": "15" },
+          { "number": "7", "text": "Explain different Application Layer protocols of TCP/IP.", "marks": "15" }
+        ]
+      },
+      {
+        "title": "Section-D (Unit IV)",
+        "questions": [
+          { "number": "8", "text": "Explain the SONET/SDH. Also explain the SONET architecture.", "marks": "15" },
+          { "number": "9(a)", "text": "Explain the cryptography technique for network security.", "marks": "8" },
+          { "number": "9(b)", "text": "Discuss the concept of Quality of Service provided for a network.", "marks": "7" }
+        ]
+      }
+    ]
+  }
+]

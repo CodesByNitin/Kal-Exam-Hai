@@ -1,0 +1,125 @@
+[
+  {
+    "slug": "fla-2025",
+    "year": 2025,
+    "examSession": "December 2025",
+    "subjectSlug": "formal-languages-automata",
+    "subjectName": "Formal Languages & Automata",
+    "courseCode": "PCC-CSE-305-G",
+    "paperCode": "3229",
+    "duration": "3 Hours",
+    "maxMarks": 75,
+    "pages": 3,
+    "sizeLabel": "56 KB",
+    "pdfUrl": "/files/fla/pyq-2025.pdf",
+    "rotatedScan": false,
+    "note": "Attempt five questions in all. Question Number 1 is compulsory. Select one question from each section.",
+    "sections": [
+      {
+        "title": "Compulsory Short Notes",
+        "questions": [
+          { "number": "1(i)", "text": "Explain: Epsilon NFA", "marks": "2.5" },
+          { "number": "1(ii)", "text": "Explain: FSM", "marks": "2.5" },
+          { "number": "1(iii)", "text": "Explain: Regular Language", "marks": "2.5" },
+          { "number": "1(iv)", "text": "Explain: GNF", "marks": "2.5" },
+          { "number": "1(v)", "text": "Explain: Halting Problem", "marks": "2.5" },
+          { "number": "1(vi)", "text": "Explain: Multitape Turing Machine", "marks": "2.5" }
+        ]
+      },
+      {
+        "title": "Section-A (Unit I)",
+        "questions": [
+          { "number": "2(a)", "text": "Write down a short note on: Minimization of finite automata.", "marks": "7.5" },
+          { "number": "2(b)", "text": "Write down a short note on: Acceptability of a string by a finite automata.", "marks": "7.5" },
+          { "number": "3", "text": "Construct a Mealy Machine from the given transition table of Moore Machine: →q0 (a=0 → q3, a=1 → q1, λ=0); q1 (a=0 → q1, a=1 → q2, λ=1); q2 (a=0 → q2, a=1 → q3, λ=0); q3 (a=0 → q3, a=1 → q0, λ=0).", "marks": "15" }
+        ]
+      },
+      {
+        "title": "Section-B (Unit II)",
+        "questions": [
+          { "number": "4", "text": "State and prove Arden's method with example.", "marks": "15" },
+          { "number": "5", "text": "State and prove pumping lemma for regular languages. Also show that L = {a^i b^i c^i | i >= 1} is not regular.", "marks": "15" }
+        ]
+      },
+      {
+        "title": "Section-C (Unit III)",
+        "questions": [
+          { "number": "6", "text": "Design a PDA for the language L = {a^n b^n c^m | n >= 1, m > 1}.", "marks": "15" },
+          { "number": "7", "text": "Explain Chomsky hierarchy of grammar in detail.", "marks": "15" }
+        ]
+      },
+      {
+        "title": "Section-D (Unit IV)",
+        "questions": [
+          { "number": "8", "text": "What do you mean by Turing Machine? Explain the design and Halting problem of Turing Machine.", "marks": "15" },
+          { "number": "9(a)", "text": "Write a short note on: Undecidability.", "marks": "7.5" },
+          { "number": "9(b)", "text": "Write a short note on: Rice's theorem.", "marks": "7.5" }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "fla-2022",
+    "year": 2022,
+    "examSession": "December 2022",
+    "subjectSlug": "formal-languages-automata",
+    "subjectName": "Formal Languages & Automata",
+    "courseCode": "PCC-CSE-305-G",
+    "paperCode": "3229",
+    "duration": "3 Hours",
+    "maxMarks": 75,
+    "pages": 3,
+    "sizeLabel": "672 KB",
+    "pdfUrl": "/files/fla/pyq-2022.pdf",
+    "rotatedScan": true,
+    "note": "Attempt five questions in all, selecting one question from each Section. Question No. 1 is compulsory.",
+    "sections": [
+      {
+        "title": "Compulsory Short Notes",
+        "questions": [
+          { "number": "1(a)", "text": "Define finite automata with output briefly.", "marks": "2.5" },
+          { "number": "1(b)", "text": "What is context sensitive language?", "marks": "2.5" },
+          { "number": "1(c)", "text": "When do you say that Turing machine accept a string?", "marks": "2.5" },
+          { "number": "1(d)", "text": "State Halting Problem of Turing machine.", "marks": "2.5" },
+          { "number": "1(e)", "text": "Define PCP problem.", "marks": "2.5" },
+          { "number": "1(f)", "text": "Closure properties of Regular Sets.", "marks": "2.5" }
+        ]
+      },
+      {
+        "title": "Section-A (Unit I)",
+        "questions": [
+          { "number": "2(a)", "text": "M = ({q0,q1,q2,q3}, {0,1}, δ, q0, {q3}) is a NFA where δ is given by: δ(q0,0)={q2,q3}, δ(q0,1)={q1}; δ(q2,0)={q1,q2}, δ(q2,1)=φ; δ(q3,0)={q2}, δ(q3,1)={q1,q2}. Construct an equivalent DFA.", "marks": "10" },
+          { "number": "2(b)", "text": "Take an example of Melay and Moore machine each and process any string of at least 4 alphabets from these machines and produce the resulting strings.", "marks": "5" },
+          { "number": "3(a)", "text": "What do mean by regular expression? Explain in detail.", "marks": "5" },
+          { "number": "3(b)", "text": "Construct a Finite Automata equivalent to the regular expression: ba + (a + bb) a* b.", "marks": "10" }
+        ]
+      },
+      {
+        "title": "Section-B (Unit II)",
+        "questions": [
+          { "number": "4(a)", "text": "What do mean by Pumping Lemma and applications of pumping lemma?", "marks": "7.5" },
+          { "number": "4(b)", "text": "What do you mean by ambiguity? How do prove that the grammar is ambiguous or not? Explain by taking suitable example.", "marks": "7.5" },
+          { "number": "5", "text": "Construct a DFA accepting all strings over {a,b} ending in ab.", "marks": "15" }
+        ]
+      },
+      {
+        "title": "Section-C (Unit III)",
+        "questions": [
+          { "number": "6(a)", "text": "What do mean by reduced form of a CFG? Explain with example.", "marks": "7.5" },
+          { "number": "6(b)", "text": "What are normal forms of CFG? Explain convert a CFG into CNF: S -> AACD, A -> aAb | a, D -> dDa | bDb | d, C -> aC | C.", "marks": "7.5" },
+          { "number": "7(a)", "text": "Design a PDA for the language L = {w in (a,b)* | w has equal number of a's and b's}.", "marks": "8" },
+          { "number": "7(b)", "text": "Differentiate between PDA and NPDA with the help of example.", "marks": "7" }
+        ]
+      },
+      {
+        "title": "Section-D (Unit IV)",
+        "questions": [
+          { "number": "8(a)", "text": "Define Turing machine. Design a Turing machine that computes the integer function f(n) = 3^n where n is integer and n >= 0.", "marks": "8" },
+          { "number": "8(b)", "text": "Explain TMs as Enumerators.", "marks": "7" },
+          { "number": "9(a)", "text": "Explain with example: Partial recursive functions.", "marks": "7.5" },
+          { "number": "9(b)", "text": "Explain with example: Primitive recursive functions.", "marks": "7.5" }
+        ]
+      }
+    ]
+  }
+]

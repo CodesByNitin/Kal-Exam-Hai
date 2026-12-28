@@ -18,8 +18,8 @@ import {
   X,
 } from "lucide-react";
 import { getAllLiveBundles } from "@/data";
+import { ALL_PYQS } from "@/data/pyqs";
 import { getSubjectBySlug } from "@/data/subjects";
-import pyqsJson from "@/data/software-engineering/pyqs.json";
 import datesheetJson from "@/data/datesheet.json";
 import NotesDisclaimerModal, {
   hasAcceptedNotesDisclaimer,
@@ -31,7 +31,6 @@ import type {
   StudyResource,
   VideoResource,
 } from "@/types/study";
-import type { PyqPaper } from "@/components/PyqViewerClient";
 
 type FilterChip =
   | "all"
@@ -86,6 +85,9 @@ interface FlatTopic {
 interface FlatPyqQuestion {
   key: string;
   slug: string;
+  subjectShort: string;
+  subjectName: string;
+  courseCode: string;
   examSession: string;
   year: number;
   section: string;
@@ -143,14 +145,18 @@ const ALL_TOPICS: FlatTopic[] = ALL_BUNDLES.flatMap(({ slug, bundle }) => {
   );
 });
 
-const PYQ_PAPERS = pyqsJson as PyqPaper[];
 const DATESHEET = datesheetJson as DatesheetData;
 
-const ALL_PYQ_QUESTIONS: FlatPyqQuestion[] = PYQ_PAPERS.flatMap((paper) =>
-  paper.sections.flatMap((sec) =>
+const ALL_PYQ_QUESTIONS: FlatPyqQuestion[] = ALL_PYQS.flatMap((paper) => {
+  const meta = getSubjectBySlug(paper.subjectSlug);
+  const subjectShort = meta?.shortName ?? paper.subjectName;
+  return paper.sections.flatMap((sec) =>
     sec.questions.map((q) => ({
       key: `${paper.slug}-${q.number}`,
       slug: paper.slug,
+      subjectShort,
+      subjectName: paper.subjectName,
+      courseCode: paper.courseCode,
       examSession: paper.examSession,
       year: paper.year,
       section: sec.title,
@@ -158,8 +164,8 @@ const ALL_PYQ_QUESTIONS: FlatPyqQuestion[] = PYQ_PAPERS.flatMap((paper) =>
       text: q.text,
       marks: q.marks,
     }))
-  )
-);
+  );
+});
 
 function getResourceIcon(category: StudyResource["category"]) {
   switch (category) {
@@ -265,7 +271,7 @@ export default function HomeSearchDesk({
     }
     if (!q) return [];
     return ALL_PYQ_QUESTIONS.filter((item) =>
-      `${item.text} ${item.examSession} ${item.year} ${item.section} ${item.number}`
+      `${item.subjectShort} ${item.subjectName} ${item.courseCode} ${item.text} ${item.examSession} ${item.year} ${item.section} ${item.number}`
         .toLowerCase()
         .includes(q)
     ).slice(0, 8);
@@ -510,6 +516,9 @@ export default function HomeSearchDesk({
                         >
                           <div className="min-w-0 text-xs">
                             <div className="flex flex-wrap items-center gap-1.5 font-mono text-[10px]">
+                              <span className="rounded-sm bg-light-surface-variant px-1.5 py-0.5 font-semibold text-light-primary dark:bg-dark-surface-variant dark:text-dark-primary">
+                                {item.subjectShort}
+                              </span>
                               <span className="rounded-sm bg-light-tertiary-container px-1.5 py-0.5 font-semibold text-light-on-tertiary-container">
                                 {item.examSession}
                               </span>
@@ -537,7 +546,7 @@ export default function HomeSearchDesk({
                               type="button"
                               onClick={() =>
                                 openDrawer({
-                                  subjectContext: "PEC-CSE-311-G Software Engineering",
+                                  subjectContext: `${item.courseCode} ${item.subjectName}`,
                                   unitContext: `${item.examSession} Q${item.number}`,
                                   prompt: `Write a complete ${item.marks}-mark MDU exam answer for: "${item.text}"`,
                                   openSidebar: true,

@@ -1,0 +1,188 @@
+[
+  {
+    "slug": "mp-2025",
+    "year": 2025,
+    "examSession": "December 2025",
+    "subjectSlug": "microprocessor",
+    "subjectName": "Microprocessor",
+    "courseCode": "ESC-CSE-301-G",
+    "paperCode": "3227",
+    "duration": "3 Hours",
+    "maxMarks": 75,
+    "pages": 3,
+    "sizeLabel": "49 KB",
+    "pdfUrl": "/files/mp/pyq-2025.pdf",
+    "rotatedScan": false,
+    "note": "Question No. 1 is compulsory. Attempt one question from each unit.",
+    "sections": [
+      {
+        "title": "Compulsory Short Notes",
+        "questions": [
+          { "number": "1(a)", "text": "Write short note on: Interrupt", "marks": "2.5" },
+          { "number": "1(b)", "text": "Write short note on: Physical Address", "marks": "2.5" },
+          { "number": "1(c)", "text": "Write short note on: Logical Instruction", "marks": "2.5" },
+          { "number": "1(d)", "text": "Write short note on: 8237", "marks": "2.5" },
+          { "number": "1(e)", "text": "Write short note on: ALE", "marks": "2.5" },
+          { "number": "1(f)", "text": "Write short note on: Memory Segmentation", "marks": "2.5" }
+        ]
+      },
+      {
+        "title": "Unit I",
+        "questions": [
+          { "number": "2", "text": "Draw and explain Architecture of 8085.", "marks": "15" },
+          { "number": "3(a)", "text": "Explain the concept of Demultiplexing of address and data lines in 8085.", "marks": "7.5" },
+          { "number": "3(b)", "text": "Write an Assembly Language program on multiplication of 8 bit numbers.", "marks": "7.5" }
+        ]
+      },
+      {
+        "title": "Unit II",
+        "questions": [
+          { "number": "4", "text": "Explain the functional block diagram of 8086.", "marks": "15" },
+          { "number": "5(a)", "text": "Explain various data types addressing modes of 8086.", "marks": "7.5" },
+          { "number": "5(b)", "text": "Describe instruction formats of 8086.", "marks": "7.5" }
+        ]
+      },
+      {
+        "title": "Unit III",
+        "questions": [
+          { "number": "6(a)", "text": "Describe various arithmetic Instructions of 8086.", "marks": "7.5" },
+          { "number": "6(b)", "text": "Explain various branch types Instruction of 8086.", "marks": "7.5" },
+          { "number": "7", "text": "Explain the following Instructions: (a) STC, (b) Test, (c) RRC, (d) LAHF, (e) XOR.", "marks": "15" }
+        ]
+      },
+      {
+        "title": "Unit IV",
+        "questions": [
+          { "number": "8", "text": "Explain 8255 programmable peripheral Interface chip in detail.", "marks": "15" },
+          { "number": "9(a)", "text": "Discuss 8253 in detail.", "marks": "7.5" },
+          { "number": "9(b)", "text": "Explain the working of 8259 A chip.", "marks": "7.5" }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "mp-2024",
+    "year": 2024,
+    "examSession": "December 2024",
+    "subjectSlug": "microprocessor",
+    "subjectName": "Microprocessor",
+    "courseCode": "ESC-CSE-301-G",
+    "paperCode": "3227",
+    "duration": "3 Hours",
+    "maxMarks": 75,
+    "pages": 2,
+    "sizeLabel": "49 KB",
+    "pdfUrl": "/files/mp/pyq-2024.pdf",
+    "rotatedScan": false,
+    "note": "Attempt five questions in all, selecting one question from each unit. Question No. 1 is compulsory.",
+    "sections": [
+      {
+        "title": "Compulsory Short Notes",
+        "questions": [
+          { "number": "1(a)", "text": "Write short note on: Interrupt", "marks": "2.5" },
+          { "number": "1(b)", "text": "Write short note on: EU", "marks": "2.5" },
+          { "number": "1(c)", "text": "Write short note on: S0, S1 pins of 8085", "marks": "2.5" },
+          { "number": "1(d)", "text": "Write short note on: HLT instruction", "marks": "2.5" },
+          { "number": "1(e)", "text": "Write short note on: 8259", "marks": "2.5" },
+          { "number": "1(f)", "text": "Write short note on: Directives", "marks": "2.5" }
+        ]
+      },
+      {
+        "title": "Unit I",
+        "questions": [
+          { "number": "2", "text": "Draw and explain functional block diagram of 8085.", "marks": "15" },
+          { "number": "3(a)", "text": "Write an Assembly Language Program to find the largest number between two 8 bit numbers.", "marks": "7.5" },
+          { "number": "3(b)", "text": "Compare microprocessor and MPU with the help of diagram.", "marks": "7.5" }
+        ]
+      },
+      {
+        "title": "Unit II",
+        "questions": [
+          { "number": "4", "text": "Explain the Architecture of 8086 microprocessor.", "marks": "15" },
+          { "number": "5(a)", "text": "Explain the concept of physical address computations with the help of suitable example.", "marks": "7.5" },
+          { "number": "5(b)", "text": "Discuss various branch related addressing modes of 8086.", "marks": "7.5" }
+        ]
+      },
+      {
+        "title": "Unit III",
+        "questions": [
+          { "number": "6(a)", "text": "Describe various data transfer Instructions of 8086.", "marks": "7.5" },
+          { "number": "6(b)", "text": "Explain various shift and rotate Instruction of 8086.", "marks": "7.5" },
+          { "number": "7", "text": "Explain the following Instructions: (a) AAA, (b) SBB, (c) IMUL, (d) TEST, (e) SAHF.", "marks": "15" }
+        ]
+      },
+      {
+        "title": "Unit IV",
+        "questions": [
+          { "number": "8", "text": "Explain Direct Memory Access and 8237 DMA controller.", "marks": "15" },
+          { "number": "9(a)", "text": "Explain the working of 8255 chip.", "marks": "7.5" },
+          { "number": "9(b)", "text": "Describe 8253 chip in detail.", "marks": "7.5" }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "mp-2022",
+    "year": 2022,
+    "examSession": "December 2022",
+    "subjectSlug": "microprocessor",
+    "subjectName": "Microprocessor",
+    "courseCode": "ESC-CSE-301-G",
+    "paperCode": "3227",
+    "duration": "3 Hours",
+    "maxMarks": 75,
+    "pages": 3,
+    "sizeLabel": "43 KB",
+    "pdfUrl": "/files/mp/pyq-2022.pdf",
+    "rotatedScan": false,
+    "note": "Attempt any five questions. Selecting one question from each Section. Question No. 1 is compulsory.",
+    "sections": [
+      {
+        "title": "Compulsory Short Notes",
+        "questions": [
+          { "number": "1(a)", "text": "Describe: Memory Segmentation", "marks": "2.5" },
+          { "number": "1(b)", "text": "Describe: Pipelining", "marks": "2.5" },
+          { "number": "1(c)", "text": "Describe: LHLD & SHLD Instructions", "marks": "2.5" },
+          { "number": "1(d)", "text": "Describe: Looping Instructions", "marks": "2.5" },
+          { "number": "1(e)", "text": "Describe: Programmable Interval Timer", "marks": "2.5" },
+          { "number": "1(f)", "text": "Describe: Vector Interrupts", "marks": "2.5" }
+        ]
+      },
+      {
+        "title": "Section-A (Unit I)",
+        "questions": [
+          { "number": "2(a)", "text": "Give the PIN diagram of 8085 microprocessor.", "marks": "10" },
+          { "number": "2(b)", "text": "Define instruction cycle, machine cycle and T-state. Explain following instructions for 8085: ACI, CMC, LXI, PUSH, MVI.", "marks": "5" },
+          { "number": "3(a)", "text": "Write an assembly language program to find the number of 0's in a given byte of data.", "marks": "7" },
+          { "number": "3(b)", "text": "Explain the addressing modes of 8085 microprocessor.", "marks": "8" }
+        ]
+      },
+      {
+        "title": "Section-B (Unit II)",
+        "questions": [
+          { "number": "4(a)", "text": "Draw the block diagram of 8086 microprocessor and explain functions of EU & BIU.", "marks": "10" },
+          { "number": "4(b)", "text": "Differentiate between min and max mode of 8086 operation.", "marks": "5" },
+          { "number": "5(a)", "text": "Explain addressing modes of 8086 microprocessor.", "marks": "8" },
+          { "number": "5(b)", "text": "What are the various instruction formats used in 8086 microprocessor?", "marks": "7" }
+        ]
+      },
+      {
+        "title": "Section-C (Unit III)",
+        "questions": [
+          { "number": "6(a)", "text": "Explain in detail in 8086 microprocessor: Data Transfer Instructions.", "marks": "8" },
+          { "number": "6(b)", "text": "Explain in detail in 8086 microprocessor: Arithmetic Instructions.", "marks": "7" },
+          { "number": "7(a)", "text": "What are various directives and operators used in 8086?", "marks": "10" },
+          { "number": "7(b)", "text": "Describe various Branching instructions in 8086.", "marks": "5" }
+        ]
+      },
+      {
+        "title": "Section-D (Unit IV)",
+        "questions": [
+          { "number": "8", "text": "What are the applications of PIC? Explain Block diagram & Pin diagram.", "marks": "15" },
+          { "number": "9(a)", "text": "Explain in detail: PPI.", "marks": "8" },
+          { "number": "9(b)", "text": "Explain in detail: DMA Controller.", "marks": "7" }
+        ]
+      }
+    ]
+  }
+]

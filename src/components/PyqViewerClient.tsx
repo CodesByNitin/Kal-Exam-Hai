@@ -70,7 +70,7 @@ export default function PyqViewerClient({
                 className="inline-flex items-center gap-1 font-semibold text-light-primary hover:underline dark:text-dark-primary"
               >
                 <ArrowLeft className="h-3.5 w-3.5" />
-                Back to SE Vault
+                Back to {paper.subjectName} Vault
               </Link>
               <span className="text-light-outline dark:text-dark-outline">•</span>
               <span className="rounded-sm bg-light-surface-variant px-2 py-0.5 font-semibold text-light-primary dark:bg-dark-surface-variant dark:text-dark-primary">
@@ -247,7 +247,7 @@ export default function PyqViewerClient({
               {paper.paperCode}
             </div>
             <p className="font-mono text-xs font-medium text-light-on-surface-variant dark:text-dark-on-surface-variant">
-              B.Tech. (CSE) Elective-I 5th Semester (G-Scheme)
+              B.Tech. (CSE) 5th Semester (G-Scheme)
             </p>
             <h2 className="mt-1 font-headline text-xl font-bold text-light-on-surface sm:text-2xl dark:text-dark-on-surface">
               Examination, {paper.examSession} — {paper.subjectName.toUpperCase()}
@@ -294,7 +294,7 @@ export default function PyqViewerClient({
                             openDrawer({
                               subjectContext: `${paper.courseCode} ${paper.subjectName}`,
                               unitContext: `${paper.examSession} — Q${q.number}`,
-                              prompt: `Write a complete ${q.marks}-mark MDU exam answer for: "${q.text}" (from ${paper.examSession} Software Engineering paper). Include crisp headings, bullet points, diagram/table if helpful.`,
+                              prompt: `Write a complete ${q.marks}-mark MDU exam answer for: "${q.text}" (from ${paper.examSession} ${paper.subjectName} paper). Include crisp headings, bullet points, diagram/table if helpful.`,
                             })
                           }
                           className="inline-flex items-center gap-1 rounded border border-subtle-border bg-light-surface-container-low px-2 py-0.5 text-[11px] font-semibold text-light-on-surface transition-colors hover:border-ink-border dark:border-dark-outline-variant dark:bg-dark-surface-container-low dark:text-dark-on-surface"

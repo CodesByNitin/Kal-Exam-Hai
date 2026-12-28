@@ -36,7 +36,7 @@ export const SUBJECTS: SubjectMeta[] = [
       "8085 & 8086 architecture, pin diagrams, timing diagrams, memory segmentation, 8255 PPI interfacing, and DMA controller.",
     keywords:
       "microprocessor mp esc-cse-301-g 3227 8085 8086 pin diagram addressing modes 8255 ppi interrupts dma",
-    chips: ["Digital Notes", "Handwritten", "Playlist", "Syllabus PDF"],
+    chips: ["PYQs", "RG Solved", "Digital Notes", "Handwritten"],
     resourceTypes: ["syllabus", "pyq", "rg", "digital", "handwritten", "teacher", "oneshot"],
   },
   {
@@ -55,7 +55,7 @@ export const SUBJECTS: SubjectMeta[] = [
       "DFA/NFA minimization, Mealy & Moore machines, Pumping Lemma, CNF/GNF normal forms, Pushdown Automata, and Turing Machines.",
     keywords:
       "formal languages automata fla toc pcc-cse-305-g 3229 dfa nfa pumping lemma cfg pda turing machine chomsky hierarchy",
-    chips: ["Handwritten I–IV", "One-Shot", "Playlist", "Syllabus PDF"],
+    chips: ["PYQs", "RG Solved", "Handwritten I–IV", "One-Shot"],
     resourceTypes: ["syllabus", "pyq", "rg", "digital", "handwritten", "teacher", "oneshot"],
   },
   {
@@ -74,7 +74,7 @@ export const SUBJECTS: SubjectMeta[] = [
       "OSI & TCP/IP layers, framing & CRC, CSMA/CD, IPv4 subnetting, Dijkstra/Bellman-Ford, and TCP congestion control.",
     keywords:
       "computer networks cn pcc-cse-303-g 3228 osi tcp udp subnetting routing sliding window crc csma",
-    chips: ["Digital Notes I–IV", "One-Shot", "Playlist", "Syllabus PDF"],
+    chips: ["PYQs", "RG Solved", "Digital Notes I–IV", "One-Shot"],
     resourceTypes: ["syllabus", "pyq", "rg", "digital", "handwritten", "teacher", "oneshot"],
   },
   {
@@ -93,7 +93,7 @@ export const SUBJECTS: SubjectMeta[] = [
       "Master Theorem, Strassen's matrix, Kruskal/Prim, 0/1 Knapsack DP, N-Queens backtracking, and P vs NP completeness.",
     keywords:
       "design analysis algorithms daa pcc-cse-307-g 3230 dynamic programming greedy knapsack dijkstra backtracking np",
-    chips: ["Digital Notes I–IV", "One-Shot", "Playlist", "Syllabus PDF"],
+    chips: ["PYQs", "Digital Notes I–IV", "One-Shot", "Playlist"],
     resourceTypes: ["syllabus", "pyq", "rg", "digital", "handwritten", "teacher", "oneshot"],
   },
   {
@@ -112,7 +112,7 @@ export const SUBJECTS: SubjectMeta[] = [
       "JVM internals, inheritance & interfaces, exception handling, multithreading lifecycle, AWT/Swing GUI, and JDBC connectivity.",
     keywords:
       "programming in java pcc-cse-309-g 3231 oops multithreading exception handling swing jdbc collections jvm",
-    chips: ["Digital Notes I–IV", "One-Shot", "Syllabus PDF"],
+    chips: ["PYQs", "RG Solved", "Digital Notes I–IV", "One-Shot"],
     resourceTypes: ["syllabus", "pyq", "rg", "digital", "handwritten", "teacher", "oneshot"],
   },
 ];

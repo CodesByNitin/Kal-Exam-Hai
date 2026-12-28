@@ -1,0 +1,181 @@
+[
+  {
+    "slug": "java-2025",
+    "year": 2025,
+    "examSession": "December 2025",
+    "subjectSlug": "programming-in-java",
+    "subjectName": "Programming in Java",
+    "courseCode": "PCC-CSE-309-G",
+    "paperCode": "3231",
+    "duration": "3 Hours",
+    "maxMarks": 75,
+    "pages": 2,
+    "sizeLabel": "62 KB",
+    "pdfUrl": "/files/java/pyq-2025.pdf",
+    "rotatedScan": false,
+    "note": "Attempt five questions selecting one question from each unit and question no. 1 is compulsory.",
+    "sections": [
+      {
+        "title": "Compulsory Short Notes",
+        "questions": [
+          { "number": "1(a)", "text": "What is type casting? Explain.", "marks": "2.5" },
+          { "number": "1(b)", "text": "How we compile and execute a program in JAVA? Explain.", "marks": "2.5" },
+          { "number": "1(c)", "text": "What do you mean by Java Virtual Machine? Explain.", "marks": "2.5" },
+          { "number": "1(d)", "text": "What is method chaining? Explain.", "marks": "2.5" },
+          { "number": "1(e)", "text": "What is the use of string buffer class?", "marks": "2.5" },
+          { "number": "1(f)", "text": "What are abstract classes & methods?", "marks": "2.5" }
+        ]
+      },
+      {
+        "title": "Unit I",
+        "questions": [
+          { "number": "2", "text": "Write a program in JAVA to explain client-side programming. How client sends a request to server? Explain.", "marks": "15" },
+          { "number": "3", "text": "Explain the Object-Oriented programming structure of Java. Also explain different data types and operators used in Java programming language.", "marks": "15" }
+        ]
+      },
+      {
+        "title": "Unit II",
+        "questions": [
+          { "number": "4(a)", "text": "Explain: Implicit & Explicit class loading.", "marks": "7.5" },
+          { "number": "4(b)", "text": "Explain: Method overriding.", "marks": "7.5" },
+          { "number": "5(a)", "text": "Write a program in JAVA to show the use of super keyword.", "marks": "7.5" },
+          { "number": "5(b)", "text": "What is Interface? Why multiple inheritance is not possible in JAVA? Explain interface with writing a program in JAVA.", "marks": "7.5" }
+        ]
+      },
+      {
+        "title": "Unit III",
+        "questions": [
+          { "number": "6", "text": "What is exception handling? Write a program in JAVA to explain exception handling mechanism in detail.", "marks": "15" },
+          { "number": "7(a)", "text": "How we declare a thread class in java? Explain with example program.", "marks": "7.5" },
+          { "number": "7(b)", "text": "What is AWT programming? Explain AWT components in detail.", "marks": "7.5" }
+        ]
+      },
+      {
+        "title": "Unit IV",
+        "questions": [
+          { "number": "8(a)", "text": "Write a short note on: Comparable and Comparator Interfaces.", "marks": "7.5" },
+          { "number": "8(b)", "text": "Write a short note on: Prepared statements.", "marks": "7.5" },
+          { "number": "9", "text": "What is javap tool? How we can create javap tool? Write a program in java that works as javap tool.", "marks": "15" }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "java-2024",
+    "year": 2024,
+    "examSession": "December 2024",
+    "subjectSlug": "programming-in-java",
+    "subjectName": "Programming in Java",
+    "courseCode": "PCC-CSE-309-G",
+    "paperCode": "3231",
+    "duration": "3 Hours",
+    "maxMarks": 75,
+    "pages": 3,
+    "sizeLabel": "61 KB",
+    "pdfUrl": "/files/java/pyq-2024.pdf",
+    "rotatedScan": false,
+    "note": "Attempt five questions selecting one question from each unit and question no. 1 is compulsory.",
+    "sections": [
+      {
+        "title": "Compulsory Short Notes",
+        "questions": [
+          { "number": "1(a)", "text": "What is an Abstraction? Explain with example.", "marks": "2.5" },
+          { "number": "1(b)", "text": "How we can define a class in Java? How we can access class members?", "marks": "2.5" },
+          { "number": "1(c)", "text": "What do you mean by Java Virtual Machine? Explain.", "marks": "2.5" },
+          { "number": "1(d)", "text": "What is method overloading?", "marks": "2.5" },
+          { "number": "1(e)", "text": "What are wrapper classes? Explain.", "marks": "2.5" },
+          { "number": "1(f)", "text": "What are abstract classes and methods?", "marks": "2.5" }
+        ]
+      },
+      {
+        "title": "Unit I",
+        "questions": [
+          { "number": "2", "text": "What is Java Virtual Machine? Explain the relation between JVM, JRE and JDK in detail.", "marks": "15" },
+          { "number": "3", "text": "Explain the Object-Oriented programming structure of Java. What are the major characteristics of JAVA? Explain in detail.", "marks": "15" }
+        ]
+      },
+      {
+        "title": "Unit II",
+        "questions": [
+          { "number": "4(a)", "text": "Explain: Static vs Dynamic class loading.", "marks": "7.5" },
+          { "number": "4(b)", "text": "Explain: Argument passing mechanism.", "marks": "7.5" },
+          { "number": "5(a)", "text": "Describe polymorphism with the help of a program in JAVA.", "marks": "7.5" },
+          { "number": "5(b)", "text": "What is Interface? Why multiple inheritance is not possible in JAVA? Explain interface with writing a program in JAVA.", "marks": "7.5" }
+        ]
+      },
+      {
+        "title": "Unit III",
+        "questions": [
+          { "number": "6", "text": "What are Packages? What is the need of packages in JAVA? Also explain some associating classes to Packages.", "marks": "15" },
+          { "number": "7(a)", "text": "How we declare a thread class in java? Explain with example program.", "marks": "7.5" },
+          { "number": "7(b)", "text": "Differentiate between AWT and Swing programming with example program.", "marks": "7.5" }
+        ]
+      },
+      {
+        "title": "Unit IV",
+        "questions": [
+          { "number": "8(a)", "text": "Write a short note on: Comparable and Comparator Interfaces.", "marks": "7.5" },
+          { "number": "8(b)", "text": "Write a short note on: Types of JDBC drivers.", "marks": "7.5" },
+          { "number": "9", "text": "What is Callable Statement? Write a program in JAVA for creating callable statements. Also explain the difference between stored procedures and functions.", "marks": "15" }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "java-2022",
+    "year": 2022,
+    "examSession": "December 2022",
+    "subjectSlug": "programming-in-java",
+    "subjectName": "Programming in Java",
+    "courseCode": "PCC-CSE-309-G",
+    "paperCode": "3231",
+    "duration": "3 Hours",
+    "maxMarks": 75,
+    "pages": 3,
+    "sizeLabel": "45 KB",
+    "pdfUrl": "/files/java/pyq-2022.pdf",
+    "rotatedScan": false,
+    "note": "Attempt five questions in all, selecting one question from each Section. Question No. 1 is compulsory. (Note: Source PDF includes pages 1–3 through Section C / Q7(b); page 4 / Section D was not present in the uploaded scan.)",
+    "sections": [
+      {
+        "title": "Compulsory Short Notes",
+        "questions": [
+          { "number": "1(a)", "text": "Briefly explain the difference between JVM, JRE and JDK.", "marks": "2.5" },
+          { "number": "1(b)", "text": "Explain reference variable in Java with its syntax.", "marks": "2.5" },
+          { "number": "1(c)", "text": "List explicit class loading in java.", "marks": "2.5" },
+          { "number": "1(d)", "text": "What are checked exceptions in JAVA?", "marks": "2.5" },
+          { "number": "1(e)", "text": "What is importance of wait, notify and notifyAll methods in Java?", "marks": "2.5" },
+          { "number": "1(f)", "text": "Explain any three differences between enumeration and iteration in java.", "marks": "2.5" }
+        ]
+      },
+      {
+        "title": "Section-A (Unit I)",
+        "questions": [
+          { "number": "2(a)", "text": "What is Java Naming Convention? What are the advantages of naming conventions in Java?", "marks": "7" },
+          { "number": "2(b)", "text": "Write a detailed note on object-oriented programming structure.", "marks": "8" },
+          { "number": "3(a)", "text": "Explain: Type casting in JAVA.", "marks": "5" },
+          { "number": "3(b)", "text": "Explain: Client-side Programming.", "marks": "5" },
+          { "number": "3(c)", "text": "Explain: Sandbox security model.", "marks": "5" }
+        ]
+      },
+      {
+        "title": "Section-B (Unit II)",
+        "questions": [
+          { "number": "4(a)", "text": "Define an Applet. How is an Applet different from an application? Describe the lifecycle of an applet.", "marks": "10" },
+          { "number": "4(b)", "text": "What is wrapper class? What are the uses of wrapper classes in Java?", "marks": "5" },
+          { "number": "5(a)", "text": "Explain the Constructor chaining with the help of example. What are the rules and needs of constructor chaining?", "marks": "8" },
+          { "number": "5(b)", "text": "Explain method overriding with a suitable example program.", "marks": "7" }
+        ]
+      },
+      {
+        "title": "Section-C (Unit III)",
+        "questions": [
+          { "number": "6(a)", "text": "How to handle multiple catch blocks for a nested try block? Explain with an example.", "marks": "7.5" },
+          { "number": "6(b)", "text": "What is the significance of layout managers? Discuss about various layout managers.", "marks": "7.5" },
+          { "number": "7(a)", "text": "What is user defined exception? Write a program to create a user defined exception in Java.", "marks": "7" },
+          { "number": "7(b)", "text": "What is inheritance? Write a program to show the private inheritance in Java.", "marks": "8" }
+        ]
+      }
+    ]
+  }
+]
