@@ -22,8 +22,8 @@ function playLogoAudio() {
 }
 
 const PHRASES: { text: string; holdMs: number }[] = [
-  { text: "Kal Exam Hai", holdMs: 3500 },
-  { text: "Click here!", holdMs: 2000 },
+  { text: "Kal Exam Hai?", holdMs: 3500 },
+  { text: "Padhle fir!", holdMs: 2000 },
 ];
 
 type Phase = "holding" | "deleting" | "pausing" | "typing";
