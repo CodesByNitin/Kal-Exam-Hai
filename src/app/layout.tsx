@@ -10,7 +10,7 @@ import GeminiDrawer from "@/components/ai/GeminiDrawer";
 import SplashScreen from "@/components/SplashScreen";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://kal-exam-hai.vercel.app"),
+  metadataBase: new URL("https://kal-exam-hai-mdu.vercel.app"),
   title: {
     default: "Kal Exam Hai — MDU B.Tech CSE 5th Sem Exam Desk",
     template: "%s",
@@ -68,6 +68,7 @@ export default function RootLayout({
     <html lang="en" suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
+        <link rel="preload" as="image" href="/logo.jpg" />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link
           rel="preconnect"
