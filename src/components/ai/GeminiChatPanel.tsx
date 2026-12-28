@@ -56,6 +56,7 @@ export default function GeminiChatPanel({
   } = useAi();
 
   const [draftKey, setDraftKey] = useState("");
+  const [keyError, setKeyError] = useState("");
   const [messages, setMessages] = useState<ChatMessage[]>([]);
   const [input, setInput] = useState("");
   const [attachment, setAttachment] = useState<ChatAttachment | null>(null);
@@ -83,8 +84,13 @@ export default function GeminiChatPanel({
 
   function handleSaveInlineKey(e: React.FormEvent) {
     e.preventDefault();
-    if (!draftKey.trim()) return;
-    setApiKeyValue(draftKey.trim(), remembered);
+    const cleaned = draftKey.trim();
+    if (!cleaned) {
+      setKeyError("Paste your Gemini API key from Google AI Studio before saving.");
+      return;
+    }
+    setKeyError("");
+    setApiKeyValue(cleaned, remembered);
     setDraftKey("");
   }
 
@@ -96,7 +102,11 @@ export default function GeminiChatPanel({
       const prepared = await fileToAttachment(file);
       setAttachment(prepared);
     } catch (err) {
-      setFileError(err instanceof Error ? err.message : "Failed to load file.");
+      setFileError(
+        err instanceof Error
+          ? err.message
+          : "Could not read this file. Try a smaller PDF or image (PNG/JPG/WebP)."
+      );
     } finally {
       e.target.value = "";
     }
@@ -186,7 +196,9 @@ export default function GeminiChatPanel({
           <img
             src="/gemini-icon.jpg"
             alt="Gemini logo"
-            className="h-9 w-9 shrink-0 rounded-lg border-2 border-ink-border bg-white object-cover shadow-ink-sm dark:border-dark-outline dark:bg-white"
+            width={36}
+            height={36}
+            className="h-9 w-9 shrink-0 rounded-lg border-2 border-ink-border bg-light-surface-container-lowest object-cover shadow-ink-sm dark:border-dark-outline dark:bg-light-surface-container-lowest"
           />
           <div>
             <h2 className="text-sm font-semibold leading-tight text-light-on-surface dark:text-dark-on-surface">
@@ -261,22 +273,32 @@ export default function GeminiChatPanel({
           </div>
 
           {!apiKey ? (
-            <div className="flex items-center gap-1.5">
-              <input
-                id="sidebar-api-key"
-                type="password"
-                value={draftKey}
-                onChange={(e) => setDraftKey(e.target.value)}
-                placeholder="Paste AIzaSy... key"
-                autoComplete="off"
-                className="min-w-0 flex-1 rounded border border-ink-border bg-light-surface-container-lowest px-2.5 py-1.5 font-mono text-xs text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:outline-none dark:border-dark-outline dark:bg-dark-surface-container-lowest dark:text-dark-on-surface"
-              />
-              <button
-                type="submit"
-                className="shrink-0 rounded border border-ink-border bg-light-primary px-2.5 py-1.5 text-xs font-semibold text-light-on-primary transition-colors hover:bg-light-primary-container dark:border-dark-outline dark:bg-dark-primary dark:text-dark-on-primary"
-              >
-                Save Key
-              </button>
+            <div className="space-y-1">
+              <div className="flex items-center gap-1.5">
+                <input
+                  id="sidebar-api-key"
+                  type="password"
+                  value={draftKey}
+                  onChange={(e) => {
+                    setDraftKey(e.target.value);
+                    if (keyError) setKeyError("");
+                  }}
+                  placeholder="Paste AIzaSy... key"
+                  autoComplete="off"
+                  className="min-w-0 flex-1 rounded border border-ink-border bg-light-surface-container-lowest px-2.5 py-1.5 font-mono text-xs text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary/35 dark:border-dark-outline dark:bg-dark-surface-container-lowest dark:text-dark-on-surface dark:focus-visible:ring-dark-primary/35"
+                />
+                <button
+                  type="submit"
+                  className="shrink-0 whitespace-nowrap rounded border border-ink-border bg-light-primary px-2.5 py-1.5 text-xs font-semibold text-light-on-primary transition-colors hover:bg-light-primary-container dark:border-dark-outline dark:bg-dark-primary dark:text-dark-on-primary"
+                >
+                  Save Key
+                </button>
+              </div>
+              {keyError && (
+                <p role="alert" className="text-[11px] font-medium text-light-error dark:text-dark-error">
+                  {keyError}
+                </p>
+              )}
             </div>
           ) : (
             <div className="flex items-center justify-between rounded border border-light-tertiary/30 bg-light-surface-container-lowest px-2.5 py-1.5 dark:border-dark-tertiary/40 dark:bg-dark-surface-container-lowest">
@@ -308,7 +330,7 @@ export default function GeminiChatPanel({
           value={subjectContext}
           onChange={(e) => setSubjectContext(e.target.value)}
           aria-label="Select subject context for Gemini"
-          className="w-full rounded border border-subtle-border bg-light-surface-container-low px-2 py-1 font-mono text-[11px] font-medium text-light-on-surface focus:border-light-primary focus:outline-none dark:border-dark-outline-variant dark:bg-dark-surface-container-low dark:text-dark-on-surface"
+          className="w-full rounded border border-subtle-border bg-light-surface-container-low px-2 py-1 font-mono text-[11px] font-medium text-light-on-surface focus:border-light-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary/35 dark:border-dark-outline-variant dark:bg-dark-surface-container-low dark:text-dark-on-surface dark:focus-visible:ring-dark-primary/35"
         >
           {AI_SUBJECT_OPTIONS.map((opt) => (
             <option key={opt.value} value={opt.value}>
@@ -462,7 +484,7 @@ export default function GeminiChatPanel({
             value={input}
             onChange={(e) => setInput(e.target.value)}
             placeholder="Ask any 5th Sem doubt or 15-mark Q..."
-            className="min-w-0 flex-1 rounded border-2 border-ink-border bg-light-surface-container-lowest px-3 py-2 text-xs text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:outline-none dark:border-dark-outline dark:bg-dark-surface-container-lowest dark:text-dark-on-surface"
+            className="min-w-0 flex-1 rounded border-2 border-ink-border bg-light-surface-container-lowest px-3 py-2 text-xs text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary/35 dark:border-dark-outline dark:bg-dark-surface-container-lowest dark:text-dark-on-surface dark:focus-visible:ring-dark-primary/35"
           />
 
           <button

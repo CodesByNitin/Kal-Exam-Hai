@@ -218,7 +218,7 @@ export default function SubjectHubClient({
         </section>
 
         {/* Category Tabs */}
-        <div className="flex gap-2 overflow-x-auto pb-1">
+        <div className="flex gap-2 overflow-x-auto pb-1.5">
           {RESOURCE_CATEGORIES.map((cat) => {
             const Icon = getTabIcon(cat.id);
             const active = activeTab === cat.id;
@@ -280,7 +280,7 @@ export default function SubjectHubClient({
                 value={search}
                 onChange={(e) => setSearch(e.target.value)}
                 placeholder={`Search ${activeCategoryMeta?.shortLabel.toLowerCase() ?? "resources"}...`}
-                className="w-full rounded border-2 border-ink-border bg-light-surface-container-lowest py-1.5 pl-8 pr-2.5 text-xs text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:outline-none dark:border-dark-outline dark:bg-dark-surface-container-lowest dark:text-dark-on-surface"
+                className="w-full rounded border-2 border-ink-border bg-light-surface-container-lowest py-1.5 pl-8 pr-2.5 text-xs text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary/35 dark:border-dark-outline dark:bg-dark-surface-container-lowest dark:text-dark-on-surface dark:focus-visible:ring-dark-primary/35"
               />
             </div>
           )}

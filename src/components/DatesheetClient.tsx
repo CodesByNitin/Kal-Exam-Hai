@@ -327,7 +327,7 @@ export default function DatesheetClient({ data }: { data: DatesheetData }) {
             value={selectedDate}
             onChange={(e) => setSelectedDate(e.target.value)}
             aria-label="Filter by exam date"
-            className="rounded border-2 border-ink-border bg-light-surface-container-lowest px-2.5 py-1.5 font-mono text-xs text-light-on-surface focus:border-light-primary focus:outline-none dark:border-dark-outline dark:bg-dark-surface-container-lowest dark:text-dark-on-surface"
+            className="rounded border-2 border-ink-border bg-light-surface-container-lowest px-2.5 py-1.5 font-mono text-xs text-light-on-surface focus:border-light-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary/35 dark:border-dark-outline dark:bg-dark-surface-container-lowest dark:text-dark-on-surface dark:focus-visible:ring-dark-primary/35"
           >
             <option value="all">All Dates (11)</option>
             {uniqueDates.map((d) => (
@@ -345,7 +345,7 @@ export default function DatesheetClient({ data }: { data: DatesheetData }) {
             value={search}
             onChange={(e) => setSearch(e.target.value)}
             placeholder="Search subject, Syll. Code, P. Code, branch..."
-            className="w-full rounded border-2 border-ink-border bg-light-surface-container-lowest py-1.5 pl-9 pr-3 text-xs text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:outline-none dark:border-dark-outline dark:bg-dark-surface-container-lowest dark:text-dark-on-surface"
+            className="w-full rounded border-2 border-ink-border bg-light-surface-container-lowest py-1.5 pl-9 pr-3 text-xs text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary/35 dark:border-dark-outline dark:bg-dark-surface-container-lowest dark:text-dark-on-surface dark:focus-visible:ring-dark-primary/35"
           />
         </div>
       </section>

@@ -80,7 +80,7 @@ export default function ApiKeyModal() {
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center bg-black/55 p-4 backdrop-blur-[2px]"
+      className="ink-scrim fixed inset-0 z-50 flex items-center justify-center p-4 backdrop-blur-[2px]"
       role="dialog"
       aria-modal="true"
       aria-labelledby="api-key-modal-title"
@@ -138,7 +138,7 @@ export default function ApiKeyModal() {
                 placeholder="Paste AIzaSy... key from Google AI Studio"
                 autoComplete="off"
                 spellCheck={false}
-                className="w-full rounded border-2 border-ink-border bg-light-surface-container-lowest py-2 pl-3 pr-10 font-mono text-xs text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:outline-none dark:border-dark-outline dark:bg-dark-surface-container-lowest dark:text-dark-on-surface"
+                className="w-full rounded border-2 border-ink-border bg-light-surface-container-lowest py-2 pl-3 pr-10 font-mono text-xs text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary/35 dark:border-dark-outline dark:bg-dark-surface-container-lowest dark:text-dark-on-surface dark:focus-visible:ring-dark-primary/35"
               />
               <button
                 type="button"

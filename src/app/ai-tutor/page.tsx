@@ -18,11 +18,11 @@ export default function AiTutorPage() {
           Full-Screen BYOK Tutor • PDF &amp; Photo Uploads Supported
         </span>
         <Link
-          href="/subjects/software-engineering"
-          className="inline-flex items-center gap-1 text-xs font-semibold text-light-primary hover:underline dark:text-dark-primary"
+          href="/#subjects"
+          className="inline-flex items-center gap-1 whitespace-nowrap text-xs font-semibold text-light-primary hover:underline dark:text-dark-primary"
         >
           <ArrowLeft className="h-3.5 w-3.5" />
-          Back to SE Vault
+          Back to Subjects
         </Link>
       </div>
       <div className="ink-card-md min-h-0 flex-1 overflow-hidden">

@@ -36,7 +36,7 @@ export default function NotesDisclaimerModal({
 
   return (
     <div
-      className="fixed inset-0 z-[60] flex items-center justify-center bg-black/55 p-4 backdrop-blur-[2px]"
+      className="ink-scrim fixed inset-0 z-[60] flex items-center justify-center p-4 backdrop-blur-[2px]"
       role="dialog"
       aria-modal="true"
       aria-labelledby="notes-disclaimer-title"

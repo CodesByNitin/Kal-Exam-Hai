@@ -28,7 +28,7 @@ export default function VideoCard({ video }: { video: VideoResource }) {
   return (
     <article className="ink-card flex flex-col justify-between overflow-hidden">
       <div>
-        <div className="relative aspect-video w-full border-b-2 border-ink-border bg-[#0B0F11] dark:border-dark-outline">
+        <div className="relative aspect-video w-full border-b-2 border-ink-border bg-dark-surface-container-lowest dark:border-dark-outline">
           {hasEmbed && playing ? (
             <iframe
               src={embedSrc}
@@ -48,15 +48,17 @@ export default function VideoCard({ video }: { video: VideoResource }) {
                 <img
                   src={`https://img.youtube.com/vi/${video.youtubeId}/hqdefault.jpg`}
                   alt={video.title}
+                  width={480}
+                  height={360}
                   className="absolute inset-0 h-full w-full object-cover opacity-55 transition-transform duration-300 group-hover:scale-105 group-hover:opacity-70"
                   loading="lazy"
                 />
               )}
-              <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/35 to-black/25" />
-              <div className="relative z-10 flex h-14 w-14 items-center justify-center rounded-full border-2 border-[#6EE1AE] bg-light-primary text-light-on-primary shadow-ink-sm transition-transform group-hover:scale-105 dark:bg-dark-primary dark:text-dark-on-primary">
+              <div className="absolute inset-0 bg-gradient-to-t from-dark-surface-container-lowest/80 via-dark-surface-container-lowest/35 to-transparent" />
+              <div className="relative z-10 flex h-14 w-14 items-center justify-center rounded-full border-2 border-light-on-tertiary-container bg-light-primary text-light-on-primary shadow-ink-sm transition-transform group-hover:scale-105 dark:bg-dark-primary dark:text-dark-on-primary">
                 <Play className="ml-0.5 h-6 w-6 fill-current" />
               </div>
-              <span className="relative z-10 mt-3 rounded-sm bg-black/70 px-2.5 py-1 font-mono text-[11px] font-medium text-white">
+              <span className="relative z-10 mt-3 rounded-sm bg-dark-surface-container-lowest/80 px-2.5 py-1 font-mono text-[11px] font-medium text-light-surface-bright">
                 {hasPlaylist ? "Click to play full playlist" : "Click to play one-shot"}
               </span>
             </button>

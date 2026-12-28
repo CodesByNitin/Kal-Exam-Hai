@@ -385,7 +385,7 @@ export default function HomeClient() {
       {/* Modal for Coming-Soon Subjects */}
       {soonSubject && (
         <div
-          className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 p-4 backdrop-blur-[1px]"
+          className="ink-scrim fixed inset-0 z-50 flex items-center justify-center p-4 backdrop-blur-[1px]"
           role="dialog"
           aria-modal="true"
         >

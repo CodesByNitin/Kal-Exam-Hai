@@ -320,7 +320,7 @@ export default function HomeSearchDesk({
                   if (e.key === "Escape") handleReset();
                 }}
                 placeholder="Try: Spiral, COCOMO, ISO 9001, DFD, Gate Smashers, 3231, Java..."
-                className="w-full rounded border-2 border-ink-border bg-light-surface-container-lowest py-2 pl-9 pr-9 text-sm text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:outline-none dark:border-dark-outline dark:bg-dark-surface-container-lowest dark:text-dark-on-surface"
+                className="w-full rounded border-2 border-ink-border bg-light-surface-container-lowest py-2 pl-9 pr-9 text-sm text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary/35 dark:border-dark-outline dark:bg-dark-surface-container-lowest dark:text-dark-on-surface dark:focus-visible:ring-dark-primary/35"
               />
               {query && (
                 <button

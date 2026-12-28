@@ -9,9 +9,13 @@ import ApiKeyModal from "@/components/ai/ApiKeyModal";
 import GeminiDrawer from "@/components/ai/GeminiDrawer";
 
 export const metadata: Metadata = {
-  title: "Kal Exam Hai — MDU B.Tech CSE 5th Sem Exam Desk",
+  metadataBase: new URL("https://kal-exam-hai.vercel.app"),
+  title: {
+    default: "Kal Exam Hai — MDU B.Tech CSE 5th Sem Exam Desk",
+    template: "%s",
+  },
   description:
-    "One-night exam prep vault & official Dec-2026 datesheet for MDU Rohtak & affiliated college B.Tech CSE 5th Sem students. Syllabus, PYQs, RG solved guides, digital & handwritten notes, teacher docs, YouTube one-shots, and a BYOK Gemini study tutor.",
+    "One-night exam prep vault & official Dec-2026 datesheet for MDU Rohtak & affiliated college B.Tech CSE 5th Sem students. All 6 subjects live: syllabus, 18 PYQs (2022–2025), RG solved guides, notes, YouTube one-shots, and a BYOK Gemini study tutor.",
   icons: {
     icon: "/logo.jpg",
     apple: "/logo.jpg",
@@ -19,8 +23,25 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Kal Exam Hai — MDU B.Tech CSE 5th Sem Exam Desk",
     description:
-      "Everything for MDU CSE 5th Sem, organized for rapid revision. Live Software Engineering vault, full 110-row MDU datesheet, and BYOK Gemini study tutor.",
+      "All 6 MDU CSE 5th Sem subjects live — syllabus PDFs, 18 PYQs, RG solved books, digital & handwritten notes, one-shots, official datesheet, and a BYOK Gemini tutor.",
     type: "website",
+    siteName: "Kal Exam Hai",
+    locale: "en_IN",
+    images: [
+      {
+        url: "/logo.jpg",
+        width: 800,
+        height: 800,
+        alt: "Kal Exam Hai — MDU B.Tech CSE 5th Sem Exam Desk",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Kal Exam Hai — MDU B.Tech CSE 5th Sem Exam Desk",
+    description:
+      "All 6 MDU CSE 5th Sem vaults live: syllabus, 18 PYQs, RG solved, notes, one-shots & Gemini AI tutor.",
+    images: ["/logo.jpg"],
   },
 };
 
@@ -53,7 +74,7 @@ export default function RootLayout({
           crossOrigin="anonymous"
         />
         <link
-          href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap"
+          href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Fraunces:wght@600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap"
           rel="stylesheet"
         />
       </head>

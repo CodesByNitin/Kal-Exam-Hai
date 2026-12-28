@@ -62,7 +62,7 @@ function MermaidBlock({ chart }: { chart: string }) {
 
 export default function MarkdownRenderer({ content }: { content: string }) {
   return (
-    <div className="text-xs leading-relaxed text-light-on-surface sm:text-sm dark:text-dark-on-surface">
+    <div className="max-w-[72ch] text-xs leading-[1.6] text-light-on-surface sm:text-sm dark:text-dark-on-surface">
       <ReactMarkdown
         remarkPlugins={[remarkGfm]}
         components={{
@@ -153,7 +153,7 @@ export default function MarkdownRenderer({ content }: { content: string }) {
           },
           blockquote({ children }) {
             return (
-              <blockquote className="my-2 border-l-4 border-light-primary bg-light-surface-variant/40 px-3 py-2 text-xs text-light-on-surface dark:border-dark-primary dark:bg-dark-surface-variant/30 dark:text-dark-on-surface">
+              <blockquote className="hanging-quotes my-2 border-l-4 border-light-primary bg-light-surface-variant/40 px-3 py-2 text-xs leading-[1.6] text-light-on-surface dark:border-dark-primary dark:bg-dark-surface-variant/30 dark:text-dark-on-surface">
                 {children}
               </blockquote>
             );

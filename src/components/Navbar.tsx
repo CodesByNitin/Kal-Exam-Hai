@@ -208,6 +208,8 @@ export default function Navbar() {
             <img
               src="/gemini-logo.png"
               alt="Gemini"
+              width={1024}
+              height={261}
               className="h-4 w-auto object-contain sm:h-[18px]"
             />
           </button>

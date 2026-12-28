@@ -114,6 +114,8 @@ export default function LogoWithSound({
         <img
           src="/logo.jpg"
           alt="Kal Exam Hai logo"
+          width={24}
+          height={24}
           className={`h-6 w-6 rounded-sm border border-ink-border object-cover object-top transition-transform dark:border-dark-outline ${
             pulse ? "scale-110" : ""
           }`}
@@ -139,6 +141,8 @@ export default function LogoWithSound({
         <img
           src="/logo.jpg"
           alt="Kal Exam Hai logo"
+          width={36}
+          height={36}
           className={`h-9 w-9 rounded border-2 border-ink-border bg-light-surface-container-lowest object-cover object-top shadow-ink-sm transition-transform dark:border-dark-outline dark:shadow-ink-dark-sm ${
             pulse ? "scale-110 -rotate-3" : ""
           }`}
@@ -146,11 +150,13 @@ export default function LogoWithSound({
         {/* Floating meme preview tab on logo hover */}
         <div
           aria-hidden="true"
-          className="pointer-events-none invisible absolute left-0 top-full z-50 mt-2.5 w-44 origin-top-left scale-95 rounded-md border-2 border-ink-border bg-light-surface-container-lowest p-1.5 opacity-0 shadow-ink-md transition-all duration-150 ease-out group-hover:visible group-hover:scale-100 group-hover:opacity-100 dark:border-dark-outline dark:bg-dark-surface-container-lowest dark:shadow-ink-dark-md"
+          className="pointer-events-none invisible absolute left-0 top-full z-50 mt-2.5 w-44 origin-top-left scale-95 rounded-md border-2 border-ink-border bg-light-surface-container-lowest p-1.5 opacity-0 shadow-ink-md transition-[opacity,transform,visibility] duration-150 ease-out group-hover:visible group-hover:scale-100 group-hover:opacity-100 dark:border-dark-outline dark:bg-dark-surface-container-lowest dark:shadow-ink-dark-md"
         >
           <img
             src="/logo.jpg"
             alt=""
+            width={160}
+            height={160}
             className="h-auto w-full rounded-sm border border-subtle-border object-contain dark:border-dark-outline-variant"
           />
           <p className="mt-1.5 text-center font-mono text-[10px] font-semibold uppercase tracking-wide text-light-primary dark:text-dark-primary">

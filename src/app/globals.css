@@ -7,6 +7,24 @@
     --font-fraunces: "Fraunces", Georgia, Cambria, "Times New Roman", serif;
     --font-inter: "Inter", system-ui, -apple-system, sans-serif;
     --font-ibm-plex-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+    --font-chakra-petch: "Chakra Petch", "IBM Plex Mono", ui-monospace, monospace;
+
+    /* Doomsday Clock surface tokens */
+    --clock-surface: #0b0f11;
+    --clock-tile-top: #151f1b;
+    --clock-tile-bottom: #0d1411;
+    --clock-tile-border: #2c3f36;
+    --clock-muted: #98a3a8;
+    --clock-label: #82968e;
+    --clock-glow: #6ee1ae;
+    --clock-glow-soft: #68dba9;
+    --clock-accent-bg: #006344;
+    --clock-accent-hover: #007752;
+    --clock-btn-surface: #15191b;
+    --clock-btn-border: #2d3133;
+    --clock-btn-text: #c7ced2;
+    --ink-scrim: rgba(11, 15, 17, 0.62);
+
     color-scheme: light;
   }
 
@@ -16,10 +34,32 @@
 
   html {
     scroll-behavior: smooth;
+    scrollbar-gutter: stable;
+    overflow-x: clip;
   }
 
   body {
+    overflow-x: clip;
     @apply bg-light-background text-light-on-background antialiased selection:bg-light-surface-variant selection:text-light-primary dark:bg-dark-background dark:text-dark-on-background dark:selection:bg-dark-primary-container dark:selection:text-dark-on-primary-container;
+  }
+
+  /* Slashed zeros & aligned tabular digits for mono/numeric text */
+  code,
+  pre,
+  kbd,
+  .font-mono,
+  .tabular-nums {
+    font-variant-numeric: slashed-zero tabular-nums;
+  }
+
+  /* Accessible keyboard focus states across all interactive elements */
+  :where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+    outline: 2px solid #781f00;
+    outline-offset: 2px;
+  }
+
+  html.dark :where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+    outline-color: #ffb59f;
   }
 }
 
@@ -32,18 +72,27 @@
 }
 
 .ink-btn-primary {
-  @apply inline-flex items-center justify-center gap-1.5 rounded border-2 border-ink-border bg-light-primary text-light-on-primary shadow-ink-sm transition-colors hover:bg-light-primary-container disabled:cursor-not-allowed disabled:opacity-50 dark:border-dark-outline dark:bg-dark-primary dark:text-dark-on-primary dark:shadow-ink-dark-sm dark:hover:bg-dark-secondary-container dark:hover:text-dark-on-secondary-container;
+  @apply inline-flex items-center justify-center gap-1.5 whitespace-nowrap rounded border-2 border-ink-border bg-light-primary text-light-on-primary shadow-ink-sm transition-colors hover:bg-light-primary-container disabled:cursor-not-allowed disabled:opacity-50 dark:border-dark-outline dark:bg-dark-primary dark:text-dark-on-primary dark:shadow-ink-dark-sm dark:hover:bg-dark-secondary-container dark:hover:text-dark-on-secondary-container;
 }
 
 .ink-btn-tertiary {
-  @apply inline-flex items-center justify-center gap-1.5 rounded border-2 border-ink-border bg-light-tertiary text-light-on-tertiary shadow-ink-sm transition-colors hover:bg-light-tertiary-container disabled:cursor-not-allowed disabled:opacity-50 dark:border-dark-outline dark:bg-dark-tertiary dark:text-dark-on-tertiary dark:shadow-ink-dark-sm dark:hover:opacity-90;
+  @apply inline-flex items-center justify-center gap-1.5 whitespace-nowrap rounded border-2 border-ink-border bg-light-tertiary text-light-on-tertiary shadow-ink-sm transition-colors hover:bg-light-tertiary-container disabled:cursor-not-allowed disabled:opacity-50 dark:border-dark-outline dark:bg-dark-tertiary dark:text-dark-on-tertiary dark:shadow-ink-dark-sm dark:hover:opacity-90;
 }
 
 .ink-btn-secondary {
-  @apply inline-flex items-center justify-center gap-1.5 rounded border-2 border-ink-border bg-light-surface-container-lowest text-light-on-surface transition-colors hover:bg-light-surface-container-low dark:border-dark-outline dark:bg-dark-surface-container-low dark:text-dark-on-surface dark:hover:bg-dark-surface-container-high;
+  @apply inline-flex items-center justify-center gap-1.5 whitespace-nowrap rounded border-2 border-ink-border bg-light-surface-container-lowest text-light-on-surface transition-colors hover:bg-light-surface-container-low dark:border-dark-outline dark:bg-dark-surface-container-low dark:text-dark-on-surface dark:hover:bg-dark-surface-container-high;
 }
 
-/* Custom scrollbars */
+.ink-scrim {
+  background-color: var(--ink-scrim);
+}
+
+/* Hanging punctuation for quotes */
+.hanging-quotes {
+  hanging-punctuation: first last;
+}
+
+/* Custom scrollbars aligned to theme neutral tokens */
 ::-webkit-scrollbar {
   width: 8px;
   height: 8px;
@@ -52,11 +101,17 @@
   background: transparent;
 }
 ::-webkit-scrollbar-thumb {
-  background: #c5c8cc;
+  background: #d8dadd;
   border-radius: 999px;
 }
+::-webkit-scrollbar-thumb:hover {
+  background: #8b716a;
+}
 html.dark ::-webkit-scrollbar-thumb {
-  background: #3a3f42;
+  background: #323538;
+}
+html.dark ::-webkit-scrollbar-thumb:hover {
+  background: #a68b83;
 }
 
 @keyframes caret-blink {
@@ -72,6 +127,21 @@ html.dark ::-webkit-scrollbar-thumb {
 
 .animate-caret-blink {
   animation: caret-blink 0.9s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }
 
 @media print {
