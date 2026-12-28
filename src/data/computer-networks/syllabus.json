@@ -7,7 +7,7 @@
   "university": "MDU Rohtak & Affiliated Colleges",
   "semester": "B.Tech CSE — 5th Semester",
   "syllabusPdfUrl": "/files/cn/syllabus.pdf",
-  "schemeNote": "Aligned directly to the official MDU PCC-CSE-303G Computer Networks syllabus PDF (Units 1–4, exam scheme, objectives, books & course outcomes).",
+  "schemeNote": "Aligned directly to the official MDU PCC-CSE-303G syllabus PDF. Repeat counts & Lowkey Guaranteed badges are analyzed across all 3 uploaded PYQs (Dec 2022, Dec 2024, Dec 2025).",
   "objectives": [
     "To develop an understanding of modern network architectures from a design and performance perspective.",
     "To introduce the student to the major concepts involved in wide-area networks (WANs), local area networks (LANs) and Wireless LANs (WLANs).",
@@ -31,7 +31,7 @@
       "Examiner will set nine questions in total. Question one will be compulsory.",
       "Question one will have 6 parts of 2.5 marks each from all units.",
       "Remaining eight questions of 15 marks each to be set by taking two questions from each unit.",
-      "The students have to attempt five questions in total, first being compulsory and selecting one from each unit."
+      "PYQ Hack (2022/24/25): OSI Model, Conn-less/Oriented, IPv4/IPv6/ARP, Routing (Q6 = 15M every year!), App Layer, Congestion/QoS, ATM/SONET & Crypto/Firewall repeated ALL 3 papers!"
     ]
   },
   "units": [
@@ -39,32 +39,40 @@
       "unit": 1,
       "title": "Unit 1: Introduction, Network Models, Physical & Data Link Layer",
       "shortTitle": "OSI, Physical & DLL",
-      "focusSummary": "Classic Unit 1 combo: OSI vs TCP/IP layer diagram + switching/transmission media + Stop-and-Wait / Go-Back-N / Selective Repeat ARQ.",
+      "focusSummary": "OSI Model (3/3!) and Connectionless vs Connection-Oriented Services (3/3!) are locked in every single paper. Topologies & Transmission Modes hit often too.",
       "keyDiagrams": ["OSI 7-Layer vs TCP/IP Model", "Circuit vs Packet Switching", "Stop-and-Wait / GBN / SR ARQ Timelines", "Network Topologies"],
       "topics": [
         {
           "id": "cn-u1-intro",
           "title": "Introduction: Data Communication, Components, Historical Development, Distributed Processing & Internet",
-          "highYield": false,
-          "examTip": "Draw the 5 data communication components (Sender, Receiver, Message, Medium, Protocol)."
+          "highYield": true,
+          "askCount": 2,
+          "askedIn": ["2025 Q2(a) Goals & usages (7M)", "2024 Q1(i) Distributed processing"],
+          "examTip": "Prepare crisp bullets on goals/usages + distributed processing."
         },
         {
           "id": "cn-u1-models",
           "title": "Network Models: OSI Model and TCP/IP Model",
           "highYield": true,
-          "examTip": "Memorize all 7 OSI layers with exact functions + side-by-side comparison with TCP/IP."
+          "askCount": 3,
+          "askedIn": ["2025 Q2(b) OSI Model (8M)", "2024 Q2 OSI vs TCP/IP (15M)", "2022 Q3 OSI Model (15M)"],
+          "examTip": "Asked EVERY paper (3/3, 8–15M)! Memorize all 7 OSI layers + TCP/IP comparison."
         },
         {
           "id": "cn-u1-physical",
           "title": "Physical Layer: Functions, Data Representation, Transmission Modes, Modulation, Multiplexing, Circuit & Packet Switching, Transmission Media, Topologies & Services",
           "highYield": true,
-          "examTip": "Prepare FDM/TDM/WDM + Circuit vs Packet switching comparison table + Guided vs Unguided media."
+          "askCount": 3,
+          "askedIn": ["2025 Q1(a,c), Q3(a) Topologies (7M)", "2024 Q1(ii), Q3(a,b,c) (15M)", "2022 Q1(c), Q2(a,b) (15M)"],
+          "examTip": "Connectionless vs Connection-Oriented appeared in ALL 3 papers! Also revise Topologies & Duplex modes."
         },
         {
           "id": "cn-u1-dll",
           "title": "Data Link Layer: Functions, Services, MAC Addressing, Framing, Stop and Wait, Go-Back-N ARQ, Selective Repeat ARQ & Sliding Window Protocol",
-          "highYield": true,
-          "examTip": "Practice window-size formulas (GBN: 2^m − 1; SR: 2^(m−1)) and efficiency comparison."
+          "highYield": false,
+          "askCount": 1,
+          "askedIn": ["2025 Q3(b) DLL functions & services (8M)"],
+          "examTip": "Popped up as 8M in Dec 2025 — skim framing & ARQ window sizes."
         }
       ]
     },
@@ -72,26 +80,32 @@
       "unit": 2,
       "title": "Unit 2: MAC, Network Layer & Network Devices",
       "shortTitle": "MAC, IPv4/IPv6 & Devices",
-      "focusSummary": "Expect 1 subnetting/IPv4 addressing/ARP/IPv6 question and 1 MAC protocols (CSMA/CD, ALOHA) or Network Devices question.",
+      "focusSummary": "IPv4/IPv6/ARP appeared in ALL 3 papers (with a 7-mark subnetting numerical in Dec 2025!). MAC Random Access & Network Devices hit 2/3 each.",
       "keyDiagrams": ["IPv4 Classful Ranges & Header Format", "ALOHA / CSMA/CD Flow", "ARP Request/Reply", "Repeater / Hub / Switch / Router Layers"],
       "topics": [
         {
           "id": "cn-u2-mac",
           "title": "Medium Access Control: MAC Functions, Random Access (ALOHA, CSMA/CD, CSMA/CA), Controlled Access & Channelization Protocols",
           "highYield": true,
-          "examTip": "Compare Pure ALOHA (18.4%) vs Slotted ALOHA (36.8%) and FDMA/TDMA/CDMA."
+          "askCount": 2,
+          "askedIn": ["2025 Q4 MAC & Random Access (15M)", "2022 Q5 MAC layer functions (15M)"],
+          "examTip": "Worth a full 15M slot! Know ALOHA, CSMA/CD & CSMA/CA cleanly."
         },
         {
           "id": "cn-u2-ip",
           "title": "Network Layer: Functions, Logical Addressing, IPv4 Classful & Classless (CIDR) Addressing, Subnetting, NAT, IPv4, ICMPv4, ARP, RARP, BOOTP, IPv6 & DHCP",
           "highYield": true,
-          "examTip": "Master 2 subnetting numericals + IPv4 vs IPv6 header differences + ARP vs RARP."
+          "askCount": 3,
+          "askedIn": ["2025 Q1(d) ARP, Q5(a,b) IPv4 Subnetting (15M)", "2024 Q1(iii), Q4 (15M), Q5(a,c) IPv4/ARP", "2022 Q1(b) ARP, Q4 IPv6 (15M)"],
+          "examTip": "Asked EVERY paper (3/3)! Practice subnetting numericals (Network ID, broadcast, host bits) + ARP/RARP + IPv6."
         },
         {
           "id": "cn-u2-devices",
           "title": "Network Devices: Repeater, Hub, Switch, Router and Gateway",
           "highYield": true,
-          "examTip": "Map each device to its OSI layer, collision domain, and broadcast domain."
+          "askCount": 2,
+          "askedIn": ["2024 Q1(iv) Repeater, Q5(b) Routers & Gateways", "2022 Q1(f) Router, Q4 Routers & Hub"],
+          "examTip": "Map each device to its OSI layer and collision/broadcast domain."
         }
       ]
     },
@@ -99,26 +113,32 @@
       "unit": 3,
       "title": "Unit 3: Routing Algorithms, Transport & Application Layer",
       "shortTitle": "Routing, TCP/UDP & App",
-      "focusSummary": "Heavyweight unit! Distance Vector vs Link State routing, TCP 3-way handshake & UDP vs TCP, plus DNS/HTTP/FTP/SMTP/SNMP.",
+      "focusSummary": "Easiest prediction in the whole exam: Q6 was a FULL 15-mark Routing Algorithms question in 2022, 2024, AND 2025! Q7 covers TCP/UDP & App Layer.",
       "keyDiagrams": ["TCP 3-Way Handshake & Termination", "Distance Vector vs Link State", "DNS Resolution Flow", "TCP & UDP Header Formats"],
       "topics": [
         {
           "id": "cn-u3-routing",
           "title": "Routing Algorithms: Shortest Path (Dijkstra), Flooding, Hierarchical Routing, Link State and Distance Vector Routing",
           "highYield": true,
-          "examTip": "Compare DVR (Bellman-Ford, count-to-infinity) vs LSR (Dijkstra, flooding LSPs)."
+          "askCount": 3,
+          "askedIn": ["2025 Q6 Unicast Routing (15M)", "2024 Q6 Routing Algorithms (15M)", "2022 Q6 Routing & congestion (15M)"],
+          "examTip": "Q6 = FULL 15M Routing EVERY SINGLE YEAR (3/3)! Master DVR vs LSR & Dijkstra."
         },
         {
           "id": "cn-u3-transport",
           "title": "Transport Layer: Process-to-Process Communication, UDP, TCP & TCP Connection Management",
           "highYield": true,
-          "examTip": "Draw TCP 3-way handshake (SYN, SYN-ACK, ACK) + 4-way FIN teardown + TCP vs UDP table."
+          "askCount": 2,
+          "askedIn": ["2025 Q1(b) UDP, Q7(a) TCP (8M)", "2024 Q7(a) Transport Layer (7.5M)"],
+          "examTip": "Asked back-to-back in 2024 & 2025! Draw TCP 3-way handshake + TCP vs UDP table."
         },
         {
           "id": "cn-u3-app",
           "title": "Application Layer: Domain Name Space (DNS), EMAIL, File Transfer Protocol (FTP), HTTP & SNMP",
           "highYield": true,
-          "examTip": "Note default ports (DNS 53, HTTP 80, FTP 20/21, SMTP 25, SNMP 161/162)."
+          "askCount": 3,
+          "askedIn": ["2025 Q7(b) FTP (7M)", "2024 Q1(v) DNS, Q7(b) App Layer (7.5M)", "2022 Q7 App Layer protocols (15M)"],
+          "examTip": "Asked EVERY paper (3/3)! Cover DNS, FTP (ports 20/21), SMTP/HTTP & SNMP."
         }
       ]
     },
@@ -126,26 +146,32 @@
       "unit": 4,
       "title": "Unit 4: Congestion Control, QoS, LAN/WAN & Network Security",
       "shortTitle": "QoS, LAN/WAN & Security",
-      "focusSummary": "Very clean scoring unit: Leaky Bucket vs Token Bucket, Ethernet/ATM/SONET basics, and Firewalls + Symmetric vs Asymmetric Cryptography.",
+      "focusSummary": "ALL THREE topics in Unit 4 (QoS/Congestion, LAN/WAN like ATM/SONET/Ethernet, and Security/Crypto/Firewall) appeared in ALL 3 papers (3/3 each)!",
       "keyDiagrams": ["Leaky Bucket vs Token Bucket", "Firewall Architecture", "Symmetric vs Asymmetric Encryption", "Ethernet Frame Format"],
       "topics": [
         {
           "id": "cn-u4-qos",
           "title": "Congestion Control, Quality of Service (QoS) & QoS Improving Techniques",
           "highYield": true,
-          "examTip": "Cover Leaky Bucket & Token Bucket diagrams + 4 QoS parameters (Reliability, Delay, Jitter, Bandwidth)."
+          "askCount": 3,
+          "askedIn": ["2025 Q8(b) Congestion & QoS (7M)", "2024 Q8(c) QoS Techniques (5M)", "2022 Q6 Congestion, Q9(b) QoS (7M)"],
+          "examTip": "Asked EVERY paper (3/3)! Leaky Bucket + Token Bucket + 4 QoS parameters."
         },
         {
           "id": "cn-u4-lan-wan",
           "title": "LAN (Ethernet, Token Bus, Token Ring), MAN (DQDB) & WAN Architectures (Frame Relay, ATM, SONET/SDH)",
           "highYield": true,
-          "examTip": "Highlight IEEE 802.3 Ethernet, 802.4 Token Bus, 802.5 Token Ring & ATM 53-byte fixed cell."
+          "askCount": 3,
+          "askedIn": ["2025 Q1(f) VLAN, Q8(a) Ethernet (8M), Q9(a) SONET/SDH (7M)", "2024 Q8(a) ATM, Q8(b) MAN", "2022 Q1(a) Token Ring, Q1(e) ATM, Q8 SONET/SDH (15M)"],
+          "examTip": "Asked EVERY paper (3/3)! SONET/SDH & ATM are super frequent."
         },
         {
           "id": "cn-u4-security",
           "title": "Network Security: Firewalls, Security Goals, Types of Attack, Cryptography, Symmetric & Asymmetric Key Ciphers",
           "highYield": true,
-          "examTip": "Cover CIA triad, passive vs active attacks, and AES/DES vs RSA comparison."
+          "askCount": 3,
+          "askedIn": ["2025 Q1(e) Attacks, Q9(b) Crypto (8M)", "2024 Q1(vi) Ciphers, Q9(a) Sym/Asym, Q9(b) Firewall & Attacks", "2022 Q1(d) Firewall, Q9(a) Crypto (8M)"],
+          "examTip": "Asked EVERY paper (3/3)! Prepare Firewall + Active/Passive attacks + Sym vs Asym table."
         }
       ]
     }

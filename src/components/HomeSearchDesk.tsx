@@ -12,7 +12,6 @@ import {
   Flame,
   ListChecks,
   PenTool,
-  PlayCircle,
   Search,
   Sparkles,
   X,
@@ -75,6 +74,7 @@ interface FlatTopic {
   title: string;
   highYield?: boolean;
   askCount?: number;
+  pyqCount: number;
   examTip?: string;
   subjectSlug: string;
   subjectShort: string;
@@ -129,6 +129,7 @@ const LIVE_VIDEOS: IndexedVideo[] = ALL_BUNDLES.flatMap(({ slug, bundle }) => {
 const ALL_TOPICS: FlatTopic[] = ALL_BUNDLES.flatMap(({ slug, bundle }) => {
   const meta = getSubjectBySlug(slug);
   const subjectShort = meta?.shortName ?? bundle.syllabus.subjectName;
+  const pyqCount = ALL_PYQS.filter((p) => p.subjectSlug === slug).length;
   return bundle.syllabus.units.flatMap((u) =>
     u.topics.map((t) => ({
       id: `${slug}-${t.id}`,
@@ -136,6 +137,7 @@ const ALL_TOPICS: FlatTopic[] = ALL_BUNDLES.flatMap(({ slug, bundle }) => {
       title: t.title,
       highYield: t.highYield,
       askCount: t.askCount,
+      pyqCount,
       examTip: t.examTip,
       subjectSlug: slug,
       subjectShort,
@@ -481,7 +483,20 @@ export default function HomeSearchDesk({
                             rel="noopener noreferrer"
                             className="flex items-start gap-2.5 rounded border border-ink-border/40 bg-light-surface-container-low p-3 transition-colors hover:border-ink-border hover:bg-light-surface-container dark:border-dark-outline-variant dark:bg-dark-surface-container-low dark:hover:border-dark-outline"
                           >
-                            <PlayCircle className="mt-0.5 h-4 w-4 shrink-0 text-light-primary dark:text-dark-primary" />
+                            <svg
+                              viewBox="0 0 24 24"
+                              aria-hidden="true"
+                              className="mt-0.5 h-5 w-5 shrink-0"
+                            >
+                              <path
+                                fill="#FF0000"
+                                d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814Z"
+                              />
+                              <path
+                                fill="#FFFFFF"
+                                d="M9.545 15.568V8.432L15.818 12l-6.273 3.568Z"
+                              />
+                            </svg>
                             <div className="min-w-0 flex-1">
                               <div className="line-clamp-2 text-xs font-semibold text-light-on-surface dark:text-dark-on-surface">
                                 {vid.title}
@@ -602,7 +617,7 @@ export default function HomeSearchDesk({
                             )}
                             {topic.askCount !== undefined && topic.askCount > 0 && (
                               <span className="rounded-sm bg-light-tertiary-container px-1.5 py-0.5 text-light-on-tertiary-container">
-                                {topic.askCount}/4 PYQs
+                                {topic.askCount}/{topic.pyqCount || 4} PYQs
                               </span>
                             )}
                           </div>

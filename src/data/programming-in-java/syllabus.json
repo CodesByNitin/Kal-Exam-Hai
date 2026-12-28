@@ -7,7 +7,7 @@
   "university": "MDU Rohtak & Affiliated Colleges",
   "semester": "B.Tech CSE — 5th Semester",
   "syllabusPdfUrl": "/files/java/syllabus.pdf",
-  "schemeNote": "Aligned directly to the official MDU PCC-CSE-309G Programming in JAVA syllabus PDF (Units 1–4, exam scheme, objectives, books & course outcomes).",
+  "schemeNote": "Aligned directly to the official MDU PCC-CSE-309G syllabus PDF. Repeat counts & Lowkey Guaranteed badges are analyzed across all 3 uploaded PYQs (Dec 2022*, Dec 2024, Dec 2025). *Dec 2022 scan ends after Section C / Unit III.",
   "objectives": [
     "Programming in the Java programming language.",
     "Knowledge of object-oriented paradigm in the Java programming language.",
@@ -27,7 +27,7 @@
       "Examiner will set nine questions in total. Question one will be compulsory.",
       "Question one will have 6 parts of 2.5 marks each from all units.",
       "Remaining eight questions of 15 marks each to be set by taking two questions from each unit.",
-      "The students have to attempt five questions in total, first being compulsory and selecting one from each unit."
+      "PYQ Hack (2022/24/25): OOP structure, JVM/JRE/JDK, Class Loading, Overriding/Polymorphism, Interface & mult inh, Threads, AWT/Swing & Comparable/Comparator repeated EVERY paper!"
     ]
   },
   "units": [
@@ -35,32 +35,40 @@
       "unit": 1,
       "title": "Unit 1: Introduction to Java",
       "shortTitle": "JVM, JDK & Basics",
-      "focusSummary": "Easy theory marks: JVM/JRE/JDK relationship, compilation & execution flow, platform independence, JAR format, and JVM security/sandbox model.",
+      "focusSummary": "OOP structure (Q3) and JVM/JRE/JDK appeared in ALL 3 papers (3/3!). Note Q3 in 2024 & 2025 is almost identical.",
       "keyDiagrams": ["JVM vs JRE vs JDK Nested Diagram", "Java Compilation → Bytecode → Execution Flow", "JVM Architecture", "Java Sandbox Security Model"],
       "topics": [
         {
           "id": "java-u1-intro",
           "title": "Evolution of Java, OOP Structure, Overview & Characteristics, Platform Independency & Portability",
           "highYield": true,
-          "examTip": "Explain 'Write Once, Run Anywhere' (WORA) via bytecode + JVM."
+          "askCount": 3,
+          "askedIn": ["2025 Q3 OOP structure (15M)", "2024 Q1(a) Abstraction, Q3 OOP structure (15M)", "2022 Q2(b) OOP structure (8M)"],
+          "examTip": "Asked EVERY paper (3/3)! Q3 is practically locked on OOP structure + features/data types."
         },
         {
           "id": "java-u1-jvm",
           "title": "Java Compilation & Execution Process, JVM Organization, Relation b/w JVM, JRE and JDK, JAR Format",
           "highYield": true,
-          "examTip": "Draw the concentric JDK ⊃ JRE ⊃ JVM diagram and bytecode execution pipeline."
+          "askCount": 3,
+          "askedIn": ["2025 Q1(b) Compile/Exec, Q1(c) JVM", "2024 Q1(c) JVM, Q2 JVM/JRE/JDK (15M)", "2022 Q1(a) JVM/JRE/JDK"],
+          "examTip": "Asked EVERY paper (3/3)! Draw the concentric JDK ⊃ JRE ⊃ JVM diagram."
         },
         {
           "id": "java-u1-basics",
           "title": "Client Side Programming, Naming Conventions, Data Types & Type Casting, Operators",
-          "highYield": false,
-          "examTip": "Cover implicit (widening) vs explicit (narrowing) type casting with a quick example."
+          "highYield": true,
+          "askCount": 2,
+          "askedIn": ["2025 Q1(a) Type casting, Q2 Client-side (15M), Q3 Data types/ops", "2022 Q2(a) Naming conv (7M), Q3(a) Type casting, Q3(b) Client-side"],
+          "examTip": "Type casting & Client-side programming both hit 2/3 papers!"
         },
         {
           "id": "java-u1-security",
           "title": "Security Promises of the JVM, Security Architecture, Security Policy, Security Aspects & Sandbox Model",
-          "highYield": true,
-          "examTip": "Highlight Class Loader, Bytecode Verifier, and Security Manager."
+          "highYield": false,
+          "askCount": 1,
+          "askedIn": ["2022 Q3(c) Sandbox security model (5M)"],
+          "examTip": "Prepare Class Loader, Bytecode Verifier & Security Manager briefly."
         }
       ]
     },
@@ -68,32 +76,40 @@
       "unit": 2,
       "title": "Unit 2: OOPS Implementation",
       "shortTitle": "OOP, Inheritance & Interfaces",
-      "focusSummary": "Core coding & OOP concepts: memory areas (Stack/Heap/Method area), overloading vs overriding, abstract class vs interface, inner classes, and applet lifecycle.",
+      "focusSummary": "Wildest repeat in the whole dataset: Q5(b) Interface & Multiple Inheritance repeated WORD-FOR-WORD in 2024 & 2025! Class loading, Overriding & Abstract classes hit 3/3.",
       "keyDiagrams": ["Stack vs Heap vs Method Area", "Method Overloading vs Overriding Table", "Abstract Class vs Interface", "Applet Life Cycle"],
       "topics": [
         {
           "id": "java-u2-classes",
           "title": "Classes, Objects, Encapsulation, Constructors, Anonymous Block, Method Overloading, Static Members & Memory Structure (Stack, Heap, Class & Method Area)",
           "highYield": true,
-          "examTip": "Compare constructor vs method and draw JVM memory regions clearly."
+          "askCount": 3,
+          "askedIn": ["2025 Q1(d) Method chaining", "2024 Q1(b) Class/members, Q1(d) Overloading", "2022 Q1(b) Ref var, Q5(a) Constructor chaining (8M)"],
+          "examTip": "Asked EVERY paper (3/3)! Overloading, constructor chaining & method chaining."
         },
         {
           "id": "java-u2-loading-args",
           "title": "Class Loading & Execution Flow (Static vs Dynamic, Implicit vs Explicit), Argument Passing Mechanism, Wrapper Classes & this Keyword",
-          "highYield": false,
-          "examTip": "Note that Java is strictly pass-by-value (even object references)."
+          "highYield": true,
+          "askCount": 3,
+          "askedIn": ["2025 Q4(a) Implicit/Explicit loading (7.5M)", "2024 Q1(e) Wrapper, Q4(a) Static/Dynamic loading, Q4(b) Arg passing", "2022 Q1(c) Explicit loading, Q4(b) Wrapper (5M)"],
+          "examTip": "Q4(a) = Class Loading in BOTH 2024 & 2025! Plus Wrapper classes hit 2/3."
         },
         {
           "id": "java-u2-inheritance",
           "title": "Inheritance & Code Reusability (super, Method Overriding, Object Class), Runtime Polymorphism, Abstract Classes & Final Keyword",
           "highYield": true,
-          "examTip": "Give a clean Java snippet demonstrating dynamic method dispatch."
+          "askCount": 3,
+          "askedIn": ["2025 Q1(f) Abstract, Q4(b) Overriding, Q5(a) super (7.5M)", "2024 Q1(f) Abstract, Q5(a) Polymorphism (7.5M)", "2022 Q5(b) Overriding (7M)"],
+          "examTip": "Asked EVERY paper (3/3)! Write clean code snippets for super, overriding & abstract class."
         },
         {
           "id": "java-u2-interfaces",
           "title": "Interfaces & Role-based Inheritance, Aggregation vs Composition (Has-A), Nested/Inner/Anonymous Classes, StringBuffer, Tokenizer & Applet Life Cycle",
           "highYield": true,
-          "examTip": "Memorize Applet lifecycle: init() → start() → paint() → stop() → destroy()."
+          "askCount": 3,
+          "askedIn": ["2025 Q1(e) StringBuffer, Q5(b) Interface (7.5M)", "2024 Q5(b) Interface (7.5M)", "2022 Q4(a) Applet lifecycle (10M)"],
+          "examTip": "Q5(b) Interface & multiple inheritance repeated VERBATIM in 2024 & 2025! Must prepare."
         }
       ]
     },
@@ -101,32 +117,40 @@
       "unit": 3,
       "title": "Unit 3: Threads, Swing & AWT, Packages & Exception Handling",
       "shortTitle": "Threads, Swing & Exceptions",
-      "focusSummary": "Super high-yield unit: Thread lifecycle + synchronization, Exception hierarchy (try/catch/finally/throw/custom), Packages & access scopes, and AWT/Swing events & layouts.",
+      "focusSummary": "Q7(a) 'How we declare a thread class' repeated VERBATIM in 2024 & 2025! Q7(b) is ALWAYS AWT/Swing/Layouts (3/3!).",
       "keyDiagrams": ["Thread Life Cycle State Diagram", "Java Exception Hierarchy", "Access Specifiers Matrix", "AWT/Swing Event Delegation Model"],
       "topics": [
         {
           "id": "java-u3-threads",
           "title": "Threads: Creating Threads (Thread Class / Runnable), Priority, Blocked States, Synchronization, wait(), notify() & notifyAll()",
           "highYield": true,
-          "examTip": "Draw the complete Thread state transition diagram + synchronized block example."
+          "askCount": 3,
+          "askedIn": ["2025 Q7(a) Thread class (7.5M)", "2024 Q7(a) Thread class (7.5M)", "2022 Q1(e) wait/notify/notifyAll"],
+          "examTip": "Asked EVERY paper (3/3)! Q7(a) repeated WORD-FOR-WORD in 2024 & 2025."
         },
         {
           "id": "java-u3-swing-awt",
           "title": "Swing & AWT: Hierarchy, Containers, Layout Managers (Border, Flow, Grid, Card, GridBag), Event Models, Listeners, Adapters & Events",
           "highYield": true,
-          "examTip": "Contrast AWT (heavyweight) vs Swing (lightweight) and sketch BorderLayout/FlowLayout/GridLayout."
+          "askCount": 3,
+          "askedIn": ["2025 Q7(b) AWT components (7.5M)", "2024 Q7(b) AWT vs Swing (7.5M)", "2022 Q6(b) Layout managers (7.5M)"],
+          "examTip": "Asked EVERY paper (3/3)! Always 7.5M — cover AWT components, AWT vs Swing & layouts."
         },
         {
           "id": "java-u3-packages",
           "title": "Packages & Scopes: Need, Classpath, Import & Static Import, Public/Protected/Private/Default Scope & Private Inheritance",
           "highYield": true,
-          "examTip": "Draw the 4×4 visibility table (same class, same package subclass/non-subclass, diff package subclass/world)."
+          "askCount": 2,
+          "askedIn": ["2024 Q6 Packages (15M)", "2022 Q7(b) Private inheritance (8M)"],
+          "examTip": "Prepare the 4×4 visibility matrix + creating/importing packages."
         },
         {
           "id": "java-u3-exceptions",
           "title": "Exception Handling: Exception vs Error, Checked vs Unchecked, try-catch-finally, throw, User-Defined Exceptions",
           "highYield": true,
-          "examTip": "Write a crisp custom exception class extending Exception."
+          "askCount": 2,
+          "askedIn": ["2025 Q6 Exception handling (15M)", "2022 Q1(d) Checked, Q6(a) Nested try (7.5M), Q7(a) User-defined exc (7M)"],
+          "examTip": "Huge 15M slot in 2025 & 17M combined in 2022! Master try-catch-finally + custom exception."
         }
       ]
     },
@@ -134,32 +158,39 @@
       "unit": 4,
       "title": "Unit 4: Collection Framework, JDBC, I/O Streams & Reflection",
       "shortTitle": "Collections, JDBC & I/O",
-      "focusSummary": "Prepare the Collection hierarchy (List/Set/Map), 4 JDBC driver types + PreparedStatement/CallableStatement steps, Byte vs Character streams, and Reflection API.",
+      "focusSummary": "Q8(a) Comparable & Comparator repeated WORD-FOR-WORD in 2024 & 2025! Q8(b)/Q9 always hits JDBC (note: 2022 scan stops before Unit IV).",
       "keyDiagrams": ["Collection Framework Hierarchy", "4 JDBC Driver Types Diagram", "JDBC 7-Step Connection Flow", "Java I/O Stream Hierarchy"],
       "topics": [
         {
           "id": "java-u4-collections",
           "title": "Collection Framework: List, Set, Map, Iterator/ListIterator, Hash/Tree Collections, equals()/hashCode(), Comparable/Comparator, Vector, Enumeration, Generics & Properties",
           "highYield": true,
-          "examTip": "Compare ArrayList vs LinkedList, HashSet vs TreeSet, Comparable vs Comparator, Enumeration vs Iterator."
+          "askCount": 3,
+          "askedIn": ["2025 Q8(a) Comparable & Comparator (7.5M)", "2024 Q8(a) Comparable & Comparator (7.5M)", "2022 Q1(f) Enum vs Iterator"],
+          "examTip": "Asked EVERY paper (3/3)! Comparable vs Comparator hit verbatim in 2024 & 2025!"
         },
         {
           "id": "java-u4-jdbc",
           "title": "JDBC: Native/ODBC Drivers, 4 Driver Types, Connection Factory, CRUD, Statement vs PreparedStatement, CallableStatement, Batching, Transactions & Metadata",
           "highYield": true,
-          "examTip": "Memorize the 4 JDBC driver types (Type 1–4) and the 7 steps to connect a database."
+          "askCount": 2,
+          "askedIn": ["2025 Q8(b) PreparedStatement (7.5M)", "2024 Q8(b) JDBC Drivers (7.5M), Q9 CallableStatement (15M)"],
+          "examTip": "100% of complete Unit IV papers (2024 & 2025)! Know 4 driver types + Prepared/CallableStatement."
         },
         {
           "id": "java-u4-io",
           "title": "Input/Output Streams: Stream Filters, Buffered Streams, DataInput/OutputStream, PrintStream & RandomAccessFile",
           "highYield": false,
-          "examTip": "Differentiate Byte Streams (InputStream/OutputStream) vs Character Streams (Reader/Writer)."
+          "askCount": 0,
+          "examTip": "Not asked in 2024/25 — skim Byte vs Character stream hierarchy quickly."
         },
         {
           "id": "java-u4-reflection",
           "title": "Reflection API: newInstance(), javap Tool, Applet Viewer, Calling Private Methods & Java 9 Features",
           "highYield": false,
-          "examTip": "Prepare crisp short notes on Class.forName(), getDeclaredMethod(), and setAccessible(true)."
+          "askCount": 1,
+          "askedIn": ["2025 Q9 javap tool (15M)"],
+          "examTip": "Surprised as a 15M question in Dec 2025 — skim Reflection API & javap snippet."
         }
       ]
     }

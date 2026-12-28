@@ -7,7 +7,7 @@
   "university": "MDU Rohtak & Affiliated Colleges",
   "semester": "B.Tech CSE — 5th Semester",
   "syllabusPdfUrl": "/files/fla/syllabus.pdf",
-  "schemeNote": "Aligned directly to the official MDU PCC-CSE-305G Formal Languages & Automata syllabus PDF (Units 1–4, exam scheme, objectives, books & course outcomes).",
+  "schemeNote": "Aligned directly to the official MDU PCC-CSE-305G syllabus PDF. Repeat counts & Lowkey Guaranteed badges are analyzed across the 2 uploaded PYQs (Dec 2022 & Dec 2025).",
   "objectives": [
     "To understand basic concepts of formal languages and automata theory.",
     "To study the types of Automata i.e. NFA, DFA, NFA with ε-transition and their interconversion methods and importance.",
@@ -32,7 +32,7 @@
       "Examiner will set nine questions in total. Question one will be compulsory.",
       "Question one will have 6 parts of 2.5 marks each from all units.",
       "Remaining eight questions of 15 marks each to be set by taking two questions from each unit.",
-      "The students have to attempt five questions in total, first being compulsory and selecting one from each unit."
+      "PYQ Hack (2022 & 2025): DFA/NFA, Mealy↔Moore, RE/Arden's, Pumping Lemma, CNF/GNF, PDA design, TM design & Halting Problem appeared in BOTH papers!"
     ]
   },
   "units": [
@@ -40,26 +40,32 @@
       "unit": 1,
       "title": "Unit 1: Finite Automata & Introduction to Machines",
       "shortTitle": "DFA, NFA & Mealy/Moore",
-      "focusSummary": "Pure scoring numerical/conversion unit: NFA→DFA subset construction, DFA minimization, ε-NFA conversion, and Mealy ↔ Moore equivalence.",
+      "focusSummary": "Pure repeat goldmine: BOTH DFA/NFA conversion/minimization AND Mealy↔Moore machines appeared in both 2022 & 2025 (2/2!).",
       "keyDiagrams": ["DFA vs NFA State Transition Tables", "DFA Minimization (Partitioning)", "Mealy vs Moore Block Diagrams"],
       "topics": [
         {
           "id": "fla-u1-basics",
           "title": "Introduction: Set, Power Set, Super Set, Alphabet, Languages & Grammars, Productions and Derivation",
           "highYield": false,
-          "examTip": "Quick definitions for Q1 2.5-mark short questions (Σ*, Σ+, ε, strings)."
+          "askCount": 1,
+          "askedIn": ["2025 Q1(ii) FSM, Q2(b) String acceptability (7.5M)"],
+          "examTip": "Quick definitions for Q1 2.5M short questions (Σ*, Σ+, ε, FSM)."
         },
         {
           "id": "fla-u1-dfa-nfa",
           "title": "DFA, NDFA, Equivalence of DFA & NDFA, Conversion of NFA to DFA, Minimization & ε-NFA",
           "highYield": true,
-          "examTip": "Practice 1 NFA→DFA, 1 ε-NFA→DFA, and 1 Myhill-Nerode / partition minimization table."
+          "askCount": 2,
+          "askedIn": ["2025 Q1(i) ε-NFA, Q2(a) Minimization (7.5M)", "2022 Q2(a) NFA→DFA (10M), Q5 DFA ending 'ab' (15M)"],
+          "examTip": "Asked BOTH papers (2/2)! Practice NFA→DFA, ε-NFA & partition minimization."
         },
         {
           "id": "fla-u1-mealy-moore",
           "title": "Properties & Limitations of Finite Automata, Mealy and Moore Machines & Equivalence",
           "highYield": true,
-          "examTip": "Guaranteed favorite! Show clean state-transition conversion tables for both directions."
+          "askCount": 2,
+          "askedIn": ["2025 Q3 Moore→Mealy table (15M)", "2022 Q1(a) FA w/ output, Q2(b) Mealy & Moore (5M)"],
+          "examTip": "Asked BOTH papers (2/2)! Full 15M numerical in Dec 2025 — master conversion tables."
         }
       ]
     },
@@ -67,20 +73,24 @@
       "unit": 2,
       "title": "Unit 2: Regular Expressions & Properties of Regular Languages",
       "shortTitle": "Arden's, RE & Pumping Lemma",
-      "focusSummary": "Super compact unit! Master Arden's theorem proof + FA→RE conversion, RE→ε-NFA (Thompson's), and Pumping Lemma contradiction proofs.",
+      "focusSummary": "100% repeat rate! BOTH topics (RE/Arden's & Pumping Lemma) appeared in both 2022 & 2025 — each worth a full 15 marks in Dec 2025!",
       "keyDiagrams": ["Thompson's Construction Blocks (Union, Concat, Star)", "Arden's Equation Elimination Flow", "Pumping Lemma (xyz decomposition)"],
       "topics": [
         {
           "id": "fla-u2-arden-re",
           "title": "Regular Expression: State & Prove Arden's Method, Recursive Definition, RE ↔ Finite Automata Conversion",
           "highYield": true,
-          "examTip": "State R = Q + RP ⇒ R = QP* with full proof + solve one 3-state state diagram."
+          "askCount": 2,
+          "askedIn": ["2025 Q1(iii) Regular Language, Q4 Arden's Method (15M)", "2022 Q3(a) RE (5M), Q3(b) RE→FA (10M)"],
+          "examTip": "Asked BOTH papers (2/2)! Proof R = Q + RP ⇒ R = QP* + RE↔FA conversion."
         },
         {
           "id": "fla-u2-pumping",
           "title": "Properties of Regular Languages, Pumping Lemma for Regular Sets/Languages & Applications",
           "highYield": true,
-          "examTip": "Practice proving L = {a^n b^n | n ≥ 1} and {a^(p) | p prime} are not regular."
+          "askCount": 2,
+          "askedIn": ["2025 Q5 Pumping Lemma (15M)", "2022 Q1(f) Closure prop, Q4(a) Pumping Lemma (7.5M)"],
+          "examTip": "Asked BOTH papers (2/2)! Master proving a^n b^n / a^i b^i c^i is not regular."
         }
       ]
     },
@@ -88,26 +98,32 @@
       "unit": 3,
       "title": "Unit 3: Grammars & Pushdown Automata (PDA)",
       "shortTitle": "CFG, CNF/GNF & PDA",
-      "focusSummary": "Two guaranteed picks: Grammar simplification (useless/null/unit) + CNF/GNF conversion, and designing a PDA (transition table/diagram) or PDA↔CFG.",
+      "focusSummary": "ALL THREE topics (Chomsky/CFG, Normal Forms CNF/GNF, and PDA design) appeared in BOTH 2022 & 2025 (2/2 each)!",
       "keyDiagrams": ["Chomsky Hierarchy Concentric Diagram", "Leftmost/Rightmost Derivation Trees", "PDA Architecture (Stack + Finite Control)"],
       "topics": [
         {
           "id": "fla-u3-chomsky-cfg",
           "title": "Chomsky Hierarchy of Languages, Context-Free Grammar, Derivation/Parse Tree & Ambiguity Removal",
           "highYield": true,
-          "examTip": "Draw the 4-type Chomsky table (Type 0–3, Grammar, Automaton, Language)."
+          "askCount": 2,
+          "askedIn": ["2025 Q7 Chomsky Hierarchy (15M)", "2022 Q1(b) CSL, Q4(b) Ambiguity (7.5M)"],
+          "examTip": "Asked BOTH papers (2/2)! Full 15M Chomsky Type 0–3 table in Dec 2025."
         },
         {
           "id": "fla-u3-normal-forms",
           "title": "Reduced Forms (Removal of Useless Symbols, Null & Unit Productions), CNF & GNF",
           "highYield": true,
-          "examTip": "Always remove in order: ε-productions → unit productions → useless symbols → convert to CNF/GNF."
+          "askCount": 2,
+          "askedIn": ["2025 Q1(iv) GNF", "2022 Q6(a) Reduced CFG (7.5M), Q6(b) CNF conversion (7.5M)"],
+          "examTip": "Asked BOTH papers (2/2)! Always simplify: ε → unit → useless → CNF/GNF."
         },
         {
           "id": "fla-u3-pda",
           "title": "Pushdown Automata: DPDA vs NPDA, Design of PDA (Table, Diagram, String Acceptance) & Equivalence with CFG",
           "highYield": true,
-          "examTip": "Master the PDA for L = {a^n b^n} and palindrome {wcw^R}."
+          "askCount": 2,
+          "askedIn": ["2025 Q6 PDA a^n b^n c^m (15M)", "2022 Q7(a) PDA equal a's/b's (8M), Q7(b) PDA vs NPDA (7M)"],
+          "examTip": "Asked BOTH papers (2/2)! Guaranteed big 15M design question — practice transition δ rules."
         }
       ]
     },
@@ -115,26 +131,32 @@
       "unit": 4,
       "title": "Unit 4: Turing Machines & Undecidability",
       "shortTitle": "Turing Machines & Rice's",
-      "focusSummary": "Master TM design for a^n b^n c^n / palindromes, variants of TM, Halting problem, PCP, LBA, Church-Turing thesis, and Rice's theorem.",
+      "focusSummary": "TM design (2/2!) and Halting Problem (2/2!) are locked in both papers. Rice's Theorem & Undecidability took Q9 (15M) in Dec 2025!",
       "keyDiagrams": ["Turing Machine Tape & Read/Write Head", "TM State Diagram for {a^n b^n c^n}", "Reduction Diagram (A ≤m B)"],
       "topics": [
         {
           "id": "fla-u4-tm",
           "title": "Turing Machines: Basic Model, DTM vs NTM Equivalence, Design (Table, Diagram, Acceptance) & Variants",
           "highYield": true,
-          "examTip": "Memorize the 7-tuple TM definition and trace {a^n b^n c^n} step by step."
+          "askCount": 2,
+          "askedIn": ["2025 Q1(vi) Multitape TM, Q8 TM design (15M)", "2022 Q1(c) TM accept, Q8(a) TM f(n)=3^n (8M)"],
+          "examTip": "Asked BOTH papers (2/2)! Memorize 7-tuple TM + multitape variant + clean state diagram."
         },
         {
           "id": "fla-u4-halting-pcp",
           "title": "Halting Problem of TM, PCP Problem, Linear Bounded Automata (LBA) & TMs as Enumerators",
           "highYield": true,
-          "examTip": "Show the contradiction proof of the Halting Problem cleanly + LBA corresponds to CSG (Type 1)."
+          "askCount": 2,
+          "askedIn": ["2025 Q1(v) Halting, Q8 Halting (15M)", "2022 Q1(d) Halting, Q1(e) PCP, Q8(b) Enumerators (7M)"],
+          "examTip": "Halting Problem appeared in Q1 AND Q8! Master the contradiction proof."
         },
         {
           "id": "fla-u4-undecidability",
           "title": "Undecidability: Church-Turing Thesis, Universal TM, Universal & Diagonalization Languages, Reduction & Rice's Theorem",
           "highYield": true,
-          "examTip": "Keep crisp exam definitions for recursive vs recursively enumerable languages + Rice's theorem statement."
+          "askCount": 1,
+          "askedIn": ["2025 Q9(a) Undecidability (7.5M), Q9(b) Rice's Theorem (7.5M)"],
+          "examTip": "Hit full 15M slot in Dec 2025 — prepare recursive vs RE + Rice's theorem statement."
         }
       ]
     }

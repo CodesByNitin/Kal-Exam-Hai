@@ -7,7 +7,7 @@
   "university": "MDU Rohtak & Affiliated Colleges",
   "semester": "B.Tech CSE — 5th Semester",
   "syllabusPdfUrl": "/files/daa/syllabus.pdf",
-  "schemeNote": "Aligned directly to the official MDU PCC-CSE-307G Design and Analysis of Algorithms syllabus PDF (Units 1–4, exam scheme, objectives, books & course outcomes).",
+  "schemeNote": "Aligned directly to the official MDU PCC-CSE-307G syllabus PDF. Repeat counts & Lowkey Guaranteed badges are analyzed across all 3 uploaded PYQs (Dec 2022, Dec 2024, Dec 2025).",
   "objectives": [
     "Analyze the asymptotic performance of algorithms.",
     "Write rigorous correctness proofs for algorithms.",
@@ -33,7 +33,7 @@
       "Examiner will set nine questions in total. Question one will be compulsory.",
       "Question one will have 6 parts of 2.5 marks each from all units.",
       "Remaining eight questions of 15 marks each to be set by taking two questions from each unit.",
-      "The students have to attempt five questions in total, first being compulsory and selecting one from each unit."
+      "PYQ Hack (2022/24/25): Asymptotic Notation, Stack/Queue, Sorting, Greedy/Job Seq, 0/1 Knapsack (DP & B&B), TSP B&B, 8-Queen & P/NP/NPC repeated ALL 3 papers!"
     ]
   },
   "units": [
@@ -41,32 +41,40 @@
       "unit": 1,
       "title": "Unit 1: Introduction to Algorithms & Divide and Conquer",
       "shortTitle": "Asymptotic & D&C",
-      "focusSummary": "Expect asymptotic notation + recurrence analysis paired with Merge Sort / Quick Sort / Strassen's Matrix Multiplication.",
+      "focusSummary": "Asymptotic Notation, Stack/Queue basics, and Sorting/D&C appeared in ALL 3 papers! Strassen's appeared back-to-back in 2024 & 2025.",
       "keyDiagrams": ["Big-O, Omega & Theta Curves", "Merge Sort / Quick Sort Recursion Tree", "Disjoint Set Union (Tree)", "Strassen's 7 Multiplications"],
       "topics": [
         {
           "id": "daa-u1-asymp",
           "title": "Introduction to Algorithms, Performance Analysis (Time & Space Complexity), Asymptotic Notation (Big OH, Omega, Theta) — Best, Average & Worst Case",
           "highYield": true,
-          "examTip": "Write formal definitions + c/n₀ inequalities + neat curves for O, Ω, and Θ."
+          "askCount": 3,
+          "askedIn": ["2025 Q1(b), Q3(b) Asymptotic (5M)", "2024 Q1(a), Q2 Asymptotic (15M)", "2022 Q1(a), Q2(b) Asymptotic (7M)"],
+          "examTip": "Asked EVERY paper (3/3)! Formal c/n₀ inequalities + neat curves for O, Ω, Θ."
         },
         {
           "id": "daa-u1-ds",
           "title": "Elementary Data Structures (Stacks, Queues, Tree, Graph), Sets and Disjoint Set Union",
-          "highYield": false,
-          "examTip": "Review Union-Find with path compression and union by rank."
+          "highYield": true,
+          "askCount": 3,
+          "askedIn": ["2025 Q1(d) BST, Q1(e) Stack, Q1(f) Queue", "2024 Q1(c) Stack, Q1(d) Queue, Q1(e) DSU", "2022 Q2(a) Stack (8M)"],
+          "examTip": "Guaranteed Q1 marks (3/3 papers)! Revise Stack/Queue ops + Disjoint Set Union."
         },
         {
           "id": "daa-u1-dc-search-sort",
           "title": "Divide and Conquer: General Method, Binary Search, Merge Sort, Quick Sort & Other D&C Sorting Algorithms",
           "highYield": true,
-          "examTip": "Derive best/avg/worst-case time complexity of Merge Sort (Θ(n log n)) and Quick Sort (O(n²) worst)."
+          "askCount": 3,
+          "askedIn": ["2025 Q1(a,c), Q2(a) Quick (8M), Q2(b) Bubble (7M)", "2024 Q1(b) Bubble, Q3(b) Merge vs Selection (7M)", "2022 Q1(b,d), Q3(a) Quick (10M), Q3(b) Binary Search (5M)"],
+          "examTip": "Asked EVERY paper (3/3)! Master Quick/Merge Sort analysis + dry-run Bubble/Selection sort."
         },
         {
           "id": "daa-u1-strassen",
           "title": "Strassen's Matrix Multiplication Algorithm and Analysis",
           "highYield": true,
-          "examTip": "Memorize the 7 products (P–V or M1–M7) and show how T(n) = 7T(n/2) + O(n²) yields O(n^2.81)."
+          "askCount": 2,
+          "askedIn": ["2025 Q3(a) Strassen's (10M)", "2024 Q3(a) Strassen's (8M)"],
+          "examTip": "Asked back-to-back in 2024 & 2025! Memorize all 7 products + T(n) = O(n^2.81)."
         }
       ]
     },
@@ -74,32 +82,40 @@
       "unit": 2,
       "title": "Unit 2: Greedy Method & Dynamic Programming",
       "shortTitle": "Greedy & DP",
-      "focusSummary": "Usually splits neatly into 1 Greedy question (Knapsack / MST / Dijkstra / Job Sequencing) and 1 DP question (OBST / 0/1 Knapsack / TSP).",
+      "focusSummary": "Goldmine numerical unit: Job Sequencing (2024 & 2025!), Fractional Knapsack, Prim's/MST (2024 & 2025!), 0/1 Knapsack DP & TSP DP!",
       "keyDiagrams": ["Greedy vs DP Comparison Table", "Kruskal / Prim MST Step Table", "0/1 Knapsack DP Matrix", "OBST Cost Table"],
       "topics": [
         {
           "id": "daa-u2-greedy-knap",
           "title": "Greedy Method: General Method, Fractional Knapsack Problem & Job Sequencing with Deadlines",
           "highYield": true,
-          "examTip": "Show full step-by-step profit/weight ratio sorting table — super easy numerical marks."
+          "askCount": 3,
+          "askedIn": ["2025 Q4(a) Job Seq (8M), Q4(b) Frac Knap (7M)", "2024 Q4(a) Job Seq (8M)", "2022 Q1(e), Q4(b) Greedy, Q5(b) Frac Knap (5M)"],
+          "examTip": "Asked EVERY paper (3/3)! Job Sequencing numerical hit BOTH 2024 & 2025!"
         },
         {
           "id": "daa-u2-mst-sssp",
           "title": "Minimum Cost Spanning Trees (Prim's / Kruskal's) & Single Source Shortest Paths (Dijkstra's)",
           "highYield": true,
-          "examTip": "Trace one worked graph example carefully and state complexity cleanly."
+          "askCount": 2,
+          "askedIn": ["2025 Q5(b) MST & Prim's (7M)", "2024 Q4(b) Prim's & Kruskal's (7M)"],
+          "examTip": "Asked back-to-back in 2024 & 2025! Trace 1 MST example cleanly."
         },
         {
           "id": "daa-u2-dp-obst",
           "title": "Dynamic Programming: General Method & Optimal Binary Search Trees (OBST)",
           "highYield": true,
-          "examTip": "Highlight Principle of Optimality, optimal substructure & overlapping subproblems."
+          "askCount": 2,
+          "askedIn": ["2025 Q5(a) OBST DP (8M)", "2022 Q5(a) DP General"],
+          "examTip": "Practice one small OBST cost-table numerical + Principle of Optimality."
         },
         {
           "id": "daa-u2-dp-knap-tsp",
           "title": "Dynamic Programming: 0/1 Knapsack & Traveling Salesperson Problem (TSP)",
           "highYield": true,
-          "examTip": "Show recurrence formula clearly + fill the table row-by-row."
+          "askCount": 2,
+          "askedIn": ["2024 Q5(a) 0/1 Knap DP (8M), Q5(b) TSP DP (7M)", "2022 Q4(a) 0/1 Knap (10M), Q5(a) TSP DP (10M)"],
+          "examTip": "Massive 15–20M combo in 2022 & 2024! Memorize DP recurrence & fill matrix row-by-row."
         }
       ]
     },
@@ -107,26 +123,32 @@
       "unit": 3,
       "title": "Unit 3: Backtracking & Branch and Bound",
       "shortTitle": "Backtracking & B&B",
-      "focusSummary": "Heavy on state-space tree diagrams! 8-Queen's, Sum of Subsets, Graph Colouring, and Branch & Bound TSP / 0/1 Knapsack are classic picks.",
+      "focusSummary": "100% repeat rate: TSP Branch & Bound appeared in ALL 3 papers (3/3!), 8/N-Queen appeared in ALL 3 papers (3/3!), and 0/1 Knapsack B&B hit 2024 & 2025!",
       "keyDiagrams": ["4-Queen / 8-Queen State-Space Tree", "Sum of Subsets Tree", "LC Branch & Bound Reduced Cost Matrix (TSP)", "FIFO vs LIFO vs LC B&B"],
       "topics": [
         {
           "id": "daa-u3-bt-queens",
           "title": "Backtracking: General Method & The 8-Queen's Problem",
           "highYield": true,
-          "examTip": "Draw bounding function logic (|row1−row2| == |col1−col2|) and a neat 4-Queen state-space tree."
+          "askCount": 3,
+          "askedIn": ["2025 Q6(a) 8-Queen (8M)", "2024 Q7(b)(ii) 8-Queen", "2022 Q6(a) Backtracking, Q6(b) N-Queen (8M)"],
+          "examTip": "Asked EVERY paper (3/3)! Draw the 4-Queen state-space tree + bounding condition."
         },
         {
           "id": "daa-u3-bt-subset-color",
           "title": "Sum of Subsets, Graph Colouring & Hamiltonian Cycles",
           "highYield": true,
-          "examTip": "Practice Sum of Subsets inclusion/exclusion tree and m-coloring pseudocode."
+          "askCount": 2,
+          "askedIn": ["2025 Q6(b) Hamiltonian Cycles (7M)", "2024 Q6(a) Graph Coloring (8M), Q7(b)(i) Ham Cycles"],
+          "examTip": "Hamiltonian Cycles hit back-to-back in 2024 & 2025!"
         },
         {
           "id": "daa-u3-bb",
           "title": "Branch and Bound: Method, 0/1 Knapsack Problem, Traveling Salesperson Problem & Efficiency Considerations",
           "highYield": true,
-          "examTip": "Clearly differentiate Backtracking (DFS) vs Branch & Bound (BFS / Least-Cost) with cost-matrix reduction steps."
+          "askCount": 3,
+          "askedIn": ["2025 Q7(a) TSP B&B (8M), Q7(b) 0/1 Knap B&B (7M)", "2024 Q6(b) 0/1 Knap B&B (7M), Q7(a) TSP B&B (8M)", "2022 Q1(g), Q7(a,b) B&B TSP (15M)"],
+          "examTip": "Q7 is practically guaranteed (3/3 papers)! Master LC-BB reduced cost matrix for TSP."
         }
       ]
     },
@@ -134,26 +156,32 @@
       "unit": 4,
       "title": "Unit 4: NP Hard and NP Complete Problems",
       "shortTitle": "P, NP, NP-Hard & NPC",
-      "focusSummary": "Shortest & purely theoretical unit — perfect for a quick 1-hour revision before the exam! Master the Venn diagram & polynomial reductions.",
+      "focusSummary": "Fastest 15M clutch unit! P/NP/NPC & NP-Hard vs NPC repeated in ALL 3 papers, and NP-Hard Graph & Scheduling repeated verbatim in 2024 & 2025!",
       "keyDiagrams": ["P vs NP vs NP-Complete vs NP-Hard Venn Diagram", "Polynomial-Time Reduction (L1 ≤p L2)", "Satisfiability (SAT) → Clique / Vertex Cover Reduction"],
       "topics": [
         {
           "id": "daa-u4-basics",
           "title": "Basic Concepts of P, NP, NP-Hard and NP-Complete Problems & Polynomial Reductions",
           "highYield": true,
-          "examTip": "Draw both P ≠ NP and P = NP Venn diagrams and define deterministic vs non-deterministic algorithms."
+          "askCount": 3,
+          "askedIn": ["2025 Q8(b) P/NP/NPC, Q9(a) NP-Hard/NPC", "2024 Q8(a) NP-Hard/NPC, Q9(a) P/NP/NPC", "2022 Q1(c), Q8(a,b) P/NP/NPC/NP-Hard (15M)"],
+          "examTip": "Asked EVERY paper (3/3)! Draw both P ≠ NP and P = NP Venn diagrams."
         },
         {
           "id": "daa-u4-cook",
           "title": "Cook's Theorem",
           "highYield": true,
-          "examTip": "Explain why Circuit-SAT / 3-SAT is the first NP-Complete problem (every problem in NP reduces to SAT)."
+          "askCount": 2,
+          "askedIn": ["2024 Q8(b) Cook's Theorem (7M)", "2022 Q9 SAT NP-Complete (15M)"],
+          "examTip": "Explain why Circuit-SAT / 3-SAT is the first NP-Complete problem."
         },
         {
           "id": "daa-u4-graph-sched",
           "title": "NP-Hard Graph Problems, NP-Hard Scheduling Problems, NP-Hard Code Generation Problems & Simplified NP-Hard Problems",
           "highYield": true,
-          "examTip": "Keep crisp bullet summaries for Clique, Vertex Cover, TSP decision, Flow-shop scheduling & Expression DAG code gen."
+          "askCount": 2,
+          "askedIn": ["2025 Q8(a) Ham-Path NPC, Q9(b) Graph & Sched (7M)", "2024 Q9(b) Graph & Sched (7M)"],
+          "examTip": "Q9(b) repeated word-for-word in 2024 & 2025! Prepare Clique, Vertex Cover & Flow-shop scheduling."
         }
       ]
     }

@@ -11,6 +11,7 @@ import {
   Sparkles,
 } from "lucide-react";
 import { loadCompletedTopics, saveCompletedTopics } from "@/lib/storage";
+import { getPyqsBySubject } from "@/data/pyqs";
 import { useAi } from "@/components/ai/AiContext";
 import type { SubjectSyllabus } from "@/types/study";
 
@@ -43,6 +44,14 @@ export default function SyllabusChecklist({
   const allTopics = syllabus.units.flatMap((u) => u.topics);
   const completedCount = allTopics.filter((t) => completed.includes(t.id)).length;
   const pct = allTopics.length ? Math.round((completedCount / allTopics.length) * 100) : 0;
+  const subjectPapers = getPyqsBySubject(syllabus.subjectSlug);
+  const pyqCount = subjectPapers.length;
+  const pyqYearsLabel = subjectPapers.length
+    ? subjectPapers
+        .map((p) => p.year)
+        .sort((a, b) => a - b)
+        .join(", ")
+    : "2022–2025";
   const hasPyqAnalysis = allTopics.some((t) => (t.askCount ?? 0) > 0);
   const subjectContext = `${syllabus.courseCode} ${syllabus.subjectName}`;
   const syllabusPdfUrl = syllabus.syllabusPdfUrl || `/files/${syllabus.subjectSlug}/syllabus.pdf`;
@@ -126,7 +135,7 @@ export default function SyllabusChecklist({
             <strong>Pass-or-Cry Mode Active:</strong> Showing only{" "}
             <strong>Lowkey Guaranteed</strong>{" "}
             {hasPyqAnalysis
-              ? "topics that repeatedly appeared in MDU papers (2022–2025)."
+              ? `topics that repeatedly appeared in MDU papers (${pyqYearsLabel}).`
               : "high-weightage MDU exam topics across Units I–IV."}
           </span>
           <span className="font-mono text-[11px] font-semibold text-light-primary dark:text-dark-primary">
@@ -214,7 +223,7 @@ export default function SyllabusChecklist({
                             )}
                             {topic.askCount !== undefined && topic.askCount > 0 && (
                               <span className="rounded-sm bg-light-tertiary-container px-1.5 py-0.5 font-mono text-[10px] font-semibold text-light-on-tertiary-container">
-                                {topic.askCount}/4 PYQs
+                                {topic.askCount}/{pyqCount || 4} PYQs
                               </span>
                             )}
                           </div>

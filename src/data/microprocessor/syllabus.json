@@ -7,7 +7,7 @@
   "university": "MDU Rohtak & Affiliated Colleges",
   "semester": "B.Tech CSE — 5th Semester",
   "syllabusPdfUrl": "/files/mp/syllabus.pdf",
-  "schemeNote": "Aligned directly to the official MDU ESC-CSE-301G Microprocessor syllabus PDF (Units 1–4, exam scheme, objectives, books & course outcomes). High-yield tags highlight classic 15-mark MDU exam staples.",
+  "schemeNote": "Aligned directly to the official MDU ESC-CSE-301G syllabus PDF. Repeat counts & Lowkey Guaranteed badges are analyzed across all 3 uploaded PYQs (Dec 2022, Dec 2024, Dec 2025).",
   "objectives": [
     "To make understand architecture and working of Intel 8085 microprocessor in depth.",
     "To make understand architecture and working of Intel 8086 microprocessor in depth.",
@@ -31,7 +31,7 @@
       "Examiner will set nine questions in total. Question one will be compulsory.",
       "Question one will have 6 parts of 2.5 marks each from all units.",
       "Remaining eight questions of 15 marks each to be set by taking two questions from each unit.",
-      "The students have to attempt five questions in total, first being compulsory and selecting one from each unit."
+      "PYQ Hack (2022/24/25): 8085 Arch, 8085 ALP, 8086 Arch/EU-BIU, Segmentation, Addressing Modes, 8255, 8253, 8259A & 8237 DMA repeated in ALL 3 papers!"
     ]
   },
   "units": [
@@ -39,32 +39,40 @@
       "unit": 1,
       "title": "Unit 1: The 8085 Processor",
       "shortTitle": "8085 Processor",
-      "focusSummary": "Core foundation unit: master the 8085 internal block diagram, interrupt priorities (TRAP to INTR), and instruction groups before writing short ALP routines.",
+      "focusSummary": "8085 Architecture/Block Diagram, Interrupts, and one 8-bit ALP appeared in ALL 3 papers (2022, 2024, 2025)!",
       "keyDiagrams": ["8085 Functional Block Diagram", "8085 Flag Register", "8085 Interrupt Vector Table", "Instruction Cycle Timing"],
       "topics": [
         {
           "id": "mp-u1-intro",
           "title": "Introduction to Microprocessor & Intel 8085 Architecture",
           "highYield": true,
-          "examTip": "Draw the neat labeled 8085 internal block diagram (ALU, Accumulator, Flag register, PC, SP, Timing & Control)."
+          "askCount": 3,
+          "askedIn": ["2025 Q2 Arch (15M), Q3(a) Demux", "2024 Q2 Block (15M), Q3(b) MP vs MPU", "2022 Q2(a) 8085 Pin (10M)"],
+          "examTip": "Asked EVERY paper (3/3)! Draw the neat labeled 8085 block diagram cold."
         },
         {
           "id": "mp-u1-inst-set",
           "title": "8085 Instruction Set",
           "highYield": true,
-          "examTip": "Revise the 5 groups: Data transfer, Arithmetic, Logical, Branching & Machine control with 1-byte/2-byte/3-byte examples."
+          "askCount": 2,
+          "askedIn": ["2024 Q1(c) S0/S1 pins", "2022 Q2(b) Timing & ACI/CMC/LXI/PUSH/MVI, Q3(b) 8085 Addr Modes"],
+          "examTip": "Revise the 5 instruction groups + T-state/Machine cycle definitions."
         },
         {
           "id": "mp-u1-interrupts",
           "title": "8085 Interrupt Structure",
           "highYield": true,
-          "examTip": "Compare Hardware vs Software interrupts, Maskable vs Non-maskable, Vectored vs Non-vectored (TRAP, RST 7.5, 6.5, 5.5, INTR)."
+          "askCount": 3,
+          "askedIn": ["2025 Q1(a) Interrupt", "2024 Q1(a) Interrupt", "2022 Q1(f) Vector Interrupts"],
+          "examTip": "Guaranteed Q1 repeat (3/3 papers)! Memorize TRAP, RST 7.5/6.5/5.5, INTR priority & vector addresses."
         },
         {
           "id": "mp-u1-alp",
           "title": "Assembly Language Programming (8085)",
-          "highYield": false,
-          "examTip": "Practice classic 8-bit addition, largest/smallest in array, and block transfer snippets."
+          "highYield": true,
+          "askCount": 3,
+          "askedIn": ["2025 Q3(b) 8-bit mult ALP (7.5M)", "2024 Q3(a) Largest of 2 bytes (7.5M)", "2022 Q3(a) Count 0's (7M)"],
+          "examTip": "Asked in ALL 3 papers (7–7.5M)! Practice 8-bit mult, largest number, and bit-counting loops."
         }
       ]
     },
@@ -72,32 +80,40 @@
       "unit": 2,
       "title": "Unit 2: The 8086 Microprocessor Architecture",
       "shortTitle": "8086 Architecture",
-      "focusSummary": "Diagram & numerical-heavy unit — EU/BIU pipelining, 20-bit physical address calculation, addressing modes, and pin diagram are classic 15-mark picks.",
+      "focusSummary": "Free 15M blueprint: Q4 is ALWAYS 8086 Block Diagram/EU-BIU (3/3!), and Q5 covers Addressing Modes / Formats / Physical Address (3/3!).",
       "keyDiagrams": ["8086 Architecture (EU & BIU)", "20-Bit Physical Address Calculation", "8086 40-Pin Diagram (Min/Max Mode)", "Instruction Format"],
       "topics": [
         {
           "id": "mp-u2-arch",
           "title": "8086 Architecture, Block Diagram & Sub-blocks (EU, BIU)",
           "highYield": true,
-          "examTip": "Clearly explain how BIU (6-byte instruction queue) and EU enable pipelining."
+          "askCount": 3,
+          "askedIn": ["2025 Q4 Block Diagram (15M)", "2024 Q1(b) EU, Q4 Arch (15M)", "2022 Q1(b) Pipelining, Q4(a) EU & BIU (10M)"],
+          "examTip": "Asked as the BIG 10–15M question in ALL 3 papers! Show the 6-byte queue & pipelining."
         },
         {
           "id": "mp-u2-seg",
           "title": "Memory Segmentation, Physical Address Computations & Program Relocation",
           "highYield": true,
-          "examTip": "Physical Address = Segment Register × 10H + Offset. Solve 2 quick numericals before the exam."
+          "askCount": 3,
+          "askedIn": ["2025 Q1(b) Phys Addr, Q1(f) Segmentation", "2024 Q5(a) Phys Addr (7.5M)", "2022 Q1(a) Segmentation"],
+          "examTip": "Asked EVERY paper (3/3)! Memorize PA = Segment × 10H + Offset with 1 solved example."
         },
         {
           "id": "mp-u2-addr",
           "title": "Addressing Modes & Instruction Formats of 8086",
           "highYield": true,
-          "examTip": "List all addressing modes (Immediate, Register, Direct, Indirect, Based, Indexed, Based-Indexed, Implied) with one example each."
+          "askCount": 3,
+          "askedIn": ["2025 Q5(a,b) Addr Modes & Formats (15M)", "2024 Q5(b) Branch Addr Modes (7.5M)", "2022 Q5(a,b) Addr Modes & Formats (15M)"],
+          "examTip": "2025 Q5 repeated 2022 Q5 almost word-for-word! Must prepare all addressing modes + instruction byte format."
         },
         {
           "id": "mp-u2-pin",
           "title": "8086 Pin Diagram and Description of Various Signals",
           "highYield": true,
-          "examTip": "Memorize Minimum Mode vs Maximum Mode pin differences (pins 24–31)."
+          "askCount": 2,
+          "askedIn": ["2025 Q1(e) ALE", "2022 Q4(b) Min vs Max Mode (5M)"],
+          "examTip": "Memorize ALE, MN/MX, and Min vs Max mode pin differences (pins 24–31)."
         }
       ]
     },
@@ -105,37 +121,46 @@
       "unit": 3,
       "title": "Unit 3: Instruction Set of 8086",
       "shortTitle": "8086 Instruction Set",
-      "focusSummary": "Covers instruction execution timing, assembler directives/operators, and every major 8086 instruction category with programming examples.",
+      "focusSummary": "Data Transfer/Arithmetic & Branch instructions repeated 3/3! Also expect Q7 to ask 5 individual instructions (like STC, TEST, RRC, LAHF, XOR, AAA, SBB).",
       "keyDiagrams": ["Assembler Instruction Format", "8086 Flag Register (Status + Control)", "Shift vs Rotate Operation Diagram"],
       "topics": [
         {
           "id": "mp-u3-timing",
           "title": "Instruction Execution Timing & Assembler Instruction Format",
           "highYield": false,
-          "examTip": "Good crisp opener for 2.5M / 5M short notes."
+          "askCount": 0,
+          "examTip": "Not asked standalone in 2022/24/25 — skim briefly after core instructions."
         },
         {
           "id": "mp-u3-data-arith",
           "title": "Data Transfer & Arithmetic Instructions",
           "highYield": true,
-          "examTip": "Cover MOV, PUSH/POP, XCHG, LEA, ADD, ADC, SUB, MUL, DIV, DAA with flags affected."
+          "askCount": 3,
+          "askedIn": ["2025 Q6(a) Arithmetic (7.5M)", "2024 Q6(a) Data Transfer, Q7(a-c) AAA/SBB/IMUL", "2022 Q1(c) LHLD/SHLD, Q6(a,b) Data & Arith (15M)"],
+          "examTip": "Asked EVERY paper (3/3)! Cover MOV, PUSH/POP, XCHG, LEA, ADD, SBB, IMUL, AAA with flags."
         },
         {
           "id": "mp-u3-branch-loop",
           "title": "Branch Instructions, Looping Instructions, NOP and HLT Instructions",
           "highYield": true,
-          "examTip": "Highlight conditional jumps (JE, JNE, JG, JL), CALL/RET, and LOOP using CX register."
+          "askCount": 3,
+          "askedIn": ["2025 Q6(b) Branch (7.5M)", "2024 Q1(d) HLT", "2022 Q1(d) Looping, Q7(b) Branching (5M)"],
+          "examTip": "Asked EVERY paper (3/3)! Conditional/unconditional jumps, CALL/RET & LOOP."
         },
         {
           "id": "mp-u3-flag-logic",
           "title": "Flag Manipulation, Logical, Shift and Rotate Instructions",
           "highYield": true,
-          "examTip": "Differentiate SHL/SAL, SHR/SAR, ROL/ROR, and RCL/RCR with neat bit diagrams."
+          "askCount": 2,
+          "askedIn": ["2025 Q1(c) Logical, Q7 STC/TEST/RRC/LAHF/XOR (15M)", "2024 Q6(b) Shift/Rotate, Q7(d,e) TEST/SAHF"],
+          "examTip": "Note TEST appeared in BOTH 2024 & 2025 Q7! Revise STC, CLC, LAHF/SAHF, XOR, ROR/RCR."
         },
         {
           "id": "mp-u3-directives",
           "title": "Assembler Directives, Operators & Programming Examples",
           "highYield": true,
+          "askCount": 2,
+          "askedIn": ["2024 Q1(f) Directives", "2022 Q7(a) Directives & operators (10M)"],
           "examTip": "Prepare DB/DW/DD, ASSUME, SEGMENT, ENDS, ORG, EQU, PROC, PTR, OFFSET."
         }
       ]
@@ -144,38 +169,47 @@
       "unit": 4,
       "title": "Unit 4: Interfacing Device",
       "shortTitle": "8255, 8254, 8259A, DMA",
-      "focusSummary": "Super scoring peripheral-chip unit! Every single chip (8255 PPI, 8254 PIT, 8259A PIC, 8237 DMA) has a clean block diagram + control word format.",
+      "focusSummary": "100% predictable unit! ALL FOUR chips (8255 PPI, 8253/8254, 8259A PIC, 8237 DMA) appeared in ALL 3 papers (2022, 2024, 2025)!",
       "keyDiagrams": ["8255 PPI Block Diagram & Control Word", "8254/8253 Timer Block Diagram", "8259A PIC Architecture", "8237 DMA Controller Flow"],
       "topics": [
         {
           "id": "mp-u4-8255",
           "title": "8255 Programmable Peripheral Interface (PPI)",
           "highYield": true,
-          "examTip": "Draw block diagram, explain Ports A/B/C, I/O Mode 0/1/2 vs BSR mode, and control word bits."
+          "askCount": 3,
+          "askedIn": ["2025 Q8 8255 PPI (15M)", "2024 Q9(a) 8255 chip (7.5M)", "2022 Q9(a) PPI (8M)"],
+          "examTip": "Asked EVERY paper (3/3)! Draw block diagram, Modes 0/1/2, BSR & control word."
         },
         {
           "id": "mp-u4-kbd-display",
           "title": "Interfacing Keyboard and Seven Segment Display",
           "highYield": false,
-          "examTip": "Show row/column matrix scan logic and common-anode vs common-cathode 7-segment display."
+          "askCount": 0,
+          "examTip": "Not asked in 2022/24/25 — lowest priority in Unit 4."
         },
         {
           "id": "mp-u4-8254",
           "title": "8254 (8253) Programmable Interval Timer",
           "highYield": true,
-          "examTip": "Cover 3 independent 16-bit counters, control word format, and Modes 0–5."
+          "askCount": 3,
+          "askedIn": ["2025 Q9(a) 8253 (7.5M)", "2024 Q9(b) 8253 (7.5M)", "2022 Q1(e) PIT"],
+          "examTip": "Asked EVERY paper (3/3)! Focus on 8253 block diagram, 3 counters & Modes 0–5."
         },
         {
           "id": "mp-u4-8259",
           "title": "8259A Programmable Interrupt Controller (PIC)",
           "highYield": true,
-          "examTip": "Draw IRR, ISR, IMR, Priority Resolver, and explain ICWs vs OCWs."
+          "askCount": 3,
+          "askedIn": ["2025 Q9(b) 8259A (7.5M)", "2024 Q1(e) 8259", "2022 Q8 PIC Block & Pin (15M)"],
+          "examTip": "Asked EVERY paper (3/3)! Draw IRR, ISR, IMR, Priority Resolver & ICW/OCW."
         },
         {
           "id": "mp-u4-dma",
           "title": "Direct Memory Access (DMA) and 8237 DMA Controller",
           "highYield": true,
-          "examTip": "Explain HOLD/HLDA handshake, DMA transfer modes (Single, Block, Demand, Cascade), and 8237 block diagram."
+          "askCount": 3,
+          "askedIn": ["2025 Q1(d) 8237", "2024 Q8 DMA & 8237 (15M)", "2022 Q9(b) DMA Controller (7M)"],
+          "examTip": "Asked EVERY paper (3/3)! Explain HOLD/HLDA handshake & Single/Block/Demand/Cascade modes."
         }
       ]
     }
