@@ -8,7 +8,6 @@ import {
   Eye,
   FileCode2,
   FileText,
-  Flame,
   PenTool,
   Presentation,
   Sparkles,
@@ -58,17 +57,6 @@ export default function ResourceCard({
             <Icon className="h-4 w-4" />
           </div>
           <div className="flex flex-wrap justify-end gap-1">
-            {resource.highYield && (
-              <span className="inline-flex items-center gap-1 rounded-sm bg-light-surface-variant px-1.5 py-0.5 font-mono text-[10px] font-semibold text-light-primary dark:bg-dark-surface-variant dark:text-dark-primary">
-                <Flame className="h-2.5 w-2.5" />
-                Tuff Weightage
-              </span>
-            )}
-            {resource.repeatCount && (
-              <span className="rounded-sm bg-light-tertiary-container px-1.5 py-0.5 font-mono text-[10px] font-medium text-light-on-tertiary-container">
-                Asked {resource.repeatCount}×
-              </span>
-            )}
             {resource.isPlaceholder && (
               <span className="rounded-sm bg-light-surface-container px-1.5 py-0.5 font-mono text-[10px] text-light-on-surface-variant dark:bg-dark-surface-container dark:text-dark-on-surface-variant">
                 Upload Slot
