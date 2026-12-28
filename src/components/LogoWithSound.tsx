@@ -141,6 +141,7 @@ export default function LogoWithSound({
         <img
           src="/logo.jpg"
           alt="Kal Exam Hai logo"
+          data-navbar-logo="true"
           width={36}
           height={36}
           className={`h-9 w-9 rounded border-2 border-ink-border bg-light-surface-container-lowest object-cover object-top shadow-ink-sm transition-transform dark:border-dark-outline dark:shadow-ink-dark-sm ${

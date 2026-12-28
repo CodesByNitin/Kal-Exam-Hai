@@ -7,6 +7,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import ApiKeyModal from "@/components/ai/ApiKeyModal";
 import GeminiDrawer from "@/components/ai/GeminiDrawer";
+import SplashScreen from "@/components/SplashScreen";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://kal-exam-hai.vercel.app"),
@@ -86,6 +87,7 @@ export default function RootLayout({
             <Footer />
             <ApiKeyModal />
             <GeminiDrawer />
+            <SplashScreen />
           </AiProvider>
         </ThemeProvider>
         <Analytics />

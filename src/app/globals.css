@@ -129,6 +129,61 @@ html.dark ::-webkit-scrollbar-thumb:hover {
   animation: caret-blink 0.9s ease-in-out infinite;
 }
 
+/* Hide navbar logo until the flying splash logo lands in its exact spot */
+html.splash-active [data-navbar-logo="true"] {
+  opacity: 0;
+}
+
+/* Splash screen GPU-composited animations */
+@keyframes splash-rise-in {
+  0% {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes splash-rise-out {
+  0% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+
+@keyframes splash-stamp-in {
+  0% {
+    opacity: 0;
+    transform: scale(1.26) rotate(-4deg);
+  }
+  65% {
+    opacity: 1;
+    transform: scale(0.97) rotate(1deg);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) rotate(0deg);
+  }
+}
+
+.splash-rise-in {
+  animation: splash-rise-in 0.36s cubic-bezier(0.22, 1, 0.36, 1) 0.08s both;
+}
+
+.splash-rise-out {
+  animation: splash-rise-out 0.36s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.splash-stamp-in {
+  animation: splash-stamp-in 0.42s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
