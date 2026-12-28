@@ -1,0 +1,15 @@
+[
+  {
+    "id": "mp-vid-playlist",
+    "title": "Microprocessors & Microcontrollers (Complete Playlist)",
+    "channel": "Neso Academy",
+    "youtubeId": "ziMnLAX4YQU",
+    "playlistId": "PLBlnK6fEyqRgyFCCgqdcBowmSp_BTKs4F",
+    "units": ["all"],
+    "duration": "Full Playlist",
+    "language": "English",
+    "highYield": true,
+    "isPlaceholder": false,
+    "description": "Structured lecture series covering 8085 & 8086 architecture, addressing modes, interrupts, timing diagrams, and peripheral interfacing."
+  }
+]

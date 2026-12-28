@@ -31,12 +31,12 @@ export const SUBJECTS: SubjectMeta[] = [
     examIsoDate: "2027-01-05",
     examTime: "09:30 AM – 12:30 PM",
     semester: "5th Semester",
-    status: "coming-soon",
+    status: "live",
     description:
       "8085 & 8086 architecture, pin diagrams, timing diagrams, memory segmentation, 8255 PPI interfacing, and DMA controller.",
     keywords:
       "microprocessor mp esc-cse-301-g 3227 8085 8086 pin diagram addressing modes 8255 ppi interrupts dma",
-    chips: ["Exam 05 Jan", "P. Code 3227", "Still Cooking"],
+    chips: ["Digital Notes", "Handwritten", "Playlist", "Syllabus PDF"],
     resourceTypes: ["syllabus", "pyq", "rg", "digital", "handwritten", "teacher", "oneshot"],
   },
   {
@@ -50,12 +50,12 @@ export const SUBJECTS: SubjectMeta[] = [
     examIsoDate: "2027-01-08",
     examTime: "09:30 AM – 12:30 PM",
     semester: "5th Semester",
-    status: "coming-soon",
+    status: "live",
     description:
       "DFA/NFA minimization, Mealy & Moore machines, Pumping Lemma, CNF/GNF normal forms, Pushdown Automata, and Turing Machines.",
     keywords:
       "formal languages automata fla toc pcc-cse-305-g 3229 dfa nfa pumping lemma cfg pda turing machine chomsky hierarchy",
-    chips: ["Exam 08 Jan", "P. Code 3229", "Still Cooking"],
+    chips: ["Handwritten I–IV", "One-Shot", "Playlist", "Syllabus PDF"],
     resourceTypes: ["syllabus", "pyq", "rg", "digital", "handwritten", "teacher", "oneshot"],
   },
   {
@@ -69,12 +69,12 @@ export const SUBJECTS: SubjectMeta[] = [
     examIsoDate: "2027-01-11",
     examTime: "09:30 AM – 12:30 PM",
     semester: "5th Semester",
-    status: "coming-soon",
+    status: "live",
     description:
       "OSI & TCP/IP layers, framing & CRC, CSMA/CD, IPv4 subnetting, Dijkstra/Bellman-Ford, and TCP congestion control.",
     keywords:
       "computer networks cn pcc-cse-303-g 3228 osi tcp udp subnetting routing sliding window crc csma",
-    chips: ["Exam 11 Jan", "P. Code 3228", "Still Cooking"],
+    chips: ["Digital Notes I–IV", "One-Shot", "Playlist", "Syllabus PDF"],
     resourceTypes: ["syllabus", "pyq", "rg", "digital", "handwritten", "teacher", "oneshot"],
   },
   {
@@ -88,12 +88,12 @@ export const SUBJECTS: SubjectMeta[] = [
     examIsoDate: "2027-01-15",
     examTime: "09:30 AM – 12:30 PM",
     semester: "5th Semester",
-    status: "coming-soon",
+    status: "live",
     description:
       "Master Theorem, Strassen's matrix, Kruskal/Prim, 0/1 Knapsack DP, N-Queens backtracking, and P vs NP completeness.",
     keywords:
       "design analysis algorithms daa pcc-cse-307-g 3230 dynamic programming greedy knapsack dijkstra backtracking np",
-    chips: ["Exam 15 Jan", "P. Code 3230", "Still Cooking"],
+    chips: ["Digital Notes I–IV", "One-Shot", "Playlist", "Syllabus PDF"],
     resourceTypes: ["syllabus", "pyq", "rg", "digital", "handwritten", "teacher", "oneshot"],
   },
   {
@@ -107,12 +107,12 @@ export const SUBJECTS: SubjectMeta[] = [
     examIsoDate: "2027-01-18",
     examTime: "09:30 AM – 12:30 PM",
     semester: "5th Semester",
-    status: "coming-soon",
+    status: "live",
     description:
       "JVM internals, inheritance & interfaces, exception handling, multithreading lifecycle, AWT/Swing GUI, and JDBC connectivity.",
     keywords:
       "programming in java pcc-cse-309-g 3231 oops multithreading exception handling swing jdbc collections jvm",
-    chips: ["Exam 18 Jan", "P. Code 3231", "Still Cooking"],
+    chips: ["Digital Notes I–IV", "One-Shot", "Syllabus PDF"],
     resourceTypes: ["syllabus", "pyq", "rg", "digital", "handwritten", "teacher", "oneshot"],
   },
 ];

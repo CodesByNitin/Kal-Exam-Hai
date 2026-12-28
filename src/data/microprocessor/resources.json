@@ -1,0 +1,111 @@
+[
+  {
+    "id": "mp-syllabus-pdf",
+    "title": "Official MDU Microprocessor Syllabus PDF",
+    "category": "syllabus",
+    "units": ["all"],
+    "fileUrl": "/files/mp/syllabus.pdf",
+    "fileType": "pdf",
+    "sizeLabel": "0.4 MB",
+    "sourceTag": "MDU Official • ESC-CSE-301G",
+    "highYield": true,
+    "isPlaceholder": false,
+    "description": "Official MDU ESC-CSE-301G 5th Semester syllabus (Units 1–4, exam scheme, objectives, books & course outcomes)."
+  },
+  {
+    "id": "mp-digital-u1",
+    "title": "Unit I Digital Notes — The 8085 Processor",
+    "category": "digital-notes",
+    "units": [1],
+    "fileUrl": "https://docs.google.com/document/d/1fnUT1Wb-ojUIhgnVhT-B8Bw-K_XEUirFK4phmXNMDGg/",
+    "fileType": "external",
+    "sourceTag": "Google Docs",
+    "highYield": true,
+    "isPlaceholder": false,
+    "description": "Digital notes covering Intel 8085 architecture, instruction set, interrupt structure, and assembly language programming."
+  },
+  {
+    "id": "mp-digital-u2",
+    "title": "Unit II Digital Notes — The 8086 Microprocessor Architecture",
+    "category": "digital-notes",
+    "units": [2],
+    "fileUrl": "https://docs.google.com/document/d/1T5sEqm8sbRiWqGLrOOgXyJkpB9VZRXu7Qud4aQ_Tf-U/",
+    "fileType": "external",
+    "sourceTag": "Google Docs",
+    "highYield": true,
+    "isPlaceholder": false,
+    "description": "Digital notes covering 8086 EU/BIU block diagram, segmentation, physical address calculation, addressing modes, and pin diagram."
+  },
+  {
+    "id": "mp-digital-u3",
+    "title": "Unit III Digital Notes — Instruction Set of 8086",
+    "category": "digital-notes",
+    "units": [3],
+    "fileUrl": "https://docs.google.com/document/d/1xoM0JW93ZXZP3qgAb5bDMgrLpZo_YVSNkOMOcqn3Q4Y/",
+    "fileType": "external",
+    "sourceTag": "Google Docs",
+    "highYield": true,
+    "isPlaceholder": false,
+    "description": "Digital notes covering 8086 execution timing, instruction categories, directives, operators, and programming examples."
+  },
+  {
+    "id": "mp-digital-u4",
+    "title": "Unit IV Digital Notes — Interfacing Device",
+    "category": "digital-notes",
+    "units": [4],
+    "fileUrl": "",
+    "fileType": "external",
+    "sourceTag": "Coming Soon",
+    "highYield": false,
+    "isPlaceholder": true,
+    "description": "Unit IV digital notes coming soon."
+  },
+  {
+    "id": "mp-hw-u1",
+    "title": "Unit I Handwritten Notes — The 8085 Processor",
+    "category": "handwritten-notes",
+    "units": [1],
+    "fileUrl": "https://drive.google.com/file/d/1cxZIVzvCA--KrB1_I6HbQKQ2NOIX7dpK/view?usp=sharing",
+    "fileType": "external",
+    "sourceTag": "Google Drive",
+    "highYield": true,
+    "isPlaceholder": false,
+    "description": "Handwritten notes covering Unit I (8085 microprocessor architecture, instruction set, and interrupts)."
+  },
+  {
+    "id": "mp-hw-u2",
+    "title": "Unit II Handwritten Notes — The 8086 Architecture",
+    "category": "handwritten-notes",
+    "units": [2],
+    "fileUrl": "https://drive.google.com/file/d/1HmRi0pSTATUzA_VrY6L5j66JrKoUftl5/view?usp=sharing",
+    "fileType": "external",
+    "sourceTag": "Google Drive",
+    "highYield": true,
+    "isPlaceholder": false,
+    "description": "Handwritten notes covering Unit II (8086 block diagram, memory segmentation, addressing modes, and pin signals)."
+  },
+  {
+    "id": "mp-hw-u3",
+    "title": "Unit III Handwritten Notes — Instruction Set of 8086",
+    "category": "handwritten-notes",
+    "units": [3],
+    "fileUrl": "",
+    "fileType": "external",
+    "sourceTag": "Coming Soon",
+    "highYield": false,
+    "isPlaceholder": true,
+    "description": "Unit III handwritten notes coming soon."
+  },
+  {
+    "id": "mp-hw-u4",
+    "title": "Unit IV Handwritten Notes — Interfacing Device",
+    "category": "handwritten-notes",
+    "units": [4],
+    "fileUrl": "https://drive.google.com/file/d/1zLn434S311Ce0y2flGbejIjwdQDfkGLh/view?usp=sharing",
+    "fileType": "external",
+    "sourceTag": "Google Drive",
+    "highYield": true,
+    "isPlaceholder": false,
+    "description": "Handwritten notes covering Unit IV (8255 PPI, 8254 timer, 8259A PIC, and 8237 DMA controller)."
+  }
+]

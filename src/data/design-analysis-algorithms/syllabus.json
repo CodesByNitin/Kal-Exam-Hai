@@ -1,0 +1,171 @@
+{
+  "subjectSlug": "design-analysis-algorithms",
+  "subjectName": "Design & Analysis of Algorithms",
+  "courseCode": "PCC-CSE-307-G",
+  "category": "Professional Core Course",
+  "credits": "L:3  T:0  P:0  •  3 Credits",
+  "university": "MDU Rohtak & Affiliated Colleges",
+  "semester": "B.Tech CSE — 5th Semester",
+  "syllabusPdfUrl": "/files/daa/syllabus.pdf",
+  "schemeNote": "Aligned directly to the official MDU PCC-CSE-307G Design and Analysis of Algorithms syllabus PDF (Units 1–4, exam scheme, objectives, books & course outcomes).",
+  "objectives": [
+    "Analyze the asymptotic performance of algorithms.",
+    "Write rigorous correctness proofs for algorithms.",
+    "Demonstrate a familiarity with major algorithms and data structures.",
+    "Apply important algorithmic design paradigms and methods of analysis.",
+    "Synthesize efficient algorithms in common engineering design situations."
+  ],
+  "courseOutcomes": [
+    "To identify and justify correctness of algorithms and to analyse running time of algorithms based on asymptotic analysis.",
+    "To understand when an algorithmic design situation calls for the divide-and-conquer paradigm. Synthesize divide-and-conquer algorithms.",
+    "Describe the greedy paradigm and dynamic-programming paradigm. Explain when an algorithmic design situation calls for it.",
+    "Developing greedy algorithms/dynamic programming algorithms, and analyze it to determine its computational complexity.",
+    "To write the algorithm using Backtracking and Branch and Bound strategy to solve the problems for any given model engineering problem."
+  ],
+  "examPattern": {
+    "duration": "3 Hours",
+    "totalMarks": 100,
+    "theoryMarks": 75,
+    "internalMarks": 25,
+    "totalQuestions": 9,
+    "attemptQuestions": 5,
+    "patternNotes": [
+      "Examiner will set nine questions in total. Question one will be compulsory.",
+      "Question one will have 6 parts of 2.5 marks each from all units.",
+      "Remaining eight questions of 15 marks each to be set by taking two questions from each unit.",
+      "The students have to attempt five questions in total, first being compulsory and selecting one from each unit."
+    ]
+  },
+  "units": [
+    {
+      "unit": 1,
+      "title": "Unit 1: Introduction to Algorithms & Divide and Conquer",
+      "shortTitle": "Asymptotic & D&C",
+      "focusSummary": "Expect asymptotic notation + recurrence analysis paired with Merge Sort / Quick Sort / Strassen's Matrix Multiplication.",
+      "keyDiagrams": ["Big-O, Omega & Theta Curves", "Merge Sort / Quick Sort Recursion Tree", "Disjoint Set Union (Tree)", "Strassen's 7 Multiplications"],
+      "topics": [
+        {
+          "id": "daa-u1-asymp",
+          "title": "Introduction to Algorithms, Performance Analysis (Time & Space Complexity), Asymptotic Notation (Big OH, Omega, Theta) — Best, Average & Worst Case",
+          "highYield": true,
+          "examTip": "Write formal definitions + c/n₀ inequalities + neat curves for O, Ω, and Θ."
+        },
+        {
+          "id": "daa-u1-ds",
+          "title": "Elementary Data Structures (Stacks, Queues, Tree, Graph), Sets and Disjoint Set Union",
+          "highYield": false,
+          "examTip": "Review Union-Find with path compression and union by rank."
+        },
+        {
+          "id": "daa-u1-dc-search-sort",
+          "title": "Divide and Conquer: General Method, Binary Search, Merge Sort, Quick Sort & Other D&C Sorting Algorithms",
+          "highYield": true,
+          "examTip": "Derive best/avg/worst-case time complexity of Merge Sort (Θ(n log n)) and Quick Sort (O(n²) worst)."
+        },
+        {
+          "id": "daa-u1-strassen",
+          "title": "Strassen's Matrix Multiplication Algorithm and Analysis",
+          "highYield": true,
+          "examTip": "Memorize the 7 products (P–V or M1–M7) and show how T(n) = 7T(n/2) + O(n²) yields O(n^2.81)."
+        }
+      ]
+    },
+    {
+      "unit": 2,
+      "title": "Unit 2: Greedy Method & Dynamic Programming",
+      "shortTitle": "Greedy & DP",
+      "focusSummary": "Usually splits neatly into 1 Greedy question (Knapsack / MST / Dijkstra / Job Sequencing) and 1 DP question (OBST / 0/1 Knapsack / TSP).",
+      "keyDiagrams": ["Greedy vs DP Comparison Table", "Kruskal / Prim MST Step Table", "0/1 Knapsack DP Matrix", "OBST Cost Table"],
+      "topics": [
+        {
+          "id": "daa-u2-greedy-knap",
+          "title": "Greedy Method: General Method, Fractional Knapsack Problem & Job Sequencing with Deadlines",
+          "highYield": true,
+          "examTip": "Show full step-by-step profit/weight ratio sorting table — super easy numerical marks."
+        },
+        {
+          "id": "daa-u2-mst-sssp",
+          "title": "Minimum Cost Spanning Trees (Prim's / Kruskal's) & Single Source Shortest Paths (Dijkstra's)",
+          "highYield": true,
+          "examTip": "Trace one worked graph example carefully and state complexity cleanly."
+        },
+        {
+          "id": "daa-u2-dp-obst",
+          "title": "Dynamic Programming: General Method & Optimal Binary Search Trees (OBST)",
+          "highYield": true,
+          "examTip": "Highlight Principle of Optimality, optimal substructure & overlapping subproblems."
+        },
+        {
+          "id": "daa-u2-dp-knap-tsp",
+          "title": "Dynamic Programming: 0/1 Knapsack & Traveling Salesperson Problem (TSP)",
+          "highYield": true,
+          "examTip": "Show recurrence formula clearly + fill the table row-by-row."
+        }
+      ]
+    },
+    {
+      "unit": 3,
+      "title": "Unit 3: Backtracking & Branch and Bound",
+      "shortTitle": "Backtracking & B&B",
+      "focusSummary": "Heavy on state-space tree diagrams! 8-Queen's, Sum of Subsets, Graph Colouring, and Branch & Bound TSP / 0/1 Knapsack are classic picks.",
+      "keyDiagrams": ["4-Queen / 8-Queen State-Space Tree", "Sum of Subsets Tree", "LC Branch & Bound Reduced Cost Matrix (TSP)", "FIFO vs LIFO vs LC B&B"],
+      "topics": [
+        {
+          "id": "daa-u3-bt-queens",
+          "title": "Backtracking: General Method & The 8-Queen's Problem",
+          "highYield": true,
+          "examTip": "Draw bounding function logic (|row1−row2| == |col1−col2|) and a neat 4-Queen state-space tree."
+        },
+        {
+          "id": "daa-u3-bt-subset-color",
+          "title": "Sum of Subsets, Graph Colouring & Hamiltonian Cycles",
+          "highYield": true,
+          "examTip": "Practice Sum of Subsets inclusion/exclusion tree and m-coloring pseudocode."
+        },
+        {
+          "id": "daa-u3-bb",
+          "title": "Branch and Bound: Method, 0/1 Knapsack Problem, Traveling Salesperson Problem & Efficiency Considerations",
+          "highYield": true,
+          "examTip": "Clearly differentiate Backtracking (DFS) vs Branch & Bound (BFS / Least-Cost) with cost-matrix reduction steps."
+        }
+      ]
+    },
+    {
+      "unit": 4,
+      "title": "Unit 4: NP Hard and NP Complete Problems",
+      "shortTitle": "P, NP, NP-Hard & NPC",
+      "focusSummary": "Shortest & purely theoretical unit — perfect for a quick 1-hour revision before the exam! Master the Venn diagram & polynomial reductions.",
+      "keyDiagrams": ["P vs NP vs NP-Complete vs NP-Hard Venn Diagram", "Polynomial-Time Reduction (L1 ≤p L2)", "Satisfiability (SAT) → Clique / Vertex Cover Reduction"],
+      "topics": [
+        {
+          "id": "daa-u4-basics",
+          "title": "Basic Concepts of P, NP, NP-Hard and NP-Complete Problems & Polynomial Reductions",
+          "highYield": true,
+          "examTip": "Draw both P ≠ NP and P = NP Venn diagrams and define deterministic vs non-deterministic algorithms."
+        },
+        {
+          "id": "daa-u4-cook",
+          "title": "Cook's Theorem",
+          "highYield": true,
+          "examTip": "Explain why Circuit-SAT / 3-SAT is the first NP-Complete problem (every problem in NP reduces to SAT)."
+        },
+        {
+          "id": "daa-u4-graph-sched",
+          "title": "NP-Hard Graph Problems, NP-Hard Scheduling Problems, NP-Hard Code Generation Problems & Simplified NP-Hard Problems",
+          "highYield": true,
+          "examTip": "Keep crisp bullet summaries for Clique, Vertex Cover, TSP decision, Flow-shop scheduling & Expression DAG code gen."
+        }
+      ]
+    }
+  ],
+  "referenceBooks": [
+    { "title": "Fundamental of Computer Algorithms (Text Book)", "author": "Ellis Horowitz and Sartaj Sahni, 1978", "publisher": "Galgotia Publication" },
+    { "title": "Introduction to Algorithms (Text Book)", "author": "Thomas H. Cormen, Charles E. Leiserson and Ronald L. Rivest, 1990", "publisher": "TMH" },
+    { "title": "The Design and Analysis of Computer Algorithm", "author": "Aho A.V., Hopcroft J.E., 1974", "publisher": "Addison Wesley" },
+    { "title": "Algorithms — The Construction, Proof and Analysis of Programs", "author": "Berlion, P. Bizard, P., 1986", "publisher": "John Wiley & Sons" },
+    { "title": "Writing Efficient Programs", "author": "Bentley, J.L.", "publisher": "PHI" },
+    { "title": "Introduction to Design and Analysis of Algorithm", "author": "Goodman, S.E. & Hedetnieni, 1997", "publisher": "MGH" },
+    { "title": "Introduction to Computer Science — An Algorithms Approach", "author": "Jean Paul Trembley, Richard B. Bunt, 2002", "publisher": "T.M.H." },
+    { "title": "Fundamentals of Algorithms: The Art of Computer Programming", "author": "Knuth, D.E., 1985", "publisher": "Naresh Publication" }
+  ]
+}

@@ -1,0 +1,27 @@
+[
+  {
+    "id": "daa-vid-oneshot",
+    "title": "Complete DAA Design and Analysis of Algorithm in one shot | Semester Exam | Hindi",
+    "channel": "KnowledgeGATE by Sanchit Sir",
+    "youtubeId": "z6DY_YSdyww",
+    "units": ["all"],
+    "duration": "~9h 23m",
+    "language": "Hindi",
+    "highYield": true,
+    "isPlaceholder": false,
+    "description": "Complete semester-exam one-shot covering asymptotic notation, recurrences, Divide & Conquer, Greedy, Dynamic Programming, Backtracking, Branch & Bound, and NP-Completeness."
+  },
+  {
+    "id": "daa-vid-playlist",
+    "title": "Design and Analysis of Algorithms (Complete Playlist)",
+    "channel": "Gate Smashers",
+    "youtubeId": "u8JZ9gU5o4g",
+    "playlistId": "PLxCzCOWd7aiHcmS4i14bI0VrMbZTUvlTa",
+    "units": ["all"],
+    "duration": "Full Playlist",
+    "language": "Hindi",
+    "highYield": true,
+    "isPlaceholder": false,
+    "description": "Topic-by-topic playlist for revising individual algorithms, numericals, and proofs quickly."
+  }
+]

@@ -8,10 +8,12 @@ import type { StudyResource } from "@/types/study";
 
 export default function PdfViewerModal({
   resource,
+  subjectContext,
   onClose,
   onOpenExternal,
 }: {
   resource: StudyResource | null;
+  subjectContext?: string;
   onClose: () => void;
   onOpenExternal?: (resource: StudyResource) => void;
 }) {
@@ -64,7 +66,7 @@ export default function PdfViewerModal({
               onClick={() => {
                 onClose();
                 openDrawer({
-                  subjectContext: "PEC-CSE-311-G Software Engineering",
+                  subjectContext: subjectContext || "MDU B.Tech CSE 5th Sem",
                   unitContext: resource.units.includes("all")
                     ? "Full Syllabus"
                     : `Unit ${resource.units.join(", ")}`,
@@ -84,7 +86,9 @@ export default function PdfViewerModal({
                 className="ink-btn-primary px-2.5 py-1.5 text-xs font-semibold"
               >
                 <ExternalLink className="h-3.5 w-3.5" />
-                Open Google Doc
+                {resource.sourceTag?.toLowerCase().includes("drive")
+                  ? "Open Google Drive"
+                  : "Open Google Doc"}
               </button>
             ) : hasFile ? (
               <>

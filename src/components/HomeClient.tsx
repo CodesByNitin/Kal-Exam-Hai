@@ -155,8 +155,8 @@ export default function HomeClient() {
                 5th Semester Core &amp; Elective Subjects
               </h2>
               <p className="text-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
-                Software Engineering vault is live now. All 6 subjects work directly with
-                the Gemini Study Tutor.
+                All 6 subject vaults are now live with official MDU syllabus PDFs, notes,
+                and curated lectures — plus Gemini Study Tutor support.
               </p>
             </div>
             <span className="font-mono text-xs font-medium tabular-nums text-light-on-surface-variant dark:text-dark-on-surface-variant">

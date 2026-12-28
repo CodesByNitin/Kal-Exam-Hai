@@ -71,6 +71,7 @@ export interface SubjectSyllabus {
   credits?: string;
   university: string;
   semester: string;
+  syllabusPdfUrl?: string;
   schemeNote: string;
   objectives?: string[];
   courseOutcomes?: string[];

@@ -16,6 +16,7 @@ import {
 } from "lucide-react";
 import { useAi } from "@/components/ai/AiContext";
 import { SUBJECTS } from "@/data/subjects";
+import { playLockInAudioOnce } from "@/lib/lockInAudio";
 import type { DatesheetData } from "@/types/study";
 
 type ScopeFilter = "all" | "mine" | "cse";
@@ -242,13 +243,32 @@ export default function DatesheetClient({ data }: { data: DatesheetData }) {
                 </div>
 
                 <div className="no-print mt-4 flex items-center gap-2 border-t border-subtle-border pt-3 dark:border-dark-outline-variant">
-                  {isSe ? (
-                    <Link
-                      href="/subjects/software-engineering"
-                      className="ink-btn-primary flex-1 py-1.5 text-xs font-semibold"
-                    >
-                      Open SE Vault <ArrowRight className="h-3.5 w-3.5" />
-                    </Link>
+                  {exam.subjectSlug ? (
+                    <>
+                      <Link
+                        href={`/subjects/${exam.subjectSlug}`}
+                        onClick={playLockInAudioOnce}
+                        className="ink-btn-primary flex-1 py-1.5 text-xs font-semibold"
+                      >
+                        Open {exam.shortTag ?? "Subject"} Vault{" "}
+                        <ArrowRight className="h-3.5 w-3.5" />
+                      </Link>
+                      <button
+                        type="button"
+                        onClick={() =>
+                          openDrawer({
+                            subjectContext: `${exam.syllCode} ${exam.subject}`,
+                            prompt: `Create a high-yield ${
+                              gap ?? 3
+                            }-day cram plan for MDU ${exam.subject} (${exam.syllCode}) exam on ${exam.date}.`,
+                          })
+                        }
+                        title="AI Study Plan"
+                        className="ink-btn-secondary px-2.5 py-1.5 text-xs font-semibold"
+                      >
+                        <Sparkles className="h-3.5 w-3.5 text-light-tertiary dark:text-dark-tertiary" />
+                      </button>
+                    </>
                   ) : (
                     <button
                       type="button"

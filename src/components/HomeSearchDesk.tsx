@@ -17,9 +17,8 @@ import {
   Sparkles,
   X,
 } from "lucide-react";
-import resourcesJson from "@/data/software-engineering/resources.json";
-import videosJson from "@/data/software-engineering/videos.json";
-import syllabusJson from "@/data/software-engineering/syllabus.json";
+import { getAllLiveBundles } from "@/data";
+import { getSubjectBySlug } from "@/data/subjects";
 import pyqsJson from "@/data/software-engineering/pyqs.json";
 import datesheetJson from "@/data/datesheet.json";
 import NotesDisclaimerModal, {
@@ -30,7 +29,6 @@ import { useAi } from "@/components/ai/AiContext";
 import type {
   DatesheetData,
   StudyResource,
-  SubjectSyllabus,
   VideoResource,
 } from "@/types/study";
 import type { PyqPaper } from "@/components/PyqViewerClient";
@@ -56,15 +54,21 @@ const FILTER_CHIPS: { id: FilterChip; label: string }[] = [
   { id: "datesheet", label: "Datesheet" },
 ];
 
-const LIVE_RESOURCES = (resourcesJson as StudyResource[]).filter(
-  (r) => !r.isPlaceholder
-);
-const LIVE_VIDEOS = (videosJson as VideoResource[]).filter(
-  (v) => !v.isPlaceholder
-);
-const SYLLABUS = syllabusJson as SubjectSyllabus;
-const PYQ_PAPERS = pyqsJson as PyqPaper[];
-const DATESHEET = datesheetJson as DatesheetData;
+interface IndexedResource {
+  res: StudyResource;
+  subjectSlug: string;
+  subjectShort: string;
+  subjectName: string;
+  courseCode: string;
+}
+
+interface IndexedVideo {
+  vid: VideoResource;
+  subjectSlug: string;
+  subjectShort: string;
+  subjectName: string;
+  courseCode: string;
+}
 
 interface FlatTopic {
   id: string;
@@ -73,6 +77,10 @@ interface FlatTopic {
   highYield?: boolean;
   askCount?: number;
   examTip?: string;
+  subjectSlug: string;
+  subjectShort: string;
+  subjectName: string;
+  courseCode: string;
 }
 
 interface FlatPyqQuestion {
@@ -86,16 +94,57 @@ interface FlatPyqQuestion {
   marks: string;
 }
 
-const ALL_TOPICS: FlatTopic[] = SYLLABUS.units.flatMap((u) =>
-  u.topics.map((t) => ({
-    id: t.id,
-    unit: u.unit,
-    title: t.title,
-    highYield: t.highYield,
-    askCount: t.askCount,
-    examTip: t.examTip,
-  }))
-);
+const ALL_BUNDLES = getAllLiveBundles();
+
+const LIVE_RESOURCES: IndexedResource[] = ALL_BUNDLES.flatMap(({ slug, bundle }) => {
+  const meta = getSubjectBySlug(slug);
+  const subjectShort = meta?.shortName ?? bundle.syllabus.subjectName;
+  return bundle.resources
+    .filter((r) => !r.isPlaceholder)
+    .map((res) => ({
+      res,
+      subjectSlug: slug,
+      subjectShort,
+      subjectName: bundle.syllabus.subjectName,
+      courseCode: bundle.syllabus.courseCode,
+    }));
+});
+
+const LIVE_VIDEOS: IndexedVideo[] = ALL_BUNDLES.flatMap(({ slug, bundle }) => {
+  const meta = getSubjectBySlug(slug);
+  const subjectShort = meta?.shortName ?? bundle.syllabus.subjectName;
+  return bundle.videos
+    .filter((v) => !v.isPlaceholder)
+    .map((vid) => ({
+      vid,
+      subjectSlug: slug,
+      subjectShort,
+      subjectName: bundle.syllabus.subjectName,
+      courseCode: bundle.syllabus.courseCode,
+    }));
+});
+
+const ALL_TOPICS: FlatTopic[] = ALL_BUNDLES.flatMap(({ slug, bundle }) => {
+  const meta = getSubjectBySlug(slug);
+  const subjectShort = meta?.shortName ?? bundle.syllabus.subjectName;
+  return bundle.syllabus.units.flatMap((u) =>
+    u.topics.map((t) => ({
+      id: `${slug}-${t.id}`,
+      unit: u.unit,
+      title: t.title,
+      highYield: t.highYield,
+      askCount: t.askCount,
+      examTip: t.examTip,
+      subjectSlug: slug,
+      subjectShort,
+      subjectName: bundle.syllabus.subjectName,
+      courseCode: bundle.syllabus.courseCode,
+    }))
+  );
+});
+
+const PYQ_PAPERS = pyqsJson as PyqPaper[];
+const DATESHEET = datesheetJson as DatesheetData;
 
 const ALL_PYQ_QUESTIONS: FlatPyqQuestion[] = PYQ_PAPERS.flatMap((paper) =>
   paper.sections.flatMap((sec) =>
@@ -176,33 +225,37 @@ export default function HomeSearchDesk({
     if (!isActive || activeChip === "videos" || activeChip === "datesheet") {
       return [];
     }
-    return LIVE_RESOURCES.filter((res) => {
+    return LIVE_RESOURCES.filter(({ res, subjectShort, subjectName, courseCode }) => {
       if (activeChip !== "all" && res.category !== activeChip) return false;
       if (!q) return true;
-      const hay = `${res.title} ${res.description ?? ""} ${res.sourceTag ?? ""} ${res.category} ${res.year ?? ""}`.toLowerCase();
+      const hay = `${subjectShort} ${subjectName} ${courseCode} ${res.title} ${res.description ?? ""} ${res.sourceTag ?? ""} ${res.category} ${res.year ?? ""}`.toLowerCase();
       return hay.includes(q);
-    });
+    }).slice(0, 12);
   }, [isActive, activeChip, q]);
 
   const matchedVideos = useMemo(() => {
     if (!isActive || (activeChip !== "all" && activeChip !== "videos")) {
       return [];
     }
-    return LIVE_VIDEOS.filter((vid) => {
+    return LIVE_VIDEOS.filter(({ vid, subjectShort, subjectName, courseCode }) => {
       if (!q) return true;
-      const hay = `${vid.title} ${vid.channel} ${vid.description ?? ""} ${vid.language} youtube one shot playlist`.toLowerCase();
+      const hay = `${subjectShort} ${subjectName} ${courseCode} ${vid.title} ${vid.channel} ${vid.description ?? ""} ${vid.language} youtube one shot playlist`.toLowerCase();
       return hay.includes(q);
-    });
+    }).slice(0, 10);
   }, [isActive, activeChip, q]);
 
   const matchedTopics = useMemo(() => {
     if (!isActive || (activeChip !== "all" && activeChip !== "syllabus")) {
       return [];
     }
-    if (!q && activeChip === "syllabus") return ALL_TOPICS.filter((t) => t.highYield).slice(0, 6);
+    if (!q && activeChip === "syllabus") {
+      return ALL_TOPICS.filter((t) => (t.askCount ?? 0) > 0 || t.highYield).slice(0, 6);
+    }
     if (!q) return [];
     return ALL_TOPICS.filter((t) =>
-      `${t.title} unit ${t.unit} ${t.examTip ?? ""}`.toLowerCase().includes(q)
+      `${t.subjectShort} ${t.subjectName} ${t.courseCode} ${t.title} unit ${t.unit} ${t.examTip ?? ""}`
+        .toLowerCase()
+        .includes(q)
     ).slice(0, 8);
   }, [isActive, activeChip, q]);
 
@@ -318,12 +371,12 @@ export default function HomeSearchDesk({
               </span>
               {activeChip !== "all" &&
                 activeChip !== "datesheet" && (
-                  <Link
-                    href="/subjects/software-engineering"
+                  <a
+                    href="#subjects"
                     className="inline-flex items-center gap-1 font-mono text-[11px] font-semibold text-light-primary hover:underline dark:text-dark-primary"
                   >
-                    Open full SE Vault <ArrowRight className="h-3 w-3" />
-                  </Link>
+                    Browse all 6 vaults <ArrowRight className="h-3 w-3" />
+                  </a>
                 )}
             </div>
 
@@ -339,7 +392,7 @@ export default function HomeSearchDesk({
               </div>
             ) : totalResults === 0 ? (
               <p className="text-xs text-light-on-surface-variant dark:text-dark-on-surface-variant">
-                No uploaded SE resources match yet — see matching subject cards below.
+                No uploaded resources match that filter — see matching subject cards below.
               </p>
             ) : (
               <div className="space-y-4">
@@ -350,7 +403,7 @@ export default function HomeSearchDesk({
                       Notes, PDFs &amp; Papers ({matchedResources.length})
                     </div>
                     <div className="grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
-                      {matchedResources.map((res) => {
+                      {matchedResources.map(({ res, subjectShort }) => {
                         const Icon = getResourceIcon(res.category);
                         const isExternal = res.fileType === "external";
                         const href = res.viewerPath || res.fileUrl;
@@ -366,7 +419,10 @@ export default function HomeSearchDesk({
                               <div className="line-clamp-2 text-xs font-semibold text-light-on-surface dark:text-dark-on-surface">
                                 {res.title}
                               </div>
-                              <div className="mt-1 flex items-center gap-1.5 font-mono text-[10px] text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                              <div className="mt-1 flex flex-wrap items-center gap-1.5 font-mono text-[10px] text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                                <span className="rounded-sm bg-light-surface-variant px-1 py-0.5 font-semibold text-light-primary dark:bg-dark-surface-variant dark:text-dark-primary">
+                                  {subjectShort}
+                                </span>
                                 <span>{res.sourceTag || res.category}</span>
                                 <ExternalLink className="h-2.5 w-2.5" />
                               </div>
@@ -386,6 +442,9 @@ export default function HomeSearchDesk({
                                 {res.title}
                               </div>
                               <div className="mt-1 flex flex-wrap items-center gap-1.5 font-mono text-[10px] text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                                <span className="rounded-sm bg-light-surface-variant px-1 py-0.5 font-semibold text-light-primary dark:bg-dark-surface-variant dark:text-dark-primary">
+                                  {subjectShort}
+                                </span>
                                 <span>{res.sourceTag || res.category}</span>
                                 {res.sizeLabel && <span>• {res.sizeLabel}</span>}
                               </div>
@@ -404,7 +463,7 @@ export default function HomeSearchDesk({
                       YouTube One-Shots &amp; Playlists ({matchedVideos.length})
                     </div>
                     <div className="grid gap-2 sm:grid-cols-2">
-                      {matchedVideos.map((vid) => {
+                      {matchedVideos.map(({ vid, subjectShort }) => {
                         const url = vid.playlistId
                           ? `https://www.youtube.com/playlist?list=${vid.playlistId}`
                           : `https://www.youtube.com/watch?v=${vid.youtubeId}`;
@@ -421,8 +480,13 @@ export default function HomeSearchDesk({
                               <div className="line-clamp-2 text-xs font-semibold text-light-on-surface dark:text-dark-on-surface">
                                 {vid.title}
                               </div>
-                              <div className="mt-1 font-mono text-[10px] text-light-on-surface-variant dark:text-dark-on-surface-variant">
-                                {vid.channel} • {vid.duration}
+                              <div className="mt-1 flex flex-wrap items-center gap-1.5 font-mono text-[10px] text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                                <span className="rounded-sm bg-light-surface-variant px-1 py-0.5 font-semibold text-light-primary dark:bg-dark-surface-variant dark:text-dark-primary">
+                                  {subjectShort}
+                                </span>
+                                <span>
+                                  {vid.channel} • {vid.duration}
+                                </span>
                               </div>
                             </div>
                           </a>
@@ -497,7 +561,7 @@ export default function HomeSearchDesk({
                     <div className="font-mono text-[11px] font-semibold uppercase tracking-wide text-light-on-surface-variant dark:text-dark-on-surface-variant">
                       {q
                         ? `Matching Syllabus Topics (${matchedTopics.length})`
-                        : "Top Repeated SE Topics (Must Do)"}
+                        : "Top High-Yield Topics Across 5th Sem"}
                     </div>
                     <div className="grid gap-2 sm:grid-cols-2">
                       {matchedTopics.map((topic) => (
@@ -506,15 +570,18 @@ export default function HomeSearchDesk({
                           type="button"
                           onClick={() =>
                             openDrawer({
-                              subjectContext: "PEC-CSE-311-G Software Engineering",
+                              subjectContext: `${topic.courseCode} ${topic.subjectName}`,
                               unitContext: `Unit ${topic.unit}`,
-                              prompt: `Teach me "${topic.title}" in MDU Software Engineering exam style (headings, bullets, diagram/table, and 2-line Q1 summary).`,
+                              prompt: `Teach me "${topic.title}" in MDU ${topic.subjectName} exam style (headings, bullets, diagram/table, and 2-line Q1 summary).`,
                               openSidebar: true,
                             })
                           }
                           className="flex flex-col items-start gap-1 rounded border border-ink-border/40 bg-light-surface-container-low p-3 text-left transition-colors hover:border-ink-border dark:border-dark-outline-variant dark:bg-dark-surface-container-low dark:hover:border-dark-outline"
                         >
                           <div className="flex flex-wrap items-center gap-1.5 font-mono text-[10px]">
+                            <span className="rounded-sm bg-light-surface-variant px-1 py-0.5 font-semibold text-light-primary dark:bg-dark-surface-variant dark:text-dark-primary">
+                              {topic.subjectShort}
+                            </span>
                             <span className="font-semibold text-light-primary dark:text-dark-primary">
                               Unit {topic.unit}
                             </span>

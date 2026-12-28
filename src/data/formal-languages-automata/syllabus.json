@@ -1,0 +1,149 @@
+{
+  "subjectSlug": "formal-languages-automata",
+  "subjectName": "Formal Languages & Automata",
+  "courseCode": "PCC-CSE-305-G",
+  "category": "Professional Core Course",
+  "credits": "L:3  T:0  P:0  •  3 Credits",
+  "university": "MDU Rohtak & Affiliated Colleges",
+  "semester": "B.Tech CSE — 5th Semester",
+  "syllabusPdfUrl": "/files/fla/syllabus.pdf",
+  "schemeNote": "Aligned directly to the official MDU PCC-CSE-305G Formal Languages & Automata syllabus PDF (Units 1–4, exam scheme, objectives, books & course outcomes).",
+  "objectives": [
+    "To understand basic concepts of formal languages and automata theory.",
+    "To study the types of Automata i.e. NFA, DFA, NFA with ε-transition and their interconversion methods and importance.",
+    "To study formal languages of different kinds, such as regular and context-free languages. Understand the concept of grammar and its types. Removal of ambiguity and reduced form and Normal forms of grammar.",
+    "To develop the concepts and design of higher-level automata to accept the language not accepted by finite automata such as PDA & Turing machine.",
+    "To study the various properties of Turing machine and their designing."
+  ],
+  "courseOutcomes": [
+    "To use basic concepts of formal languages of finite automata techniques.",
+    "To design Finite Automata for different Regular Expressions and Languages.",
+    "To construct context free grammar for various languages.",
+    "To solve various problems of applying normal form techniques, push down automata and Turing Machines."
+  ],
+  "examPattern": {
+    "duration": "3 Hours",
+    "totalMarks": 100,
+    "theoryMarks": 75,
+    "internalMarks": 25,
+    "totalQuestions": 9,
+    "attemptQuestions": 5,
+    "patternNotes": [
+      "Examiner will set nine questions in total. Question one will be compulsory.",
+      "Question one will have 6 parts of 2.5 marks each from all units.",
+      "Remaining eight questions of 15 marks each to be set by taking two questions from each unit.",
+      "The students have to attempt five questions in total, first being compulsory and selecting one from each unit."
+    ]
+  },
+  "units": [
+    {
+      "unit": 1,
+      "title": "Unit 1: Finite Automata & Introduction to Machines",
+      "shortTitle": "DFA, NFA & Mealy/Moore",
+      "focusSummary": "Pure scoring numerical/conversion unit: NFA→DFA subset construction, DFA minimization, ε-NFA conversion, and Mealy ↔ Moore equivalence.",
+      "keyDiagrams": ["DFA vs NFA State Transition Tables", "DFA Minimization (Partitioning)", "Mealy vs Moore Block Diagrams"],
+      "topics": [
+        {
+          "id": "fla-u1-basics",
+          "title": "Introduction: Set, Power Set, Super Set, Alphabet, Languages & Grammars, Productions and Derivation",
+          "highYield": false,
+          "examTip": "Quick definitions for Q1 2.5-mark short questions (Σ*, Σ+, ε, strings)."
+        },
+        {
+          "id": "fla-u1-dfa-nfa",
+          "title": "DFA, NDFA, Equivalence of DFA & NDFA, Conversion of NFA to DFA, Minimization & ε-NFA",
+          "highYield": true,
+          "examTip": "Practice 1 NFA→DFA, 1 ε-NFA→DFA, and 1 Myhill-Nerode / partition minimization table."
+        },
+        {
+          "id": "fla-u1-mealy-moore",
+          "title": "Properties & Limitations of Finite Automata, Mealy and Moore Machines & Equivalence",
+          "highYield": true,
+          "examTip": "Guaranteed favorite! Show clean state-transition conversion tables for both directions."
+        }
+      ]
+    },
+    {
+      "unit": 2,
+      "title": "Unit 2: Regular Expressions & Properties of Regular Languages",
+      "shortTitle": "Arden's, RE & Pumping Lemma",
+      "focusSummary": "Super compact unit! Master Arden's theorem proof + FA→RE conversion, RE→ε-NFA (Thompson's), and Pumping Lemma contradiction proofs.",
+      "keyDiagrams": ["Thompson's Construction Blocks (Union, Concat, Star)", "Arden's Equation Elimination Flow", "Pumping Lemma (xyz decomposition)"],
+      "topics": [
+        {
+          "id": "fla-u2-arden-re",
+          "title": "Regular Expression: State & Prove Arden's Method, Recursive Definition, RE ↔ Finite Automata Conversion",
+          "highYield": true,
+          "examTip": "State R = Q + RP ⇒ R = QP* with full proof + solve one 3-state state diagram."
+        },
+        {
+          "id": "fla-u2-pumping",
+          "title": "Properties of Regular Languages, Pumping Lemma for Regular Sets/Languages & Applications",
+          "highYield": true,
+          "examTip": "Practice proving L = {a^n b^n | n ≥ 1} and {a^(p) | p prime} are not regular."
+        }
+      ]
+    },
+    {
+      "unit": 3,
+      "title": "Unit 3: Grammars & Pushdown Automata (PDA)",
+      "shortTitle": "CFG, CNF/GNF & PDA",
+      "focusSummary": "Two guaranteed picks: Grammar simplification (useless/null/unit) + CNF/GNF conversion, and designing a PDA (transition table/diagram) or PDA↔CFG.",
+      "keyDiagrams": ["Chomsky Hierarchy Concentric Diagram", "Leftmost/Rightmost Derivation Trees", "PDA Architecture (Stack + Finite Control)"],
+      "topics": [
+        {
+          "id": "fla-u3-chomsky-cfg",
+          "title": "Chomsky Hierarchy of Languages, Context-Free Grammar, Derivation/Parse Tree & Ambiguity Removal",
+          "highYield": true,
+          "examTip": "Draw the 4-type Chomsky table (Type 0–3, Grammar, Automaton, Language)."
+        },
+        {
+          "id": "fla-u3-normal-forms",
+          "title": "Reduced Forms (Removal of Useless Symbols, Null & Unit Productions), CNF & GNF",
+          "highYield": true,
+          "examTip": "Always remove in order: ε-productions → unit productions → useless symbols → convert to CNF/GNF."
+        },
+        {
+          "id": "fla-u3-pda",
+          "title": "Pushdown Automata: DPDA vs NPDA, Design of PDA (Table, Diagram, String Acceptance) & Equivalence with CFG",
+          "highYield": true,
+          "examTip": "Master the PDA for L = {a^n b^n} and palindrome {wcw^R}."
+        }
+      ]
+    },
+    {
+      "unit": 4,
+      "title": "Unit 4: Turing Machines & Undecidability",
+      "shortTitle": "Turing Machines & Rice's",
+      "focusSummary": "Master TM design for a^n b^n c^n / palindromes, variants of TM, Halting problem, PCP, LBA, Church-Turing thesis, and Rice's theorem.",
+      "keyDiagrams": ["Turing Machine Tape & Read/Write Head", "TM State Diagram for {a^n b^n c^n}", "Reduction Diagram (A ≤m B)"],
+      "topics": [
+        {
+          "id": "fla-u4-tm",
+          "title": "Turing Machines: Basic Model, DTM vs NTM Equivalence, Design (Table, Diagram, Acceptance) & Variants",
+          "highYield": true,
+          "examTip": "Memorize the 7-tuple TM definition and trace {a^n b^n c^n} step by step."
+        },
+        {
+          "id": "fla-u4-halting-pcp",
+          "title": "Halting Problem of TM, PCP Problem, Linear Bounded Automata (LBA) & TMs as Enumerators",
+          "highYield": true,
+          "examTip": "Show the contradiction proof of the Halting Problem cleanly + LBA corresponds to CSG (Type 1)."
+        },
+        {
+          "id": "fla-u4-undecidability",
+          "title": "Undecidability: Church-Turing Thesis, Universal TM, Universal & Diagonalization Languages, Reduction & Rice's Theorem",
+          "highYield": true,
+          "examTip": "Keep crisp exam definitions for recursive vs recursively enumerable languages + Rice's theorem statement."
+        }
+      ]
+    }
+  ],
+  "referenceBooks": [
+    { "title": "Introduction to Automata Theory, Languages, and Computation (3rd Edition, Suggested Book)", "author": "John E. Hopcroft, Rajeev Motwani, Jeffrey D. Ullman", "publisher": "Pearson Education" },
+    { "title": "Introduction to the Theory of Computation (3rd Edition, Suggested Book)", "author": "Michael Sipser", "publisher": "Cengage Learning" },
+    { "title": "Theory of Computer Science — Automata, Languages and Computation (2nd Edition)", "author": "K. L. P. Mishra, N. Chandrashekaran, 2003", "publisher": "Prentice Hall of India" },
+    { "title": "Fundamentals of the Theory of Computation: Principles and Practice", "author": "Raymond Greenlaw, H. James Hoover, 1998", "publisher": "Morgan Kaufmann" },
+    { "title": "Introduction to Languages and Automata Theory (3rd Edition)", "author": "John C. Martin, 2007", "publisher": "Tata McGraw-Hill" }
+  ]
+}

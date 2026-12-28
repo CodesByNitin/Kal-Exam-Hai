@@ -1,0 +1,160 @@
+{
+  "subjectSlug": "computer-networks",
+  "subjectName": "Computer Networks",
+  "courseCode": "PCC-CSE-303-G",
+  "category": "Professional Core Course",
+  "credits": "L:3  T:0  P:0  •  3 Credits",
+  "university": "MDU Rohtak & Affiliated Colleges",
+  "semester": "B.Tech CSE — 5th Semester",
+  "syllabusPdfUrl": "/files/cn/syllabus.pdf",
+  "schemeNote": "Aligned directly to the official MDU PCC-CSE-303G Computer Networks syllabus PDF (Units 1–4, exam scheme, objectives, books & course outcomes).",
+  "objectives": [
+    "To develop an understanding of modern network architectures from a design and performance perspective.",
+    "To introduce the student to the major concepts involved in wide-area networks (WANs), local area networks (LANs) and Wireless LANs (WLANs).",
+    "To provide an opportunity to do Network programming.",
+    "To provide a WLAN measurement idea."
+  ],
+  "courseOutcomes": [
+    "Explain the functions of the different layer of the OSI Protocol.",
+    "Draw the functional block diagram of wide-area networks (WANs), local area networks (LANs) and Wireless LANs (WLANs) and describe the function of each.",
+    "Identify and connect various connecting components of a computer network.",
+    "Configure DNS DDNS, TELNET, EMAIL, File Transfer Protocol (FTP), WWW, HTTP, SNMP, Bluetooth, Firewalls using open source available software and tools."
+  ],
+  "examPattern": {
+    "duration": "3 Hours",
+    "totalMarks": 100,
+    "theoryMarks": 75,
+    "internalMarks": 25,
+    "totalQuestions": 9,
+    "attemptQuestions": 5,
+    "patternNotes": [
+      "Examiner will set nine questions in total. Question one will be compulsory.",
+      "Question one will have 6 parts of 2.5 marks each from all units.",
+      "Remaining eight questions of 15 marks each to be set by taking two questions from each unit.",
+      "The students have to attempt five questions in total, first being compulsory and selecting one from each unit."
+    ]
+  },
+  "units": [
+    {
+      "unit": 1,
+      "title": "Unit 1: Introduction, Network Models, Physical & Data Link Layer",
+      "shortTitle": "OSI, Physical & DLL",
+      "focusSummary": "Classic Unit 1 combo: OSI vs TCP/IP layer diagram + switching/transmission media + Stop-and-Wait / Go-Back-N / Selective Repeat ARQ.",
+      "keyDiagrams": ["OSI 7-Layer vs TCP/IP Model", "Circuit vs Packet Switching", "Stop-and-Wait / GBN / SR ARQ Timelines", "Network Topologies"],
+      "topics": [
+        {
+          "id": "cn-u1-intro",
+          "title": "Introduction: Data Communication, Components, Historical Development, Distributed Processing & Internet",
+          "highYield": false,
+          "examTip": "Draw the 5 data communication components (Sender, Receiver, Message, Medium, Protocol)."
+        },
+        {
+          "id": "cn-u1-models",
+          "title": "Network Models: OSI Model and TCP/IP Model",
+          "highYield": true,
+          "examTip": "Memorize all 7 OSI layers with exact functions + side-by-side comparison with TCP/IP."
+        },
+        {
+          "id": "cn-u1-physical",
+          "title": "Physical Layer: Functions, Data Representation, Transmission Modes, Modulation, Multiplexing, Circuit & Packet Switching, Transmission Media, Topologies & Services",
+          "highYield": true,
+          "examTip": "Prepare FDM/TDM/WDM + Circuit vs Packet switching comparison table + Guided vs Unguided media."
+        },
+        {
+          "id": "cn-u1-dll",
+          "title": "Data Link Layer: Functions, Services, MAC Addressing, Framing, Stop and Wait, Go-Back-N ARQ, Selective Repeat ARQ & Sliding Window Protocol",
+          "highYield": true,
+          "examTip": "Practice window-size formulas (GBN: 2^m − 1; SR: 2^(m−1)) and efficiency comparison."
+        }
+      ]
+    },
+    {
+      "unit": 2,
+      "title": "Unit 2: MAC, Network Layer & Network Devices",
+      "shortTitle": "MAC, IPv4/IPv6 & Devices",
+      "focusSummary": "Expect 1 subnetting/IPv4 addressing/ARP/IPv6 question and 1 MAC protocols (CSMA/CD, ALOHA) or Network Devices question.",
+      "keyDiagrams": ["IPv4 Classful Ranges & Header Format", "ALOHA / CSMA/CD Flow", "ARP Request/Reply", "Repeater / Hub / Switch / Router Layers"],
+      "topics": [
+        {
+          "id": "cn-u2-mac",
+          "title": "Medium Access Control: MAC Functions, Random Access (ALOHA, CSMA/CD, CSMA/CA), Controlled Access & Channelization Protocols",
+          "highYield": true,
+          "examTip": "Compare Pure ALOHA (18.4%) vs Slotted ALOHA (36.8%) and FDMA/TDMA/CDMA."
+        },
+        {
+          "id": "cn-u2-ip",
+          "title": "Network Layer: Functions, Logical Addressing, IPv4 Classful & Classless (CIDR) Addressing, Subnetting, NAT, IPv4, ICMPv4, ARP, RARP, BOOTP, IPv6 & DHCP",
+          "highYield": true,
+          "examTip": "Master 2 subnetting numericals + IPv4 vs IPv6 header differences + ARP vs RARP."
+        },
+        {
+          "id": "cn-u2-devices",
+          "title": "Network Devices: Repeater, Hub, Switch, Router and Gateway",
+          "highYield": true,
+          "examTip": "Map each device to its OSI layer, collision domain, and broadcast domain."
+        }
+      ]
+    },
+    {
+      "unit": 3,
+      "title": "Unit 3: Routing Algorithms, Transport & Application Layer",
+      "shortTitle": "Routing, TCP/UDP & App",
+      "focusSummary": "Heavyweight unit! Distance Vector vs Link State routing, TCP 3-way handshake & UDP vs TCP, plus DNS/HTTP/FTP/SMTP/SNMP.",
+      "keyDiagrams": ["TCP 3-Way Handshake & Termination", "Distance Vector vs Link State", "DNS Resolution Flow", "TCP & UDP Header Formats"],
+      "topics": [
+        {
+          "id": "cn-u3-routing",
+          "title": "Routing Algorithms: Shortest Path (Dijkstra), Flooding, Hierarchical Routing, Link State and Distance Vector Routing",
+          "highYield": true,
+          "examTip": "Compare DVR (Bellman-Ford, count-to-infinity) vs LSR (Dijkstra, flooding LSPs)."
+        },
+        {
+          "id": "cn-u3-transport",
+          "title": "Transport Layer: Process-to-Process Communication, UDP, TCP & TCP Connection Management",
+          "highYield": true,
+          "examTip": "Draw TCP 3-way handshake (SYN, SYN-ACK, ACK) + 4-way FIN teardown + TCP vs UDP table."
+        },
+        {
+          "id": "cn-u3-app",
+          "title": "Application Layer: Domain Name Space (DNS), EMAIL, File Transfer Protocol (FTP), HTTP & SNMP",
+          "highYield": true,
+          "examTip": "Note default ports (DNS 53, HTTP 80, FTP 20/21, SMTP 25, SNMP 161/162)."
+        }
+      ]
+    },
+    {
+      "unit": 4,
+      "title": "Unit 4: Congestion Control, QoS, LAN/WAN & Network Security",
+      "shortTitle": "QoS, LAN/WAN & Security",
+      "focusSummary": "Very clean scoring unit: Leaky Bucket vs Token Bucket, Ethernet/ATM/SONET basics, and Firewalls + Symmetric vs Asymmetric Cryptography.",
+      "keyDiagrams": ["Leaky Bucket vs Token Bucket", "Firewall Architecture", "Symmetric vs Asymmetric Encryption", "Ethernet Frame Format"],
+      "topics": [
+        {
+          "id": "cn-u4-qos",
+          "title": "Congestion Control, Quality of Service (QoS) & QoS Improving Techniques",
+          "highYield": true,
+          "examTip": "Cover Leaky Bucket & Token Bucket diagrams + 4 QoS parameters (Reliability, Delay, Jitter, Bandwidth)."
+        },
+        {
+          "id": "cn-u4-lan-wan",
+          "title": "LAN (Ethernet, Token Bus, Token Ring), MAN (DQDB) & WAN Architectures (Frame Relay, ATM, SONET/SDH)",
+          "highYield": true,
+          "examTip": "Highlight IEEE 802.3 Ethernet, 802.4 Token Bus, 802.5 Token Ring & ATM 53-byte fixed cell."
+        },
+        {
+          "id": "cn-u4-security",
+          "title": "Network Security: Firewalls, Security Goals, Types of Attack, Cryptography, Symmetric & Asymmetric Key Ciphers",
+          "highYield": true,
+          "examTip": "Cover CIA triad, passive vs active attacks, and AES/DES vs RSA comparison."
+        }
+      ]
+    }
+  ],
+  "referenceBooks": [
+    { "title": "Data Communication and Networking (4th Edition, Suggested Book)", "author": "Behrouz A. Forouzan", "publisher": "McGraw-Hill" },
+    { "title": "Data and Computer Communication (8th Edition, Suggested Book)", "author": "William Stallings", "publisher": "Pearson Prentice Hall India" },
+    { "title": "Computer Networks (8th Edition)", "author": "Andrew S. Tanenbaum", "publisher": "Pearson New International Edition" },
+    { "title": "Internetworking with TCP/IP, Volume 1 (6th Edition)", "author": "Douglas Comer", "publisher": "Prentice Hall of India" },
+    { "title": "TCP/IP Illustrated, Volume 1", "author": "W. Richard Stevens", "publisher": "Addison-Wesley, USA" }
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "subjectSlug": "microprocessor",
+  "subjectName": "Microprocessor",
+  "courseCode": "ESC-CSE-301-G",
+  "category": "Engineering Science Course",
+  "credits": "L:3  T:0  P:0  •  3 Credits",
+  "university": "MDU Rohtak & Affiliated Colleges",
+  "semester": "B.Tech CSE — 5th Semester",
+  "syllabusPdfUrl": "/files/mp/syllabus.pdf",
+  "schemeNote": "Aligned directly to the official MDU ESC-CSE-301G Microprocessor syllabus PDF (Units 1–4, exam scheme, objectives, books & course outcomes). High-yield tags highlight classic 15-mark MDU exam staples.",
+  "objectives": [
+    "To make understand architecture and working of Intel 8085 microprocessor in depth.",
+    "To make understand architecture and working of Intel 8086 microprocessor in depth.",
+    "Familiarization with the assembly language programming.",
+    "Familiarization with various peripheral operations."
+  ],
+  "courseOutcomes": [
+    "Understand the operation and architecture of Intel 8085 microprocessor including Instruction Set Architecture, assembly language programming, timing and speed of operation.",
+    "Learn the operation of circuits for user interaction through switches, keyboard and display devices.",
+    "Understand the operation and architecture of Intel 8086 microprocessor including Instruction Set Architecture, assembly language programming, timing and speed of operation.",
+    "Understand the motivation and need for peripheral operations circuits for digital data exchange, timer, serial communication, merits of direct memory access, interrupt controller and other circuits."
+  ],
+  "examPattern": {
+    "duration": "3 Hours",
+    "totalMarks": 100,
+    "theoryMarks": 75,
+    "internalMarks": 25,
+    "totalQuestions": 9,
+    "attemptQuestions": 5,
+    "patternNotes": [
+      "Examiner will set nine questions in total. Question one will be compulsory.",
+      "Question one will have 6 parts of 2.5 marks each from all units.",
+      "Remaining eight questions of 15 marks each to be set by taking two questions from each unit.",
+      "The students have to attempt five questions in total, first being compulsory and selecting one from each unit."
+    ]
+  },
+  "units": [
+    {
+      "unit": 1,
+      "title": "Unit 1: The 8085 Processor",
+      "shortTitle": "8085 Processor",
+      "focusSummary": "Core foundation unit: master the 8085 internal block diagram, interrupt priorities (TRAP to INTR), and instruction groups before writing short ALP routines.",
+      "keyDiagrams": ["8085 Functional Block Diagram", "8085 Flag Register", "8085 Interrupt Vector Table", "Instruction Cycle Timing"],
+      "topics": [
+        {
+          "id": "mp-u1-intro",
+          "title": "Introduction to Microprocessor & Intel 8085 Architecture",
+          "highYield": true,
+          "examTip": "Draw the neat labeled 8085 internal block diagram (ALU, Accumulator, Flag register, PC, SP, Timing & Control)."
+        },
+        {
+          "id": "mp-u1-inst-set",
+          "title": "8085 Instruction Set",
+          "highYield": true,
+          "examTip": "Revise the 5 groups: Data transfer, Arithmetic, Logical, Branching & Machine control with 1-byte/2-byte/3-byte examples."
+        },
+        {
+          "id": "mp-u1-interrupts",
+          "title": "8085 Interrupt Structure",
+          "highYield": true,
+          "examTip": "Compare Hardware vs Software interrupts, Maskable vs Non-maskable, Vectored vs Non-vectored (TRAP, RST 7.5, 6.5, 5.5, INTR)."
+        },
+        {
+          "id": "mp-u1-alp",
+          "title": "Assembly Language Programming (8085)",
+          "highYield": false,
+          "examTip": "Practice classic 8-bit addition, largest/smallest in array, and block transfer snippets."
+        }
+      ]
+    },
+    {
+      "unit": 2,
+      "title": "Unit 2: The 8086 Microprocessor Architecture",
+      "shortTitle": "8086 Architecture",
+      "focusSummary": "Diagram & numerical-heavy unit — EU/BIU pipelining, 20-bit physical address calculation, addressing modes, and pin diagram are classic 15-mark picks.",
+      "keyDiagrams": ["8086 Architecture (EU & BIU)", "20-Bit Physical Address Calculation", "8086 40-Pin Diagram (Min/Max Mode)", "Instruction Format"],
+      "topics": [
+        {
+          "id": "mp-u2-arch",
+          "title": "8086 Architecture, Block Diagram & Sub-blocks (EU, BIU)",
+          "highYield": true,
+          "examTip": "Clearly explain how BIU (6-byte instruction queue) and EU enable pipelining."
+        },
+        {
+          "id": "mp-u2-seg",
+          "title": "Memory Segmentation, Physical Address Computations & Program Relocation",
+          "highYield": true,
+          "examTip": "Physical Address = Segment Register × 10H + Offset. Solve 2 quick numericals before the exam."
+        },
+        {
+          "id": "mp-u2-addr",
+          "title": "Addressing Modes & Instruction Formats of 8086",
+          "highYield": true,
+          "examTip": "List all addressing modes (Immediate, Register, Direct, Indirect, Based, Indexed, Based-Indexed, Implied) with one example each."
+        },
+        {
+          "id": "mp-u2-pin",
+          "title": "8086 Pin Diagram and Description of Various Signals",
+          "highYield": true,
+          "examTip": "Memorize Minimum Mode vs Maximum Mode pin differences (pins 24–31)."
+        }
+      ]
+    },
+    {
+      "unit": 3,
+      "title": "Unit 3: Instruction Set of 8086",
+      "shortTitle": "8086 Instruction Set",
+      "focusSummary": "Covers instruction execution timing, assembler directives/operators, and every major 8086 instruction category with programming examples.",
+      "keyDiagrams": ["Assembler Instruction Format", "8086 Flag Register (Status + Control)", "Shift vs Rotate Operation Diagram"],
+      "topics": [
+        {
+          "id": "mp-u3-timing",
+          "title": "Instruction Execution Timing & Assembler Instruction Format",
+          "highYield": false,
+          "examTip": "Good crisp opener for 2.5M / 5M short notes."
+        },
+        {
+          "id": "mp-u3-data-arith",
+          "title": "Data Transfer & Arithmetic Instructions",
+          "highYield": true,
+          "examTip": "Cover MOV, PUSH/POP, XCHG, LEA, ADD, ADC, SUB, MUL, DIV, DAA with flags affected."
+        },
+        {
+          "id": "mp-u3-branch-loop",
+          "title": "Branch Instructions, Looping Instructions, NOP and HLT Instructions",
+          "highYield": true,
+          "examTip": "Highlight conditional jumps (JE, JNE, JG, JL), CALL/RET, and LOOP using CX register."
+        },
+        {
+          "id": "mp-u3-flag-logic",
+          "title": "Flag Manipulation, Logical, Shift and Rotate Instructions",
+          "highYield": true,
+          "examTip": "Differentiate SHL/SAL, SHR/SAR, ROL/ROR, and RCL/RCR with neat bit diagrams."
+        },
+        {
+          "id": "mp-u3-directives",
+          "title": "Assembler Directives, Operators & Programming Examples",
+          "highYield": true,
+          "examTip": "Prepare DB/DW/DD, ASSUME, SEGMENT, ENDS, ORG, EQU, PROC, PTR, OFFSET."
+        }
+      ]
+    },
+    {
+      "unit": 4,
+      "title": "Unit 4: Interfacing Device",
+      "shortTitle": "8255, 8254, 8259A, DMA",
+      "focusSummary": "Super scoring peripheral-chip unit! Every single chip (8255 PPI, 8254 PIT, 8259A PIC, 8237 DMA) has a clean block diagram + control word format.",
+      "keyDiagrams": ["8255 PPI Block Diagram & Control Word", "8254/8253 Timer Block Diagram", "8259A PIC Architecture", "8237 DMA Controller Flow"],
+      "topics": [
+        {
+          "id": "mp-u4-8255",
+          "title": "8255 Programmable Peripheral Interface (PPI)",
+          "highYield": true,
+          "examTip": "Draw block diagram, explain Ports A/B/C, I/O Mode 0/1/2 vs BSR mode, and control word bits."
+        },
+        {
+          "id": "mp-u4-kbd-display",
+          "title": "Interfacing Keyboard and Seven Segment Display",
+          "highYield": false,
+          "examTip": "Show row/column matrix scan logic and common-anode vs common-cathode 7-segment display."
+        },
+        {
+          "id": "mp-u4-8254",
+          "title": "8254 (8253) Programmable Interval Timer",
+          "highYield": true,
+          "examTip": "Cover 3 independent 16-bit counters, control word format, and Modes 0–5."
+        },
+        {
+          "id": "mp-u4-8259",
+          "title": "8259A Programmable Interrupt Controller (PIC)",
+          "highYield": true,
+          "examTip": "Draw IRR, ISR, IMR, Priority Resolver, and explain ICWs vs OCWs."
+        },
+        {
+          "id": "mp-u4-dma",
+          "title": "Direct Memory Access (DMA) and 8237 DMA Controller",
+          "highYield": true,
+          "examTip": "Explain HOLD/HLDA handshake, DMA transfer modes (Single, Block, Demand, Cascade), and 8237 block diagram."
+        }
+      ]
+    }
+  ],
+  "referenceBooks": [
+    { "title": "Microprocessor Architecture, Programming & Applications with 8085 (Text Book)", "author": "Ramesh S. Gaonkar", "publisher": "Wiley Eastern Ltd." },
+    { "title": "Intel Microprocessors 8086–Pentium Processor (Text Book)", "author": "Brey", "publisher": "PHI" },
+    { "title": "Microprocessors and Interfacing", "author": "D. V. Hall", "publisher": "TMH" },
+    { "title": "The 8088 & 8086 Microprocessors — Programming, Interfacing, Hardware & Applications", "author": "Triebel & Singh", "publisher": "PHI" },
+    { "title": "Microcomputer Systems: The 8086/8088 Family — Architecture, Programming & Design", "author": "Yu-Chang Liu & Glenn A. Gibson", "publisher": "PHI" },
+    { "title": "Advanced Microprocessors and Interfacing", "author": "Badri Ram", "publisher": "TMH" }
+  ]
+}

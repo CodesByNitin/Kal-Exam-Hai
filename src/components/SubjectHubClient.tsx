@@ -24,6 +24,7 @@ import NotesDisclaimerModal, {
   markNotesDisclaimerAccepted,
 } from "@/components/NotesDisclaimerModal";
 import { useAi } from "@/components/ai/AiContext";
+import { getSubjectBySlug } from "@/data/subjects";
 import {
   RESOURCE_CATEGORIES,
   type ResourceCategory,
@@ -72,6 +73,8 @@ export default function SubjectHubClient({
   const [pendingExternal, setPendingExternal] = useState<StudyResource | null>(null);
 
   const { openDrawer } = useAi();
+  const subjectMeta = getSubjectBySlug(syllabus.subjectSlug);
+  const subjectContext = `${syllabus.courseCode} ${syllabus.subjectName}`;
 
   function handleOpenExternal(res: StudyResource) {
     if (!res.fileUrl) return;
@@ -93,8 +96,15 @@ export default function SubjectHubClient({
     window.open(targetUrl, "_blank", "noopener,noreferrer");
   }
 
-  const showUnitFilter =
-    activeTab === "syllabus-tracker" || activeTab === "digital-notes";
+  const showUnitFilter = useMemo(() => {
+    if (activeTab === "syllabus-tracker") return true;
+    if (activeTab === "videos") {
+      return videos.some((v) => !v.isPlaceholder && !v.units.includes("all"));
+    }
+    return resources.some(
+      (r) => r.category === activeTab && !r.isPlaceholder && !r.units.includes("all")
+    );
+  }, [activeTab, resources, videos]);
 
   const hasAnyRealInTab = useMemo(() => {
     if (activeTab === "videos") {
@@ -152,14 +162,15 @@ export default function SubjectHubClient({
           <div>
             <div className="flex flex-wrap items-center gap-2 font-mono text-xs">
               <span className="rounded-sm bg-light-surface-variant px-2 py-0.5 font-semibold text-light-primary dark:bg-dark-surface-variant dark:text-dark-primary">
-                {syllabus.courseCode} • P. Code 3232
+                {syllabus.courseCode}
+                {subjectMeta?.paperCode ? ` • P. Code ${subjectMeta.paperCode}` : ""}
               </span>
               <Link
                 href="/datesheet"
                 className="inline-flex items-center gap-1 rounded-sm bg-light-tertiary-container px-2 py-0.5 font-medium text-light-on-tertiary-container"
               >
                 <CalendarDays className="h-3 w-3" />
-                Exam: 01 Jan 2027
+                Exam: {subjectMeta?.examDate ?? "Dec 2026"}
               </Link>
             </div>
             <h1 className="mt-2 font-headline text-2xl font-bold text-light-on-surface sm:text-3xl dark:text-dark-on-surface">
@@ -193,8 +204,8 @@ export default function SubjectHubClient({
                     selectedUnit === "all" ? "Full Syllabus" : `Unit ${selectedUnit}`,
                   prompt:
                     selectedUnit === "all"
-                      ? "Give me a 3-hour emergency revision plan for MDU Software Engineering Units I–IV."
-                      : `Give me the most important MDU questions and answers from Unit ${selectedUnit} of Software Engineering.`,
+                      ? `Give me a 3-hour emergency revision plan for MDU ${syllabus.subjectName} Units I–IV.`
+                      : `Give me the most important MDU questions and answers from Unit ${selectedUnit} of ${syllabus.subjectName}.`,
                   openSidebar: true,
                 })
               }
@@ -371,7 +382,7 @@ export default function SubjectHubClient({
                         unitContext: r.units.includes("all")
                           ? "Full Syllabus"
                           : `Unit ${r.units.join(", ")}`,
-                        prompt: `Help me revise "${r.title}" for MDU B.Tech CSE 5th Sem Software Engineering. Give the most probable exam questions and crisp points.`,
+                        prompt: `Help me revise "${r.title}" for MDU B.Tech CSE 5th Sem ${syllabus.subjectName}. Give the most probable exam questions and crisp points.`,
                         openSidebar: true,
                       })
                     }
@@ -385,6 +396,7 @@ export default function SubjectHubClient({
 
       <PdfViewerModal
         resource={previewResource}
+        subjectContext={subjectContext}
         onClose={() => setPreviewResource(null)}
         onOpenExternal={handleOpenExternal}
       />

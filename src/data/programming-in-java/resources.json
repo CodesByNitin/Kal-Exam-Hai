@@ -1,0 +1,63 @@
+[
+  {
+    "id": "java-syllabus-pdf",
+    "title": "Official MDU Programming in Java Syllabus PDF",
+    "category": "syllabus",
+    "units": ["all"],
+    "fileUrl": "/files/java/syllabus.pdf",
+    "fileType": "pdf",
+    "sizeLabel": "0.4 MB",
+    "sourceTag": "MDU Official • PCC-CSE-309G",
+    "highYield": true,
+    "isPlaceholder": false,
+    "description": "Official MDU PCC-CSE-309G 5th Semester syllabus (Units 1–4, exam scheme, objectives, books & course outcomes)."
+  },
+  {
+    "id": "java-digital-u1",
+    "title": "Unit I Digital Notes — Introduction to Java, JVM & Security",
+    "category": "digital-notes",
+    "units": [1],
+    "fileUrl": "https://docs.google.com/document/d/1l65yzxOqA7VUi_TipvyGXi1ZsYGCrXrIKhg7uwKlRUg/",
+    "fileType": "external",
+    "sourceTag": "Google Docs",
+    "highYield": true,
+    "isPlaceholder": false,
+    "description": "Digital notes covering Java evolution, JVM/JRE/JDK, compilation & execution, JAR format, data types, and sandbox security."
+  },
+  {
+    "id": "java-digital-u2",
+    "title": "Unit II Digital Notes — OOPS Implementation, Inheritance & Interfaces",
+    "category": "digital-notes",
+    "units": [2],
+    "fileUrl": "https://docs.google.com/document/d/1lDbT-m8cj8ynCHeCm5zRsHBLptpNbvi9bLbGA1K_Q-o/",
+    "fileType": "external",
+    "sourceTag": "Google Docs",
+    "highYield": true,
+    "isPlaceholder": false,
+    "description": "Digital notes covering classes/objects, memory structure, class loading, inheritance, polymorphism, interfaces, inner classes & applets."
+  },
+  {
+    "id": "java-digital-u3",
+    "title": "Unit III Digital Notes — Threads, Swing/AWT, Packages & Exceptions",
+    "category": "digital-notes",
+    "units": [3],
+    "fileUrl": "https://docs.google.com/document/d/1Td2-PeHtrRHunQqEnoPCC7RuRiJOaGbxyaxVzWVbT5g/",
+    "fileType": "external",
+    "sourceTag": "Google Docs",
+    "highYield": true,
+    "isPlaceholder": false,
+    "description": "Digital notes covering multithreading, synchronization, Swing & AWT layouts/events, packages, scopes, and exception handling."
+  },
+  {
+    "id": "java-digital-u4",
+    "title": "Unit IV Digital Notes — Collections, JDBC, I/O Streams & Reflection",
+    "category": "digital-notes",
+    "units": [4],
+    "fileUrl": "https://docs.google.com/document/d/1KrGdWLUEPr7Ryy8GjUYe7ti5zkBAtZFkqGII3W3YvWM/",
+    "fileType": "external",
+    "sourceTag": "Google Docs",
+    "highYield": true,
+    "isPlaceholder": false,
+    "description": "Digital notes covering Collection Framework, JDBC drivers & statements, I/O streams, RandomAccessFile, and Reflection API."
+  }
+]

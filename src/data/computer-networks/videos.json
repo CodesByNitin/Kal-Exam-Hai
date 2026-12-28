@@ -1,0 +1,27 @@
+[
+  {
+    "id": "cn-vid-oneshot",
+    "title": "Complete CN Computer Networks in one shot | Semester Exam | Hindi",
+    "channel": "KnowledgeGATE by Sanchit Sir",
+    "youtubeId": "q3Z3Qa1UNBA",
+    "units": ["all"],
+    "duration": "~6h 18m",
+    "language": "Hindi",
+    "highYield": true,
+    "isPlaceholder": false,
+    "description": "Full semester-exam one-shot covering OSI/TCP-IP, data link & MAC, IPv4 subnetting, routing, TCP/UDP, application protocols, and security."
+  },
+  {
+    "id": "cn-vid-playlist",
+    "title": "Computer Networks (Complete Playlist)",
+    "channel": "Gate Smashers",
+    "youtubeId": "JFF2vJaN0Cw",
+    "playlistId": "PLxCzCOWd7aiGFBD2-2joCpWOLUrDLvVV_",
+    "units": ["all"],
+    "duration": "Full Playlist",
+    "language": "Hindi",
+    "highYield": true,
+    "isPlaceholder": false,
+    "description": "Complete Gate Smashers Computer Networks playlist — great for quick unit-wise or weak-topic revision."
+  }
+]

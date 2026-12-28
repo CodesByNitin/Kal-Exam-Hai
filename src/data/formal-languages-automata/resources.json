@@ -1,0 +1,75 @@
+[
+  {
+    "id": "fla-syllabus-pdf",
+    "title": "Official MDU Formal Languages & Automata Syllabus PDF",
+    "category": "syllabus",
+    "units": ["all"],
+    "fileUrl": "/files/fla/syllabus.pdf",
+    "fileType": "pdf",
+    "sizeLabel": "0.4 MB",
+    "sourceTag": "MDU Official • PCC-CSE-305G",
+    "highYield": true,
+    "isPlaceholder": false,
+    "description": "Official MDU PCC-CSE-305G 5th Semester syllabus (Units 1–4, exam scheme, objectives, books & course outcomes)."
+  },
+  {
+    "id": "fla-hw-u1",
+    "title": "Unit I Handwritten Notes — Finite Automata & Mealy/Moore Machines",
+    "category": "handwritten-notes",
+    "units": [1],
+    "fileUrl": "https://drive.google.com/file/d/1qwFktH2E5z53qwWy0j24RSskjSPi9Djr/view?usp=sharing",
+    "fileType": "external",
+    "sourceTag": "Google Drive",
+    "highYield": true,
+    "isPlaceholder": false,
+    "description": "Handwritten notes covering DFA, NFA, ε-NFA, minimization, and Mealy/Moore machines."
+  },
+  {
+    "id": "fla-hw-u2",
+    "title": "Unit II Handwritten Notes — Regular Expressions & Arden's Method",
+    "category": "handwritten-notes",
+    "units": [2],
+    "fileUrl": "https://drive.google.com/file/d/12gc484T8MOgb3hqq7hxI_0KOIbNbYkOW/view?usp=sharing",
+    "fileType": "external",
+    "sourceTag": "Google Drive",
+    "highYield": true,
+    "isPlaceholder": false,
+    "description": "Handwritten notes covering Unit II regular expressions, Arden's theorem, and Pumping Lemma (Part 1)."
+  },
+  {
+    "id": "fla-hw-u2-part2",
+    "title": "Unit II Handwritten Notes (Part 2) — Properties & Conversions",
+    "category": "handwritten-notes",
+    "units": [2],
+    "fileUrl": "https://drive.google.com/file/d/1BPQWlArJJIV17A2SvTYg2Zq_EZGz08bO/view?usp=sharing",
+    "fileType": "external",
+    "sourceTag": "Google Drive",
+    "highYield": true,
+    "isPlaceholder": false,
+    "description": "Additional handwritten notes for Unit II covering regular language properties and conversions."
+  },
+  {
+    "id": "fla-hw-u3",
+    "title": "Unit III Handwritten Notes — Grammars, CNF/GNF & Pushdown Automata",
+    "category": "handwritten-notes",
+    "units": [3],
+    "fileUrl": "https://drive.google.com/file/d/1s3nPAw2l8e28B2xiZD0jUtX0lzZuhQ-8/view?usp=sharing",
+    "fileType": "external",
+    "sourceTag": "Google Drive",
+    "highYield": true,
+    "isPlaceholder": false,
+    "description": "Handwritten notes covering Chomsky hierarchy, CFG, CNF/GNF normal forms, and PDA design."
+  },
+  {
+    "id": "fla-hw-u4",
+    "title": "Unit IV Handwritten Notes — Turing Machines & Undecidability",
+    "category": "handwritten-notes",
+    "units": [4],
+    "fileUrl": "https://drive.google.com/file/d/1Tzby4WV1fQXXOUUnmrBaWmqPrMKPlMHH/view?usp=sharing",
+    "fileType": "external",
+    "sourceTag": "Google Drive",
+    "highYield": true,
+    "isPlaceholder": false,
+    "description": "Handwritten notes covering Turing Machine design, Halting problem, PCP, LBA, and undecidability."
+  }
+]

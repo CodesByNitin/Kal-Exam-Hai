@@ -13,6 +13,7 @@ import {
   Sparkles,
 } from "lucide-react";
 import { useAi } from "@/components/ai/AiContext";
+import { playLockInAudioOnce } from "@/lib/lockInAudio";
 
 export interface PyqQuestion {
   number: string;
@@ -65,6 +66,7 @@ export default function PyqViewerClient({
             <div className="flex flex-wrap items-center gap-2 font-mono text-[11px]">
               <Link
                 href={`/subjects/${paper.subjectSlug}`}
+                onClick={playLockInAudioOnce}
                 className="inline-flex items-center gap-1 font-semibold text-light-primary hover:underline dark:text-dark-primary"
               >
                 <ArrowLeft className="h-3.5 w-3.5" />

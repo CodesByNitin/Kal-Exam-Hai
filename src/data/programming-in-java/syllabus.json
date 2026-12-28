@@ -1,0 +1,174 @@
+{
+  "subjectSlug": "programming-in-java",
+  "subjectName": "Programming in Java",
+  "courseCode": "PCC-CSE-309-G",
+  "category": "Professional Core Course",
+  "credits": "L:3  T:0  P:0  •  3 Credits",
+  "university": "MDU Rohtak & Affiliated Colleges",
+  "semester": "B.Tech CSE — 5th Semester",
+  "syllabusPdfUrl": "/files/java/syllabus.pdf",
+  "schemeNote": "Aligned directly to the official MDU PCC-CSE-309G Programming in JAVA syllabus PDF (Units 1–4, exam scheme, objectives, books & course outcomes).",
+  "objectives": [
+    "Programming in the Java programming language.",
+    "Knowledge of object-oriented paradigm in the Java programming language.",
+    "The use of Java in a variety of technologies and on different platforms."
+  ],
+  "courseOutcomes": [
+    "Knowledge of the structure and model of the Java programming language (knowledge)."
+  ],
+  "examPattern": {
+    "duration": "3 Hours",
+    "totalMarks": 100,
+    "theoryMarks": 75,
+    "internalMarks": 25,
+    "totalQuestions": 9,
+    "attemptQuestions": 5,
+    "patternNotes": [
+      "Examiner will set nine questions in total. Question one will be compulsory.",
+      "Question one will have 6 parts of 2.5 marks each from all units.",
+      "Remaining eight questions of 15 marks each to be set by taking two questions from each unit.",
+      "The students have to attempt five questions in total, first being compulsory and selecting one from each unit."
+    ]
+  },
+  "units": [
+    {
+      "unit": 1,
+      "title": "Unit 1: Introduction to Java",
+      "shortTitle": "JVM, JDK & Basics",
+      "focusSummary": "Easy theory marks: JVM/JRE/JDK relationship, compilation & execution flow, platform independence, JAR format, and JVM security/sandbox model.",
+      "keyDiagrams": ["JVM vs JRE vs JDK Nested Diagram", "Java Compilation → Bytecode → Execution Flow", "JVM Architecture", "Java Sandbox Security Model"],
+      "topics": [
+        {
+          "id": "java-u1-intro",
+          "title": "Evolution of Java, OOP Structure, Overview & Characteristics, Platform Independency & Portability",
+          "highYield": true,
+          "examTip": "Explain 'Write Once, Run Anywhere' (WORA) via bytecode + JVM."
+        },
+        {
+          "id": "java-u1-jvm",
+          "title": "Java Compilation & Execution Process, JVM Organization, Relation b/w JVM, JRE and JDK, JAR Format",
+          "highYield": true,
+          "examTip": "Draw the concentric JDK ⊃ JRE ⊃ JVM diagram and bytecode execution pipeline."
+        },
+        {
+          "id": "java-u1-basics",
+          "title": "Client Side Programming, Naming Conventions, Data Types & Type Casting, Operators",
+          "highYield": false,
+          "examTip": "Cover implicit (widening) vs explicit (narrowing) type casting with a quick example."
+        },
+        {
+          "id": "java-u1-security",
+          "title": "Security Promises of the JVM, Security Architecture, Security Policy, Security Aspects & Sandbox Model",
+          "highYield": true,
+          "examTip": "Highlight Class Loader, Bytecode Verifier, and Security Manager."
+        }
+      ]
+    },
+    {
+      "unit": 2,
+      "title": "Unit 2: OOPS Implementation",
+      "shortTitle": "OOP, Inheritance & Interfaces",
+      "focusSummary": "Core coding & OOP concepts: memory areas (Stack/Heap/Method area), overloading vs overriding, abstract class vs interface, inner classes, and applet lifecycle.",
+      "keyDiagrams": ["Stack vs Heap vs Method Area", "Method Overloading vs Overriding Table", "Abstract Class vs Interface", "Applet Life Cycle"],
+      "topics": [
+        {
+          "id": "java-u2-classes",
+          "title": "Classes, Objects, Encapsulation, Constructors, Anonymous Block, Method Overloading, Static Members & Memory Structure (Stack, Heap, Class & Method Area)",
+          "highYield": true,
+          "examTip": "Compare constructor vs method and draw JVM memory regions clearly."
+        },
+        {
+          "id": "java-u2-loading-args",
+          "title": "Class Loading & Execution Flow (Static vs Dynamic, Implicit vs Explicit), Argument Passing Mechanism, Wrapper Classes & this Keyword",
+          "highYield": false,
+          "examTip": "Note that Java is strictly pass-by-value (even object references)."
+        },
+        {
+          "id": "java-u2-inheritance",
+          "title": "Inheritance & Code Reusability (super, Method Overriding, Object Class), Runtime Polymorphism, Abstract Classes & Final Keyword",
+          "highYield": true,
+          "examTip": "Give a clean Java snippet demonstrating dynamic method dispatch."
+        },
+        {
+          "id": "java-u2-interfaces",
+          "title": "Interfaces & Role-based Inheritance, Aggregation vs Composition (Has-A), Nested/Inner/Anonymous Classes, StringBuffer, Tokenizer & Applet Life Cycle",
+          "highYield": true,
+          "examTip": "Memorize Applet lifecycle: init() → start() → paint() → stop() → destroy()."
+        }
+      ]
+    },
+    {
+      "unit": 3,
+      "title": "Unit 3: Threads, Swing & AWT, Packages & Exception Handling",
+      "shortTitle": "Threads, Swing & Exceptions",
+      "focusSummary": "Super high-yield unit: Thread lifecycle + synchronization, Exception hierarchy (try/catch/finally/throw/custom), Packages & access scopes, and AWT/Swing events & layouts.",
+      "keyDiagrams": ["Thread Life Cycle State Diagram", "Java Exception Hierarchy", "Access Specifiers Matrix", "AWT/Swing Event Delegation Model"],
+      "topics": [
+        {
+          "id": "java-u3-threads",
+          "title": "Threads: Creating Threads (Thread Class / Runnable), Priority, Blocked States, Synchronization, wait(), notify() & notifyAll()",
+          "highYield": true,
+          "examTip": "Draw the complete Thread state transition diagram + synchronized block example."
+        },
+        {
+          "id": "java-u3-swing-awt",
+          "title": "Swing & AWT: Hierarchy, Containers, Layout Managers (Border, Flow, Grid, Card, GridBag), Event Models, Listeners, Adapters & Events",
+          "highYield": true,
+          "examTip": "Contrast AWT (heavyweight) vs Swing (lightweight) and sketch BorderLayout/FlowLayout/GridLayout."
+        },
+        {
+          "id": "java-u3-packages",
+          "title": "Packages & Scopes: Need, Classpath, Import & Static Import, Public/Protected/Private/Default Scope & Private Inheritance",
+          "highYield": true,
+          "examTip": "Draw the 4×4 visibility table (same class, same package subclass/non-subclass, diff package subclass/world)."
+        },
+        {
+          "id": "java-u3-exceptions",
+          "title": "Exception Handling: Exception vs Error, Checked vs Unchecked, try-catch-finally, throw, User-Defined Exceptions",
+          "highYield": true,
+          "examTip": "Write a crisp custom exception class extending Exception."
+        }
+      ]
+    },
+    {
+      "unit": 4,
+      "title": "Unit 4: Collection Framework, JDBC, I/O Streams & Reflection",
+      "shortTitle": "Collections, JDBC & I/O",
+      "focusSummary": "Prepare the Collection hierarchy (List/Set/Map), 4 JDBC driver types + PreparedStatement/CallableStatement steps, Byte vs Character streams, and Reflection API.",
+      "keyDiagrams": ["Collection Framework Hierarchy", "4 JDBC Driver Types Diagram", "JDBC 7-Step Connection Flow", "Java I/O Stream Hierarchy"],
+      "topics": [
+        {
+          "id": "java-u4-collections",
+          "title": "Collection Framework: List, Set, Map, Iterator/ListIterator, Hash/Tree Collections, equals()/hashCode(), Comparable/Comparator, Vector, Enumeration, Generics & Properties",
+          "highYield": true,
+          "examTip": "Compare ArrayList vs LinkedList, HashSet vs TreeSet, Comparable vs Comparator, Enumeration vs Iterator."
+        },
+        {
+          "id": "java-u4-jdbc",
+          "title": "JDBC: Native/ODBC Drivers, 4 Driver Types, Connection Factory, CRUD, Statement vs PreparedStatement, CallableStatement, Batching, Transactions & Metadata",
+          "highYield": true,
+          "examTip": "Memorize the 4 JDBC driver types (Type 1–4) and the 7 steps to connect a database."
+        },
+        {
+          "id": "java-u4-io",
+          "title": "Input/Output Streams: Stream Filters, Buffered Streams, DataInput/OutputStream, PrintStream & RandomAccessFile",
+          "highYield": false,
+          "examTip": "Differentiate Byte Streams (InputStream/OutputStream) vs Character Streams (Reader/Writer)."
+        },
+        {
+          "id": "java-u4-reflection",
+          "title": "Reflection API: newInstance(), javap Tool, Applet Viewer, Calling Private Methods & Java 9 Features",
+          "highYield": false,
+          "examTip": "Prepare crisp short notes on Class.forName(), getDeclaredMethod(), and setAccessible(true)."
+        }
+      ]
+    }
+  ],
+  "referenceBooks": [
+    { "title": "Java-2: The Complete Reference (Text Book)", "author": "Patrick Naughton and Herbert Schildt", "publisher": "TMH" },
+    { "title": "Head First Java (Text Book)", "author": "Kathy Sierra & Bert Bates", "publisher": "O'Reilly" },
+    { "title": "Programming with Java", "author": "E. Balaguruswamy", "publisher": "TMH" },
+    { "title": "Computing Concepts with Java 2 Essentials", "author": "Horstmann", "publisher": "John Wiley" },
+    { "title": "Programming.Java", "author": "Decker & Hirshfield", "publisher": "Vikas Publication" }
+  ]
+}

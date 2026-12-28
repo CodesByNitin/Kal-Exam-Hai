@@ -1,0 +1,63 @@
+[
+  {
+    "id": "cn-syllabus-pdf",
+    "title": "Official MDU Computer Networks Syllabus PDF",
+    "category": "syllabus",
+    "units": ["all"],
+    "fileUrl": "/files/cn/syllabus.pdf",
+    "fileType": "pdf",
+    "sizeLabel": "0.4 MB",
+    "sourceTag": "MDU Official • PCC-CSE-303G",
+    "highYield": true,
+    "isPlaceholder": false,
+    "description": "Official MDU PCC-CSE-303G 5th Semester syllabus (Units 1–4, exam scheme, objectives, books & course outcomes)."
+  },
+  {
+    "id": "cn-digital-u1",
+    "title": "Unit I Digital Notes — OSI/TCP-IP, Physical & Data Link Layer",
+    "category": "digital-notes",
+    "units": [1],
+    "fileUrl": "https://docs.google.com/document/d/1UvPaah98Wjwr4Qywm0MJ6tsX3W62fCSdVebGyL4tcAs/",
+    "fileType": "external",
+    "sourceTag": "Google Docs",
+    "highYield": true,
+    "isPlaceholder": false,
+    "description": "Digital notes covering data communication, OSI & TCP/IP models, physical layer switching/media, and DLL ARQ protocols."
+  },
+  {
+    "id": "cn-digital-u2",
+    "title": "Unit II Digital Notes — MAC, Network Layer & Network Devices",
+    "category": "digital-notes",
+    "units": [2],
+    "fileUrl": "https://docs.google.com/document/d/13J1RaO6fPRR_K0SRTseOcJYg4V1gKkIAtTNakduj4_E/",
+    "fileType": "external",
+    "sourceTag": "Google Docs",
+    "highYield": true,
+    "isPlaceholder": false,
+    "description": "Digital notes covering MAC access protocols, IPv4/IPv6 addressing, subnetting, ARP/DHCP/NAT, and network devices."
+  },
+  {
+    "id": "cn-digital-u3",
+    "title": "Unit III Digital Notes — Routing, Transport & Application Layer",
+    "category": "digital-notes",
+    "units": [3],
+    "fileUrl": "https://docs.google.com/document/d/1zb29KftBpaXf68dLgIv1eGZk84KSD-stFjBI4vr4xIE/",
+    "fileType": "external",
+    "sourceTag": "Google Docs",
+    "highYield": true,
+    "isPlaceholder": false,
+    "description": "Digital notes covering Dijkstra/Link-State/Distance Vector routing, TCP/UDP, connection management, DNS, HTTP, FTP, and SNMP."
+  },
+  {
+    "id": "cn-digital-u4",
+    "title": "Unit IV Digital Notes — Congestion Control, QoS, LAN/WAN & Security",
+    "category": "digital-notes",
+    "units": [4],
+    "fileUrl": "https://docs.google.com/document/d/1DeGtxmxgqw5E27ogkb5a5wFCzKptaUeEUwSJzHO0998/",
+    "fileType": "external",
+    "sourceTag": "Google Docs",
+    "highYield": true,
+    "isPlaceholder": false,
+    "description": "Digital notes covering congestion control, QoS, Ethernet/Token Ring/ATM/SONET, firewalls, and cryptography."
+  }
+]

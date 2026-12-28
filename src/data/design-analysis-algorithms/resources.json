@@ -1,0 +1,63 @@
+[
+  {
+    "id": "daa-syllabus-pdf",
+    "title": "Official MDU DAA Syllabus PDF",
+    "category": "syllabus",
+    "units": ["all"],
+    "fileUrl": "/files/daa/syllabus.pdf",
+    "fileType": "pdf",
+    "sizeLabel": "0.4 MB",
+    "sourceTag": "MDU Official • PCC-CSE-307G",
+    "highYield": true,
+    "isPlaceholder": false,
+    "description": "Official MDU PCC-CSE-307G 5th Semester syllabus (Units 1–4, exam scheme, objectives, books & course outcomes)."
+  },
+  {
+    "id": "daa-digital-u1",
+    "title": "Unit I Digital Notes — Asymptotic Analysis & Divide and Conquer",
+    "category": "digital-notes",
+    "units": [1],
+    "fileUrl": "https://docs.google.com/document/d/1q3rzVuik22Mysge0v5V0yEIZWvGy1eL-r64AOEAwnqQ/",
+    "fileType": "external",
+    "sourceTag": "Google Docs",
+    "highYield": true,
+    "isPlaceholder": false,
+    "description": "Digital notes covering time/space complexity, asymptotic notations, disjoint sets, Merge/Quick Sort, and Strassen's multiplication."
+  },
+  {
+    "id": "daa-digital-u2",
+    "title": "Unit II Digital Notes — Greedy Method & Dynamic Programming",
+    "category": "digital-notes",
+    "units": [2],
+    "fileUrl": "https://docs.google.com/document/d/1EcbRnKr_Iv_KCi3oc0mQzhEwKFvaHbja80b4vIOsXNI/",
+    "fileType": "external",
+    "sourceTag": "Google Docs",
+    "highYield": true,
+    "isPlaceholder": false,
+    "description": "Digital notes covering Fractional Knapsack, Job Sequencing, MST, SSSP, OBST, 0/1 Knapsack DP, and TSP."
+  },
+  {
+    "id": "daa-digital-u3",
+    "title": "Unit III Digital Notes — Backtracking & Branch and Bound",
+    "category": "digital-notes",
+    "units": [3],
+    "fileUrl": "https://docs.google.com/document/d/1Q_k_SJrTETiMPw69Rp1SzC-5WUCquT7VIYuW-PAxiWc/",
+    "fileType": "external",
+    "sourceTag": "Google Docs",
+    "highYield": true,
+    "isPlaceholder": false,
+    "description": "Digital notes covering 8-Queen's problem, Sum of Subsets, Graph Colouring, Hamiltonian Cycles, and Branch & Bound."
+  },
+  {
+    "id": "daa-digital-u4",
+    "title": "Unit IV Digital Notes — NP Hard and NP Complete Problems",
+    "category": "digital-notes",
+    "units": [4],
+    "fileUrl": "https://docs.google.com/document/d/1TRVxEobJJReZBv88EdRB1KJha6OCjQ4Ky6ULIGcF8FY/",
+    "fileType": "external",
+    "sourceTag": "Google Docs",
+    "highYield": true,
+    "isPlaceholder": false,
+    "description": "Digital notes covering P, NP, NP-Hard, NP-Complete, Cook's theorem, graph/scheduling/code-gen problems."
+  }
+]

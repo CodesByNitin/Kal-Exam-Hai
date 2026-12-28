@@ -1,0 +1,27 @@
+[
+  {
+    "id": "fla-vid-oneshot",
+    "title": "Complete TOC Theory of Computation in one shot | Semester Exam | Hindi",
+    "channel": "KnowledgeGATE by Sanchit Sir",
+    "youtubeId": "9kuynHcM3UA",
+    "units": ["all"],
+    "duration": "~8h 24m",
+    "language": "Hindi",
+    "highYield": true,
+    "isPlaceholder": false,
+    "description": "Complete semester-exam one-shot covering DFA/NFA, Mealy & Moore, Regular Expressions, Pumping Lemma, CFG/CNF/GNF, PDA, Turing Machines & undecidability."
+  },
+  {
+    "id": "fla-vid-playlist",
+    "title": "Theory of Computation / FLA (Complete Playlist)",
+    "channel": "Gate Smashers",
+    "youtubeId": "XslI8h7cGDs",
+    "playlistId": "PLxCzCOWd7aiFM9Lj5G9G_76adtyb4ef7i",
+    "units": ["all"],
+    "duration": "Full Playlist",
+    "language": "Hindi",
+    "highYield": true,
+    "isPlaceholder": false,
+    "description": "Complete Gate Smashers TOC/FLA playlist for revising individual automata constructions, normal forms, and proofs."
+  }
+]

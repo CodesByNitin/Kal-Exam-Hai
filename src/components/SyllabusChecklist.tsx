@@ -43,6 +43,9 @@ export default function SyllabusChecklist({
   const allTopics = syllabus.units.flatMap((u) => u.topics);
   const completedCount = allTopics.filter((t) => completed.includes(t.id)).length;
   const pct = allTopics.length ? Math.round((completedCount / allTopics.length) * 100) : 0;
+  const hasPyqAnalysis = allTopics.some((t) => (t.askCount ?? 0) > 0);
+  const subjectContext = `${syllabus.courseCode} ${syllabus.subjectName}`;
+  const syllabusPdfUrl = syllabus.syllabusPdfUrl || `/files/${syllabus.subjectSlug}/syllabus.pdf`;
 
   const visibleUnits =
     selectedUnit === "all"
@@ -75,7 +78,7 @@ export default function SyllabusChecklist({
           </div>
 
           <a
-            href="/files/se/syllabus.pdf"
+            href={syllabusPdfUrl}
             download
             className="ink-btn-secondary mt-3 w-full px-3 py-1.5 text-xs font-semibold"
           >
@@ -121,8 +124,10 @@ export default function SyllabusChecklist({
         <div className="flex flex-wrap items-center justify-between gap-2 rounded-md border-2 border-ink-border bg-light-surface-variant/45 px-4 py-2.5 text-xs text-light-on-surface dark:border-dark-outline dark:bg-dark-surface-variant/30 dark:text-dark-on-surface">
           <span>
             <strong>Pass-or-Cry Mode Active:</strong> Showing only{" "}
-            <strong>Lowkey Guaranteed</strong> topics that repeatedly appeared in MDU
-            papers (2022–2025).
+            <strong>Lowkey Guaranteed</strong>{" "}
+            {hasPyqAnalysis
+              ? "topics that repeatedly appeared in MDU papers (2022–2025)."
+              : "high-weightage MDU exam topics across Units I–IV."}
           </span>
           <span className="font-mono text-[11px] font-semibold text-light-primary dark:text-dark-primary">
             {visibleUnits.reduce(
@@ -160,7 +165,7 @@ export default function SyllabusChecklist({
                   type="button"
                   onClick={() =>
                     openDrawer({
-                      subjectContext: "PEC-CSE-311-G Software Engineering",
+                      subjectContext,
                       unitContext: `Unit ${unit.unit} (${unit.shortTitle})`,
                       prompt: `Summarize all high-yield MDU exam topics in ${unit.title} with key diagrams/formulas so I can revise it in 30 minutes.`,
                     })
@@ -239,9 +244,9 @@ export default function SyllabusChecklist({
                         type="button"
                         onClick={() =>
                           openDrawer({
-                            subjectContext: "PEC-CSE-311-G Software Engineering",
+                            subjectContext,
                             unitContext: `Unit ${unit.unit} (${unit.shortTitle})`,
-                            prompt: `Teach me "${topic.title}" in MDU Software Engineering exam style (headings, bullets, diagram/table, and a 2-line Q1 summary).`,
+                            prompt: `Teach me "${topic.title}" in MDU ${syllabus.subjectName} exam style (headings, bullets, diagram/table, and a 2-line Q1 summary).`,
                           })
                         }
                         className="shrink-0 rounded border border-subtle-border bg-light-surface-container-low px-2.5 py-1 text-[11px] font-semibold text-light-on-surface transition-colors hover:border-ink-border dark:border-dark-outline-variant dark:bg-dark-surface-container-low dark:text-dark-on-surface"
